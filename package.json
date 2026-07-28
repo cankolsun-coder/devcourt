@@ -28,14 +28,15 @@
     "migrate:v0.5.2": "node ./scripts/migrate-v052.mjs",
     "migrate:v0.6": "node ./scripts/migrate-v060.mjs",
     "browser:install": "playwright install chromium",
-    "browser:doctor": "node ./scripts/browser-doctor.mjs"
+    "browser:doctor": "node ./scripts/browser-doctor.mjs",
+    "agent:doctor": "node ./scripts/agent-runtime-doctor.mjs"
   },
   "engines": {
     "node": ">=22.0.0"
   },
   "dependencies": {
+    "playwright": "1.62.0",
     "react": "18.3.1",
-    "react-dom": "18.3.1",
-    "playwright": "1.62.0"
+    "react-dom": "18.3.1"
   }
 }
