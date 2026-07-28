@@ -51,7 +51,12 @@ test('serves the React operations control plane and core workflow APIs', { timeo
   assert.ok(audit.run.opportunities.length > 0);
 
   const opportunities = await getJson(port, `/api/opportunities?projectId=${encodeURIComponent(state.activeProject.id)}`);
+  assert.equal(opportunities.sourceRunId, audit.run.id);
   assert.ok(opportunities.opportunities.length > 0);
+  assert.deepEqual(
+    opportunities.opportunities.map((item) => item.id),
+    audit.run.opportunities.map((item) => item.id)
+  );
 
   const previewResponse = await fetch(`http://127.0.0.1:${port}/api/automations/preview`, {
     method: 'POST', headers,

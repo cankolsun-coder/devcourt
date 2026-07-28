@@ -501,7 +501,10 @@ async function handleApi(request, response, url) {
   if (request.method === 'GET' && url.pathname === '/api/opportunities') {
     const projectId = url.searchParams.get('projectId') ?? (await platformStore.getActiveProject())?.id;
     const opportunityProject = projectId ? await platformStore.getProject(projectId) : null;
-    const run = projectId ? await runStore.latest(projectId, opportunityProject?.ref ?? null) : null;
+    const shouldScopeToRef = opportunityProject?.kind === 'github'
+      || opportunityProject?.snapshotMode === 'committed_ref';
+    const sourceRef = shouldScopeToRef ? (opportunityProject?.ref ?? null) : null;
+    const run = projectId ? await runStore.latest(projectId, sourceRef) : null;
     return json(response, 200, { opportunities: run?.opportunities ?? [], summary: run?.opportunitySummary ?? null, sourceRunId: run?.id ?? null });
   }
 
