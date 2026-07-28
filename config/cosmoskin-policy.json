@@ -1,0 +1,71 @@
+{
+  "id": "cosmoskin-commerce-v1",
+  "protectedPaths": [
+    ".github/workflows/**",
+    "supabase/migrations/**",
+    "supabase/functions/**",
+    "**/checkout/**",
+    "**/payment/**",
+    "**/orders/**",
+    "**/inventory/**",
+    "**/campaigns/**",
+    "**/crm/**",
+    "**/auth/**",
+    "wrangler.jsonc",
+    "_headers",
+    "_redirects"
+  ],
+  "deniedPaths": [
+    ".git/**",
+    "node_modules/**",
+    "**/.env",
+    "**/.env.*",
+    "**/production-secrets/**"
+  ],
+  "allowedCommands": [
+    "npm test",
+    "npm run lint",
+    "npm run build",
+    "npm run typecheck",
+    "npm run test:e2e",
+    "npx playwright test",
+    "git status",
+    "git diff",
+    "git diff --check"
+  ],
+  "deniedCommandFragments": [
+    "rm -rf /",
+    "git push --force",
+    "git reset --hard",
+    "supabase db reset --linked",
+    "supabase db push --linked",
+    "wrangler secret",
+    "curl | sh"
+  ],
+  "maxFilesByRisk": {
+    "low": 8,
+    "medium": 6,
+    "high": 4,
+    "critical": 2
+  },
+  "humanApprovalRisks": ["high", "critical"],
+  "requiredEvidenceByRisk": {
+    "low": ["unit_tests", "visual_diff", "diff_review"],
+    "medium": ["unit_tests", "integration_tests", "visual_diff", "diff_review"],
+    "high": ["unit_tests", "integration_tests", "e2e_tests", "visual_diff", "security_scan", "rollback_plan", "diff_review"],
+    "critical": ["unit_tests", "integration_tests", "e2e_tests", "visual_diff", "security_scan", "rollback_plan", "human_test_record", "post_deploy_plan", "diff_review"]
+  },
+  "requiredProsecutorsByRisk": {
+    "low": ["correctness", "design"],
+    "medium": ["correctness", "design", "regression"],
+    "high": ["correctness", "commerce", "security", "design", "regression"],
+    "critical": ["correctness", "commerce", "security", "design", "regression", "operations", "crm"]
+  },
+  "deterministicGates": {
+    "rejectOnCriticalFinding": true,
+    "rejectOnFailedRequiredEvidence": true,
+    "rejectOnDeniedPath": true,
+    "requireRollbackForRisk": ["high", "critical"],
+    "requireHumanApprovalForProtectedPaths": true
+  }
+}

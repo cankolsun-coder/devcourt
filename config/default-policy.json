@@ -1,0 +1,57 @@
+{
+  "id": "devcourt-default-v1",
+  "protectedPaths": [
+    ".github/workflows/**",
+    "migrations/**",
+    "supabase/migrations/**",
+    "**/payment/**",
+    "**/auth/**"
+  ],
+  "deniedPaths": [
+    ".git/**",
+    "node_modules/**",
+    "**/.env",
+    "**/.env.*"
+  ],
+  "allowedCommands": [
+    "npm test",
+    "npm run lint",
+    "npm run build",
+    "npm run typecheck",
+    "git status",
+    "git diff"
+  ],
+  "deniedCommandFragments": [
+    "rm -rf /",
+    "git push --force",
+    "git reset --hard",
+    "supabase db reset --linked",
+    "wrangler secret"
+  ],
+  "maxFilesByRisk": {
+    "low": 8,
+    "medium": 6,
+    "high": 4,
+    "critical": 2
+  },
+  "humanApprovalRisks": ["high", "critical"],
+  "requiredEvidenceByRisk": {
+    "low": ["unit_tests", "diff_review"],
+    "medium": ["unit_tests", "integration_tests", "diff_review"],
+    "high": ["unit_tests", "integration_tests", "e2e_tests", "security_scan", "rollback_plan", "diff_review"],
+    "critical": ["unit_tests", "integration_tests", "e2e_tests", "security_scan", "rollback_plan", "human_test_record", "diff_review"]
+  },
+  "requiredProsecutorsByRisk": {
+    "low": ["correctness"],
+    "medium": ["correctness", "regression"],
+    "high": ["correctness", "security", "regression"],
+    "critical": ["correctness", "security", "regression", "operations"]
+  },
+  "deterministicGates": {
+    "rejectOnCriticalFinding": true,
+    "rejectOnFailedRequiredEvidence": true,
+    "rejectOnDeniedPath": true,
+    "requireRollbackForRisk": ["high", "critical"],
+    "requireHumanApprovalForProtectedPaths": true
+  }
+}

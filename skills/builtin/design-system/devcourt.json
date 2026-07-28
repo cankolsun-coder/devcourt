@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "design-system",
+  "displayName": "Design Systems Director",
+  "version": "1.0.0",
+  "category": "design",
+  "modes": [
+    "audit",
+    "advisory",
+    "fix"
+  ],
+  "risk": "medium",
+  "domains": [
+    "design"
+  ],
+  "capabilities": [],
+  "compatibleWithClaudeCode": true,
+  "agent": {
+    "role": "specialist",
+    "auditTools": [
+      "Read",
+      "Glob",
+      "Grep"
+    ],
+    "fixTools": [
+      "Read",
+      "Edit",
+      "Write",
+      "Glob",
+      "Grep"
+    ],
+    "maxTurns": 10,
+    "effort": "high"
+  },
+  "outputs": [
+    "findings",
+    "opportunities",
+    "recommendations",
+    "fix_plan"
+  ],
+  "tags": [
+    "design"
+  ]
+}

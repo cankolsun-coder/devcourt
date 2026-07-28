@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "activeProjectId": "PRJ-8bd389a1-dc4d-4090-a9cf-f1444b107e5c",
+  "projects": [
+    {
+      "id": "PRJ-DEVCOURT",
+      "name": "devcourt-v0.9-2.1",
+      "kind": "local",
+      "vertical": "general",
+      "mode": "read_only_audit",
+      "branchStrategy": "selected_branch",
+      "createAgentBranch": true,
+      "enabledSkills": [
+        "commerce-architect",
+        "technical-seo",
+        "crm-lifecycle",
+        "design-system",
+        "accessibility",
+        "application-security",
+        "test-regression",
+        "performance",
+        "debugging-reliability",
+        "devops-release",
+        "growth-marketing",
+        "paid-media",
+        "conversion-cro",
+        "content-merchandising",
+        "analytics-measurement",
+        "privacy-consent",
+        "product-strategy"
+      ],
+      "releaseGates": {
+        "openP0Allowed": 0,
+        "openP1Allowed": 0,
+        "criticalJourneyPassRate": 100,
+        "minimumOverallScore": 85,
+        "minimumSecurityScore": 90,
+        "minimumTestingScore": 85,
+        "automaticMerge": false,
+        "humanApprovalForProtectedDomains": true
+      },
+      "createdAt": "2026-07-28T10:56:13.079Z",
+      "updatedAt": "2026-07-28T10:57:21.139Z",
+      "rootPath": "/Users/can/Downloads/devcourt-v0.9-2.1",
+      "ref": "HEAD",
+      "targetBranch": null,
+      "snapshotMode": "working_tree"
+    },
+    {
+      "id": "PRJ-8bd389a1-dc4d-4090-a9cf-f1444b107e5c",
+      "name": "COSMOSKIN",
+      "kind": "local",
+      "vertical": "commerce",
+      "mode": "read_only_audit",
+      "branchStrategy": "selected_branch",
+      "createAgentBranch": true,
+      "enabledSkills": [
+        "commerce-architect",
+        "technical-seo",
+        "crm-lifecycle",
+        "design-system",
+        "accessibility",
+        "application-security",
+        "test-regression",
+        "performance",
+        "debugging-reliability",
+        "devops-release",
+        "growth-marketing",
+        "paid-media",
+        "conversion-cro",
+        "content-merchandising",
+        "analytics-measurement",
+        "privacy-consent",
+        "product-strategy"
+      ],
+      "releaseGates": {
+        "openP0Allowed": 0,
+        "openP1Allowed": 0,
+        "criticalJourneyPassRate": 100,
+        "minimumOverallScore": 85,
+        "minimumSecurityScore": 90,
+        "minimumTestingScore": 85,
+        "automaticMerge": false,
+        "humanApprovalForProtectedDomains": true
+      },
+      "createdAt": "2026-07-28T10:57:10.744Z",
+      "updatedAt": "2026-07-28T10:57:21.139Z",
+      "rootPath": "/Users/can/Documents/GitHub/cosmoskin",
+      "ref": "main",
+      "targetBranch": "design/smart-routine-ecosystem-v1",
+      "snapshotMode": "committed_ref"
+    }
+  ],
+  "preferences": {
+    "locale": "tr-TR",
+    "autoRefreshSeconds": 30,
+    "theme": "system"
+  }
+}

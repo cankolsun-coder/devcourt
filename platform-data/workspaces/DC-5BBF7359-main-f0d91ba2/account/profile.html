@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+
+<html lang="tr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Hesabım | COSMOSKIN</title>
+<meta content="noindex, nofollow, noarchive" name="robots"/>
+<link href="/favicon.png" rel="icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="/assets/style.css?v=20260503-order-tracking-final" rel="stylesheet"/>
+<link href="/assets/cosmoskin-fixes.css?v=20260510-newsletter" rel="stylesheet"/>
+<link href="/assets/phase6-commerce.css?v=20260503-ratingux" rel="stylesheet"/>
+<link href="/assets/account-premium.css?v=20260718-club-mini1" rel="stylesheet"/>
+<link href="/assets/mobile-redesign.css?v=20260512-reference-ui" rel="stylesheet"/>
+<link href="/assets/master-upgrade.css?v=20260718-inspect-stretch1" rel="stylesheet"/>
+<meta content="Hesabım: seçilmiş K-Beauty ürünleri, şeffaf stok bilgisi ve güvenli alışveriş deneyimi COSMOSKIN’de." name="description"/>
+<link href="https://www.cosmoskin.com.tr/account/profile.html" rel="canonical"/>
+<link href="/assets/legal-modal.css?v=20260626-launch" rel="stylesheet"/>
+  <link rel="stylesheet" href="/assets/cosmoskin-final-uat-fix.css?v=20260629-uat-v3-searchicon">
+<link href="/assets/cosmoskin-mobile-redesign-v1.css?v=20260718-club-mini1" rel="stylesheet"/>
+<link href="/assets/account-desktop-redesign.css?v=20260724-desktop-v2-final" rel="stylesheet"/>
+</head>
+<body class="account-page account-premium-page">
+<div class="announcement"><div class="marquee"><span>Türkiye Geneli Hızlı Gönderim</span><span>Orijinal K-Beauty Seçkisi</span><span>Güvenli Ödeme</span><span>2.500 TL Üzeri Ücretsiz Kargo</span></div></div>
+<header class="header account-header">
+<a aria-label="COSMOSKIN anasayfa" class="brand" href="/index.html">
+<img alt="COSMOSKIN logo" class="brand-logo" src="/assets/logo-mark.png"/>
+<span class="brand-word">COSMOSKIN</span>
+</a>
+<nav aria-label="Hesap navigasyonu" class="site-nav">
+<div class="nav-shell">
+<ul class="nav">
+<li><a href="/collections/bestsellers.html">Öne Çıkanlar</a></li>
+<li><a href="/routine.html">Rutinler</a></li>
+<li><a href="/contact.html">Destek</a></li>
+</ul>
+</div>
+</nav>
+<div class="header-tools">
+<a class="btn btn-secondary account-return-btn" href="/allproducts.html">Alışverişe Dön</a>
+<a aria-label="Favoriler" class="tool-btn" data-favorites-link="true" href="/account/profile.html?tab=favorites"><svg fill="none" viewbox="0 0 24 24"><path d="M12.1 20.3 4.9 13.4a4.8 4.8 0 0 1 6.8-6.8l.3.3.3-.3a4.8 4.8 0 1 1 6.8 6.8l-7.2 6.9a.6.6 0 0 1-.8 0Z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg></a>
+</div>
+</header>
+<main class="cs-account-shell" data-state="loading" id="accountApp">
+<section aria-live="polite" class="cs-account-loading container" id="accountLoading">
+<div class="cs-loading-card cs-loading-card--premium"><div class="cs-skeleton-line w-30"></div><div class="cs-skeleton-line w-70"></div><div class="cs-skeleton-grid"><span></span><span></span><span></span></div></div>
+</section>
+<section class="cs-account-layout container" hidden="" id="accountLayout">
+<aside aria-label="Hesap menüsü" class="cs-account-sidebar">
+<div class="cs-profile-card">
+<div class="cs-profile-avatar" id="accountAvatar">CS</div>
+<div class="cs-profile-info"><strong id="accountName">Hesap bilgisi yükleniyor</strong><span id="accountEmail">—</span><small id="accountMemberSince">Üyelik bilgisi hazırlanıyor</small></div>
+</div>
+<nav class="cs-account-nav" id="accountNav" aria-label="Hesap bölümleri"></nav>
+<button class="cs-logout" id="logoutBtn" type="button">Çıkış Yap</button>
+</aside>
+<div class="cs-account-content" aria-live="polite"></div>
+</section>
+</main>
+<div aria-live="polite" class="cs-toast" id="accountToast" role="status"></div>
+<footer class="footer">
+<section aria-labelledby="csNewsletterTitle" class="footer-newsletter">
+  <div class="footer-newsletter__copy">
+    <p class="footer-newsletter__kicker">COSMOSKIN Journal</p>
+    <h2 class="footer-newsletter__title" id="csNewsletterTitle">Yeni seçkiler ve bakım notları, ilk senin posta kutunda.</h2>
+    <p class="footer-newsletter__lede">COSMOSKIN Journal, kampanya, ürün önerileri ve cilt bakım seçkileri hakkında e-posta almak için kaydol.</p>
+  </div>
+  <form action="/api/newsletter/subscribe" class="footer-newsletter__form" data-newsletter-form="" data-newsletter-source="footer" method="post" novalidate="">
+    <label class="footer-newsletter__field" for="csNewsletterEmail">
+      <span class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%)">E-posta adresi</span>
+      <input autocomplete="email" id="csNewsletterEmail" name="email" placeholder="E-posta adresin" required="" type="email"/>
+    </label>
+    <button class="footer-newsletter__btn" type="submit"><span>Kaydol</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+    <p class="footer-newsletter__note">COSMOSKIN Journal formunu göndererek kampanya, ürün önerileri ve cilt bakım seçkileri hakkında e-posta almak için açık izin vermiş olursunuz. İzninizi dilediğiniz zaman e-postalardaki abonelikten çık bağlantısı üzerinden geri alabilirsiniz. Detaylar: <a href="/legal/ticari-elektronik-ileti-izni.html">Ticari Elektronik İleti Onayı</a> ve <a href="/legal/kvkk-aydinlatma-metni.html">KVKK Aydınlatma Metni</a>.</p>
+    <p aria-live="polite" class="footer-newsletter__status" data-newsletter-status=""></p>
+  </form>
+</section>
+<div class="container footer-grid">
+  <div>
+    <a class="brand footer-brandlock" href="/index.html"><span class="brand-word">COSMOSKIN</span></a>
+    <p class="footer-copy">COSMOSKIN, orijinal Kore cilt bakım ürünlerini seçilmiş markalar, şeffaf fiyatlama ve güvenli alışveriş deneyimiyle sunar.</p>
+  </div>
+  <div class="footer-col">
+    <h5>Kurumsal</h5>
+    <a href="/hakkimizda.html">Hakkımızda</a>
+    <a href="/cosmoskin-club.html">COSMOSKIN Club</a>
+    <a href="/contact.html">İletişim / Destek Merkezi</a>
+    <a href="https://etbis.ticaret.gov.tr/tr/SiteSorgulamaSonuc?siteId=42e611d4-51da-453d-a68a-90cb532f89dd" target="_blank" rel="noopener noreferrer">ETBİS Bilgilendirme</a>
+  </div>
+  <div class="footer-col">
+    <h5>Yardım</h5>
+    <a href="/legal/teslimat-ve-kargo.html">Teslimat ve Kargo</a>
+    <a href="/legal/iade-ve-cayma-politikasi.html">İade ve Cayma</a>
+    <a href="/odeme-ve-guvenlik.html">Ödeme ve Güvenlik</a>
+    <a href="/index.html#faq">Sıkça Sorulan Sorular</a>
+  </div>
+  <div class="footer-col">
+    <h5>Yasal</h5>
+    <a href="/legal/on-bilgilendirme-formu.html">Ön Bilgilendirme Formu</a>
+    <a href="/legal/mesafeli-satis-sozlesmesi.html">Mesafeli Satış Sözleşmesi</a>
+    <a href="/legal/kvkk-aydinlatma-metni.html">KVKK Aydınlatma Metni</a>
+    <a href="/legal/gizlilik-ve-guvenlik-politikasi.html">Gizlilik Politikası</a>
+    <a href="/legal/cerez-politikasi.html">Çerez Politikası</a>
+    <a href="/legal/uyelik-sozlesmesi.html">Üyelik Sözleşmesi</a>
+    <a href="/legal/cosmoskin-club-kurallari.html">COSMOSKIN Club Kuralları</a>
+    <a href="/legal/ticari-elektronik-ileti-izni.html">Ticari Elektronik İleti Onayı</a>
+    <a href="/legal/acik-riza-metni.html">Açık Rıza Metni</a>
+    <a href="/legal/veri-sahibi-basvuru-formu.html">Veri Sahibi Başvuru Formu</a>
+  </div>
+  <div class="footer-col footer-col--contact">
+    <h5>Destek</h5>
+    <a href="mailto:destek@cosmoskin.com.tr">destek@cosmoskin.com.tr</a>
+    <a href="/contact.html">Destek Merkezi</a>
+    <span>İstanbul, Türkiye</span>
+    <div aria-label="COSMOSKIN sosyal medya" class="footer-socials">
+      <a aria-label="COSMOSKIN Instagram" class="footer-social-link" href="https://instagram.com/cosmoskin.tr" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" class="footer-social-icon" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg></a>
+      <a aria-label="COSMOSKIN TikTok" class="footer-social-link" href="https://www.tiktok.com/@cosmoskin.tr" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" class="footer-social-icon" viewBox="0 0 24 24"><path d="M14.2 4c.45 2.55 1.9 4.18 4.55 4.42v3.05a7.2 7.2 0 0 1-4.5-1.46v5.65c0 3.1-2.18 5.34-5.26 5.34-2.77 0-4.99-1.94-4.99-4.62 0-2.83 2.37-4.78 5.34-4.78.42 0 .84.04 1.24.13v3.16a3.14 3.14 0 0 0-1.13-.2c-1.23 0-2.17.68-2.17 1.65 0 .94.78 1.56 1.81 1.56 1.18 0 1.96-.7 1.96-2.18V4h3.15Z" fill="currentColor"/></svg></a>
+    </div>
+  </div>
+</div>
+<div class="container footer-trustbar">
+  <div class="footer-payment-block">
+    <span class="footer-meta-label">Ödeme Yöntemleri</span>
+    <div aria-label="iyzico, Visa, Mastercard, Troy ve Havale/EFT ödeme yöntemleri" class="payment-logos">
+      <span aria-label="iyzico" class="payment-logo payment-logo--iyzico"><img alt="iyzico" loading="lazy" src="/assets/img/payments/iyzico-monochrome.svg"/></span>
+      <span aria-label="Visa" class="payment-logo payment-logo--visa"><img alt="Visa" loading="lazy" src="/assets/img/payments/visa.svg"/></span>
+      <span aria-label="Mastercard" class="payment-logo payment-logo--mastercard"><img alt="Mastercard" loading="lazy" src="/assets/img/payments/mastercard.svg"/></span>
+      <span aria-label="Troy" class="payment-logo payment-logo--troy"><img alt="Troy" loading="lazy" src="/assets/img/payments/troy.svg"/></span>
+      <span aria-label="Havale/EFT" class="payment-logo payment-logo--bank-transfer">Havale/EFT</span>
+    </div>
+    <p class="footer-meta-copy">Kart ödemeleri güvenli ödeme altyapısı üzerinden yürütülür. COSMOSKIN kart bilgilerini doğrudan saklamaz.</p>
+  </div>
+  <div class="footer-security-block">
+    <span class="footer-meta-label">Güvenlik &amp; Sipariş</span>
+    <div class="footer-badges">
+      <span class="footer-badge-item footer-badge-item--secure"><svg aria-hidden="true" class="footer-badge-svg" viewBox="0 0 24 24"><path d="M12 21s7-3.4 7-10V5.6L12 3 5 5.6V11c0 6.6 7 10 7 10Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55"/><path d="m8.7 12.2 2.1 2.1 4.7-5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55"/></svg><b>Güvenli Ödeme</b></span>
+      <span class="footer-badge-item footer-badge-item--original"><svg aria-hidden="true" class="footer-badge-svg" viewBox="0 0 24 24"><path d="M12 3.5 14.2 8l4.8.7-3.5 3.4.8 4.8L12 14.6l-4.3 2.3.8-4.8L5 8.7 9.8 8 12 3.5Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.45"/><path d="m9.5 12.1 1.6 1.6 3.5-3.8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.45"/></svg><b>Orijinal Ürün</b></span>
+      <span class="footer-badge-item footer-badge-item--delivery"><svg aria-hidden="true" class="footer-badge-svg" viewBox="0 0 24 24"><path d="M3.5 7h10.2v8.4H3.5V7Zm10.2 3h3.4l3.4 3.4v2h-6.8V10Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M6.8 18.2a1.8 1.8 0 1 0 0-3.6 1.8 1.8 0 0 0 0 3.6Zm10.8 0a1.8 1.8 0 1 0 0-3.6 1.8 1.8 0 0 0 0 3.6Z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><b>DHL Teslimat</b></span>
+      <a class="footer-etbis-badge footer-badge-item footer-badge-item--etbis" href="https://etbis.ticaret.gov.tr/tr/SiteSorgulamaSonuc?siteId=42e611d4-51da-453d-a68a-90cb532f89dd" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="footer-badge-svg" viewBox="0 0 24 24"><path d="M7 3.8h10a1.5 1.5 0 0 1 1.5 1.5v15l-2.2-1.2-2.1 1.2-2.2-1.2-2.2 1.2-2.1-1.2-2.2 1.2v-15A1.5 1.5 0 0 1 7 3.8Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.45"/><path d="M8.5 8h7M8.5 11.2h7M8.5 14.4h4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.45"/></svg><b>ETBİS’e Kayıtlıdır</b></a>
+    </div>
+  </div>
+</div>
+<div class="footer-bottom">
+  <span>© 2026 COSMOSKIN</span>
+  <span>Seçilmiş K-Beauty</span>
+</div>
+</footer>
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="cartDrawer"><div class="drawer-head"><div class="drawer-title">Sepet</div><button class="icon-close close-any">×</button></div><div class="cart-items" id="cartItems"></div><div class="cart-summary"><div class="sum-row"><span>Ürün Toplamı (KDV dahil)</span><strong id="cartSubtotal">₺0</strong></div><div class="sum-row"><span>Dahil olan KDV</span><strong id="cartVat">₺0</strong></div><div class="sum-row"><span>Kargo</span><strong id="cartShipping">₺0</strong></div><div class="sum-row total"><span>Ödenecek Toplam</span><strong id="cartTotal">₺0</strong></div><a class="btn btn-primary" href="/checkout.html">Ödemeye Geç</a></div></aside>
+<aside class="drawer" id="accountDrawer"><div class="drawer-head"><div class="drawer-title">Hesap</div><button class="icon-close close-any">×</button></div><div class="account-state" id="accountState"></div><div class="account-actions" id="accountActions"><button class="btn btn-primary" data-auth-tab="loginPanel" data-open-auth="">Giriş Yap</button><button class="btn btn-secondary" data-auth-tab="registerPanel" data-open-auth="">Kayıt Ol</button></div></aside>
+<div class="modal" id="accountModal"><div class="modal-card"><div class="modal-head"><div><h2>COSMOSKIN hesabı</h2><div class="account-mini">Sipariş, adres ve Club bilgilerin için giriş yap.</div></div><button class="icon-close close-any">×</button></div><div class="tab-row"><button class="tab-btn active" data-tab="loginPanel">Giriş Yap</button><button class="tab-btn" data-tab="registerPanel">Hesap Oluştur</button></div><div class="tab-panel active" id="loginPanel"><form class="form-grid compact" id="loginForm"><div class="field full"><label>E-posta</label><input id="loginEmail" placeholder="ornek@eposta.com" required="" type="email"/></div><div class="field full"><label>Şifre</label><div class="password-wrap"><input id="loginPassword" placeholder="Şifreniz" required="" type="password"/><button aria-label="Şifreyi göster" class="password-toggle" data-toggle-password="loginPassword" type="button">Göster</button></div></div><div class="field full form-inline"><label class="checkline"><input type="checkbox"/> Beni hatırla</label><a data-forgot-password="" href="/auth/reset.html">Şifremi unuttum</a></div><div class="field full"><button class="btn btn-primary" type="submit">Giriş Yap</button><div class="form-status" id="loginStatus"></div></div></form></div><div class="tab-panel" id="registerPanel"><form class="form-grid compact" id="registerForm"><div class="field"><label>Ad</label><input id="registerFirstName" required="" type="text"/></div><div class="field"><label>Soyad</label><input id="registerLastName" required="" type="text"/></div><div class="field full"><label>E-posta</label><input id="registerEmail" placeholder="ornek@eposta.com" required="" type="email"/></div><div class="field full"><label>Şifre</label><div class="password-wrap"><input id="registerPassword" minlength="8" placeholder="En az 8 karakter" required="" type="password"/><button aria-label="Şifreyi göster" class="password-toggle" data-toggle-password="registerPassword" type="button">Göster</button></div></div><div class="field full"><label class="checkline"><input name="membership_terms" required="" type="checkbox"/> <a href="/legal/uyelik-sozlesmesi.html" data-legal-document="uyelik-sozlesmesi" data-legal-version="legal-20260702">Üyelik Sözleşmesi</a>’ni okudum.</label></div><div class="field full"><button class="btn btn-primary" type="submit">Hesap Oluştur</button><div class="form-status" id="registerStatus"></div></div></form></div></div></div>
+<script src="/assets/products-data.js?v=20260718-inspect-full1"></script>
+<script src="/assets/skin-profile-store.js?v=20260516-profile-store"></script>
+<script src="/assets/routine-data-model.js?v=20260702-routine-sync"></script>
+<script>
+(function () {
+  var SKIN_LABELS = { kuru:'Kuru cilt', yagli:'Yağlı cilt', karma:'Karma cilt', hassas:'Hassas cilt', normal:'Normal cilt' };
+  var SENS_LABELS = { dusuk:'Düşük hassasiyet', orta:'Orta hassasiyet', yuksek:'Yüksek hassasiyet' };
+  var GOAL_LABELS = { nem:'Nem', bariyer:'Bariyer', isilti:'Işıltı', leke:'Leke görünümü', akne:'Dönemsel pürüz görünümü', hassasiyet:'Cilt konforu', gozenek:'Gözenek', parlaklik:'Parlaklık' };
+  var STYLE_LABELS = { minimal:'Minimal rutin', dengeli:'Dengeli rutin', kapsamli:'Kapsamlı rutin' };
+
+  function render(profile) {
+    var card = document.querySelector('[data-skin-profile-widget]');
+    if (!card) return;
+    var headline = card.querySelector('[data-skin-headline]');
+    var meta = card.querySelector('[data-skin-meta]');
+    if (!profile || !profile.skinType) {
+      headline.textContent = 'Profilini oluştur';
+      meta.innerHTML = '<p>Cilt tipini ve hedeflerini kaydet; rutin önerilerin sana göre güncellensin.</p>';
+      return;
+    }
+    var parts = [];
+    if (SKIN_LABELS[profile.skinType]) parts.push(SKIN_LABELS[profile.skinType]);
+    if (SENS_LABELS[profile.sensitivity]) parts.push(SENS_LABELS[profile.sensitivity]);
+    if (STYLE_LABELS[profile.routineStyle]) parts.push(STYLE_LABELS[profile.routineStyle]);
+    headline.textContent = SKIN_LABELS[profile.skinType] || 'Cilt profilim';
+    var goals = [profile.primaryGoal, profile.secondaryGoal].filter(Boolean).map(function (g) { return GOAL_LABELS[g] || g; });
+    var html = '';
+    if (parts.length) html += '<p>' + parts.join(' · ') + '</p>';
+    if (goals.length) html += '<p><strong>Hedefler:</strong> ' + goals.join(', ') + '</p>';
+    if (profile.updatedAt) {
+      try {
+        var dt = new Date(profile.updatedAt);
+        var fmt = new Intl.DateTimeFormat('tr-TR', { day:'numeric', month:'long', year:'numeric' }).format(dt);
+        html += '<p class="cs-skin-profile-stamp">Son güncelleme: ' + fmt + '</p>';
+      } catch (e) {}
+    }
+    meta.innerHTML = html || '<p>Profilini güncellemek için Profili Düzenle\'ye dokun.</p>';
+  }
+
+  function init() {
+    if (!window.COSMOSKINSkinProfile) return;
+    render(window.COSMOSKINSkinProfile.get());
+    window.COSMOSKINSkinProfile.subscribe(render);
+    window.addEventListener('cosmoskin:skin-profile-change', function (e) { render(e.detail); });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+</script>
+<script src="/api/public-config?v=20260627-auth-config"></script>
+<script src="/assets/site-config.js?v=20260719-auth2"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="/assets/app.js?v=20260616-stockfix"></script>
+<script src="/assets/auth.js?v=20260627-auth-hotfix" type="module"></script>
+<script src="/assets/auth-ui-hotfix.js?v=20260717-auth-overlay-hoist"></script>
+<script src="/assets/account-dashboard.js?v=20260724-desktop-v2-final"></script>
+<script src="/assets/mobile.js?v=20260425f"></script>
+<script defer="True" src="/assets/phase6-commerce.js?v=20260616-stockfix"></script><script defer="" src="/assets/cosmoskin-newsletter.js?v=20260510-newsletter"></script>
+<script defer="" src="/assets/mobile-redesign.js?v=20260715-bestsellers-final"></script>
+<script defer="" src="/assets/inventory-client.js?v=20260718-favs-v6"></script>
+<script defer="" src="/assets/master-upgrade.js?v=20260513-master"></script>
+<script defer="" src="/assets/routine-route-bridge.js?v=20260516-routefix"></script>
+<script src="/assets/site-chrome.js"></script><script src="/assets/bottom-nav.js"></script><script defer src="/assets/legal-modal.js?v=20260626-launch"></script>
+  <script defer src="/assets/cosmoskin-final-uat-fix.js?v=20260629-uat-final"></script>
+<script defer src="/assets/cosmoskin-mobile-redesign-v1.js?v=20260718-security-studio"></script>
+</body>
+</html>

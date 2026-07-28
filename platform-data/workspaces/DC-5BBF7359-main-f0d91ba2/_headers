@@ -1,0 +1,94 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://challenges.cloudflare.com 'unsafe-inline'; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://*.supabase.co https://api.brevo.com https://www.google-analytics.com https://region1.google-analytics.com https://*.iyzipay.com https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com https://*.iyzipay.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self' https://*.iyzipay.com
+  X-XSS-Protection: 1; mode=block
+
+/api/*
+  Cache-Control: no-store, max-age=0
+  X-Robots-Tag: noindex, nofollow, noarchive
+
+/assets/*.css
+  Cache-Control: public, max-age=0, must-revalidate
+
+/assets/*.js
+  Cache-Control: public, max-age=0, must-revalidate
+
+/assets/img/*
+  Cache-Control: public, max-age=2592000
+
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/admin/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store, private, max-age=0
+
+/account/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store, private, max-age=0
+
+/auth/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store, private, max-age=0
+
+/cart.html
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store, private, max-age=0
+
+/cart
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store, private, max-age=0
+
+/checkout.html
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store, private, max-age=0
+
+/checkout
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store, private, max-age=0
+
+/favorites.html
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store, private, max-age=0
+
+/favorites
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store, private, max-age=0
+
+/order-tracking.html
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store, private, max-age=0
+
+/order-tracking
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store, private, max-age=0
+
+/payment/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store, private, max-age=0
+
+/supabase-email-template.html
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store, private, max-age=0
+
+/supabase-email-template
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store, private, max-age=0
+
+/email-previews/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store, private, max-age=0
+
+/qa/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store, private, max-age=0
+
+/snippets/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store, private, max-age=0

@@ -1,0 +1,2588 @@
+{
+  "anua-heartleaf-77-soothing-toner": {
+    "title": "Heartleaf 77% Soothing Toner kimler için uygun?",
+    "brand": "Anua",
+    "name": "Heartleaf 77% Soothing Toner",
+    "category": "Tonik & Essence",
+    "kind": "toner",
+    "idealSkinTypes": [
+      "Hassas cilt",
+      "Karma cilt",
+      "Yağlı cilt",
+      "Kızarıklık eğilimi"
+    ],
+    "benefits": [
+      "Yatıştırıcı his",
+      "Nem dengesi",
+      "Hafif sulu doku",
+      "Temizlik sonrası hazırlık"
+    ],
+    "lead": "Heartleaf 77% Soothing Toner; Houttuynia Cordata/Heartleaf özü odağıyla cildi temizleme sonrası sakin, nemli ve dengeli hissettirmek için konumlanan hafif yapılı bir toniktir.",
+    "editorNote": "COSMOSKIN notu: Su gibi ince toner karakteriyle Tonik & Essence adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Heartleaf 77% Extract",
+        "description": "Ciltte kızarıklık ve hassasiyet hissini yatıştırmaya yardımcı bitkisel öz odağı."
+      },
+      {
+        "name": "Sulu toner bazı",
+        "description": "Hızlı emilen, katmanlanabilir ve ağırlık yapmayan nem hissi verir."
+      },
+      {
+        "name": "Düşük iritasyon rutini",
+        "description": "Günlük kullanıma uygun sade tonik adımı olarak rutin geçişini yumuşatır."
+      }
+    ],
+    "usageTime": "Sabah & Akşam",
+    "usage": "Temizleme sonrası avuç içine veya pamukla uygulanır; hassas ciltlerde ovalamadan bastırarak kullanılabilir.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Toner",
+        "icon": "/assets/icons/guide/toner.svg",
+        "current": true
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": false
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": false
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/anua-heartleaf-77-soothing-toner-ingredient-texture.png",
+      "product": "/assets/img/products/anua/anua-heartleaf-77-soothing-toner-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/toner-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/toner-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/anua-heartleaf-77-soothing-toner-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/anua/anua-heartleaf-77-soothing-toner-card.webp",
+        "/assets/img/ingredients/anua-heartleaf-77-soothing-toner-ingredient-texture.png"
+      ]
+    },
+    "texture": "Su gibi ince toner",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Hassas ciltlerde ilk kullanım öncesi yama testi önerilir."
+  },
+  "anua-heartleaf-pore-control-cleansing-oil": {
+    "title": "Heartleaf Pore Control Cleansing Oil kimler için uygun?",
+    "brand": "Anua",
+    "name": "Heartleaf Pore Control Cleansing Oil",
+    "category": "Temizleyiciler",
+    "kind": "cleanser",
+    "idealSkinTypes": [
+      "Karma cilt",
+      "Yağlı cilt",
+      "SPF kullananlar",
+      "Gözenek görünümü"
+    ],
+    "benefits": [
+      "SPF/makyaj çözme",
+      "Sebum arındırma",
+      "Emülsifiye doku",
+      "İlk temizlik adımı"
+    ],
+    "lead": "Heartleaf Pore Control Cleansing Oil; güneş kremi, makyaj ve sebum kalıntılarını çözmeye yardımcı, suyla sütlü forma dönen yağ bazlı ilk temizlik adımıdır.",
+    "editorNote": "COSMOSKIN notu: Şeffaf temizleme yağı karakteriyle Temizleyiciler adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Heartleaf Extract",
+        "description": "Temizleme sırasında cilt konforunu destekleyen bitkisel öz odağı."
+      },
+      {
+        "name": "Bitkisel yağ bazlı temizleme",
+        "description": "SPF ve makyaj kalıntılarını çözmeye yardımcı kaygan doku."
+      },
+      {
+        "name": "Emülsifiye formül",
+        "description": "Su ile temas edince sütlü forma dönüşerek daha kolay durulanır."
+      }
+    ],
+    "usageTime": "Sabah & Akşam",
+    "usage": "Kuru cilde masaj yapın, su ekleyerek emülsifiye edin ve durulayın; ardından su bazlı temizleyiciyle çift temizliği tamamlayın.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": true
+      },
+      {
+        "label": "Toner",
+        "icon": "/assets/icons/guide/toner.svg",
+        "current": false
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": false
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": false
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/anua-heartleaf-pore-control-cleansing-oil-ingredient-texture.png",
+      "product": "/assets/img/products/anua/anua-heartleaf-pore-control-cleansing-oil-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/cleanser-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/cleanser-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/anua-heartleaf-pore-control-cleansing-oil-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/anua/anua-heartleaf-pore-control-cleansing-oil-card.webp",
+        "/assets/img/ingredients/anua-heartleaf-pore-control-cleansing-oil-ingredient-texture.png"
+      ]
+    },
+    "texture": "Şeffaf temizleme yağı",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Hassas ciltlerde ilk kullanım öncesi yama testi önerilir."
+  },
+  "beauty-of-joseon-relief-sun-spf50": {
+    "title": "Relief Sun: Rice + Probiotics SPF 50+ PA++++ kimler için uygun?",
+    "brand": "Beauty of Joseon",
+    "name": "Relief Sun: Rice + Probiotics SPF 50+ PA++++",
+    "category": "Güneş Koruyucular",
+    "kind": "sunscreen",
+    "idealSkinTypes": [
+      "Tüm cilt tipleri",
+      "Karma cilt",
+      "Normal cilt",
+      "Günlük SPF"
+    ],
+    "benefits": [
+      "SPF50+ PA++++",
+      "Beyaz izsiz bitiş",
+      "Nemli his",
+      "Makyaj altı konfor"
+    ],
+    "lead": "Relief Sun: Rice + Probiotics; pirinç özü ve grain/probiotic kompleks odağıyla günlük şehir rutini için hafif, nemli bitişli SPF50+ PA++++ güneş koruyucu deneyimi sunar.",
+    "editorNote": "COSMOSKIN notu: Hafif krem SPF karakteriyle Güneş Koruyucular adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Rice Extract 30%",
+        "description": "Cilde daha nemli, yumuşak ve konforlu bir görünüm desteği sunan pirinç özü odağı."
+      },
+      {
+        "name": "Grain Probiotics Complex",
+        "description": "Fermente tahıl kompleksiyle cilt bariyeri konforunu destekleyen bakım yaklaşımı."
+      },
+      {
+        "name": "Modern UV filtreleri",
+        "description": "Günlük yüksek koruma hedefiyle UVA/UVB koruma odağında formüle edilmiştir."
+      }
+    ],
+    "usageTime": "Sabah",
+    "usage": "Sabah rutininizin son adımı olarak yeterli miktarda uygulayın; gün içinde güneşe maruz kalma, terleme veya kurulanma sonrası yenileyin.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": false
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": false
+      },
+      {
+        "label": "SPF",
+        "icon": "/assets/icons/guide/shield.svg",
+        "current": true
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/beauty-of-joseon-relief-sun-spf50-ingredient-texture.png",
+      "product": "/assets/img/products/beauty-of-joseon/relief-sun-spf50-card.png",
+      "fallbackHeroBg": "/assets/img/guide/fallback/sunscreen-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/sunscreen-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/beauty-of-joseon-relief-sun-spf50-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/beauty-of-joseon/relief-sun-spf50-card.png",
+        "/assets/img/ingredients/beauty-of-joseon-relief-sun-spf50-ingredient-texture.png"
+      ]
+    },
+    "texture": "Hafif krem SPF",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Güneş koruyucular düzenli yenileme gerektirir; ürün ambalajındaki kullanım talimatını esas alın."
+  },
+  "beauty-of-joseon-glow-serum-propolis-niacinamide": {
+    "title": "Glow Serum: Propolis + Niacinamide kimler için uygun?",
+    "brand": "Beauty of Joseon",
+    "name": "Glow Serum: Propolis + Niacinamide",
+    "category": "Serum & Ampul",
+    "kind": "serum",
+    "idealSkinTypes": [
+      "Karma cilt",
+      "Yağlı cilt",
+      "Işıltı arayanlar",
+      "Sebum dengesi"
+    ],
+    "benefits": [
+      "Propolis odağı",
+      "Niacinamide",
+      "Işıltılı görünüm",
+      "Sebum dengesi"
+    ],
+    "lead": "Glow Serum: Propolis + Niacinamide; cilde canlı ve dengeli bir görünüm kazandırmayı hedefleyen, propolis özü ve niacinamide odağına sahip parlak bitişli bir serumdur.",
+    "editorNote": "COSMOSKIN notu: Bal parlaklığında serum karakteriyle Serum & Ampul adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Propolis Extract",
+        "description": "Cildi beslenmiş, daha canlı ve konforlu göstermeye yardımcı bakım özü."
+      },
+      {
+        "name": "Niacinamide",
+        "description": "Ton eşitsizliği görünümü ve sebum dengesi odağında destek sağlar."
+      },
+      {
+        "name": "Bal benzeri serum dokusu",
+        "description": "Yapışkan hissi azaltılmış, parlak ve yumuşak bitişli serum deneyimi."
+      }
+    ],
+    "usageTime": "Rutine göre",
+    "usage": "Tonik/essence sonrası 2-3 damla uygulayın; gündüz kullanımında SPF ile tamamlayın.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Toner",
+        "icon": "/assets/icons/guide/toner.svg",
+        "current": false
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": true
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": false
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/beauty-of-joseon-glow-serum-propolis-niacinamide-ingredient-texture.png",
+      "product": "/assets/img/products/beauty-of-joseon/beauty-of-joseon-glow-serum-propolis-niacinamide-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/serum-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/serum-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/beauty-of-joseon-glow-serum-propolis-niacinamide-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/beauty-of-joseon/beauty-of-joseon-glow-serum-propolis-niacinamide-card.webp",
+        "/assets/img/ingredients/beauty-of-joseon-glow-serum-propolis-niacinamide-ingredient-texture.png"
+      ]
+    },
+    "texture": "Bal parlaklığında serum",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Hassas ciltlerde ilk kullanım öncesi yama testi önerilir."
+  },
+  "beauty-of-joseon-glow-deep-serum": {
+    "title": "Glow Deep Serum: Rice + Arbutin kimler için uygun?",
+    "brand": "Beauty of Joseon",
+    "name": "Glow Deep Serum: Rice + Arbutin",
+    "category": "Serum & Ampul",
+    "kind": "serum",
+    "idealSkinTypes": [
+      "Leke görünümü",
+      "Mat cilt",
+      "Normal cilt",
+      "Karma cilt"
+    ],
+    "benefits": [
+      "Rice Bran Water",
+      "Alpha-Arbutin",
+      "Ton görünümü",
+      "Nemli parlaklık"
+    ],
+    "lead": "Glow Deep Serum: Rice + Arbutin; pirinç suyu ve alpha-arbutin odağıyla daha aydınlık, daha eşit görünümlü bir cilt rutini isteyenler için hafif serum adımıdır.",
+    "editorNote": "COSMOSKIN notu: Hafif parlak serum karakteriyle Serum & Ampul adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Rice Bran Water",
+        "description": "Cildi nemli ve daha aydınlık göstermeye yardımcı pirinç suyu odağı."
+      },
+      {
+        "name": "Alpha-Arbutin",
+        "description": "Ton eşitsizliği ve koyu leke görünümü odağında kullanılan bakım bileşeni."
+      },
+      {
+        "name": "Hafif serum bazı",
+        "description": "Günlük rutinde kolay katmanlanabilen, nemli bitişli yapı."
+      }
+    ],
+    "usageTime": "Rutine göre",
+    "usage": "Tonik sonrası ince bir kat uygulayın; hassasiyet varsa gün aşırı başlayın ve gündüz SPF kullanın.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Toner",
+        "icon": "/assets/icons/guide/toner.svg",
+        "current": false
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": true
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": false
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/beauty-of-joseon-glow-deep-serum-ingredient-texture.png",
+      "product": "/assets/img/products/beauty-of-joseon/beauty-of-joseon-glow-deep-serum-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/serum-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/serum-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/beauty-of-joseon-glow-deep-serum-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/beauty-of-joseon/beauty-of-joseon-glow-deep-serum-card.webp",
+        "/assets/img/ingredients/beauty-of-joseon-glow-deep-serum-ingredient-texture.png"
+      ]
+    },
+    "texture": "Hafif parlak serum",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Hassas ciltlerde ilk kullanım öncesi yama testi önerilir."
+  },
+  "beauty-of-joseon-dynasty-cream": {
+    "title": "Dynasty Cream kimler için uygun?",
+    "brand": "Beauty of Joseon",
+    "name": "Dynasty Cream",
+    "category": "Nemlendiriciler",
+    "kind": "moisturizer",
+    "idealSkinTypes": [
+      "Kuru cilt",
+      "Normal cilt",
+      "Bariyer desteği",
+      "Nem kaybı"
+    ],
+    "benefits": [
+      "Nem bariyeri",
+      "Ginseng/rice odağı",
+      "Yumuşak bitiş",
+      "Besleyici krem"
+    ],
+    "lead": "Dynasty Cream; Beauty of Joseon’un daha zengin, besleyici nemlendirici adımı olarak cilde konfor, yumuşaklık ve nemli bitiş hissi vermek için konumlanır.",
+    "editorNote": "COSMOSKIN notu: Besleyici krem karakteriyle Nemlendiriciler adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Rice Bran Water",
+        "description": "Ciltte nemli ve daha pürüzsüz görünüm hissini destekleyen pirinç suyu odağı."
+      },
+      {
+        "name": "Ginseng Root Water",
+        "description": "Cilde canlılık ve bakım hissi veren geleneksel içerik yaklaşımı."
+      },
+      {
+        "name": "Besleyici krem bazı",
+        "description": "Nem kaybı hissini azaltmaya ve bariyer konforunu desteklemeye yardımcı zengin yapı."
+      }
+    ],
+    "usageTime": "Sabah & Akşam",
+    "usage": "Serum sonrası yeterli miktarda uygulayın; sabah kullanımında SPF ile tamamlayın.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Toner",
+        "icon": "/assets/icons/guide/toner.svg",
+        "current": false
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": false
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": true
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/beauty-of-joseon-dynasty-cream-ingredient-texture.png",
+      "product": "/assets/img/products/beauty-of-joseon/beauty-of-joseon-dynasty-cream-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/moisturizer-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/moisturizer-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/beauty-of-joseon-dynasty-cream-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/beauty-of-joseon/beauty-of-joseon-dynasty-cream-card.webp",
+        "/assets/img/ingredients/beauty-of-joseon-dynasty-cream-ingredient-texture.png"
+      ]
+    },
+    "texture": "Besleyici krem",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Hassas ciltlerde ilk kullanım öncesi yama testi önerilir."
+  },
+  "beauty-of-joseon-green-plum-refreshing-cleanser": {
+    "title": "Green Plum Refreshing Cleanser kimler için uygun?",
+    "brand": "Beauty of Joseon",
+    "name": "Green Plum Refreshing Cleanser",
+    "category": "Temizleyiciler",
+    "kind": "cleanser",
+    "idealSkinTypes": [
+      "Karma cilt",
+      "Yağlı cilt",
+      "Günlük temizlik",
+      "Nazik arındırma"
+    ],
+    "benefits": [
+      "Green plum odağı",
+      "Düşük pH hissi",
+      "Günlük arındırma",
+      "Jel temizleyici"
+    ],
+    "lead": "Green Plum Refreshing Cleanser; günlük kullanımda cildi germeden arındırmayı hedefleyen, yeşil erik ve bitkisel ekstrakt odağına sahip jel temizleyicidir.",
+    "editorNote": "COSMOSKIN notu: Ferahlık veren jel karakteriyle Temizleyiciler adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Green Plum Water",
+        "description": "Ferahlık ve canlılık hissi veren yeşil erik suyu odağı."
+      },
+      {
+        "name": "Mung Bean Extract",
+        "description": "Nazik arındırma ve konforlu temizlik hissi için destekleyici bitkisel içerik."
+      },
+      {
+        "name": "Jel temizleme bazı",
+        "description": "Sabah/akşam rutinde suyla köpüren hafif temizlik adımı."
+      }
+    ],
+    "usageTime": "Sabah & Akşam",
+    "usage": "Islak cilde nazikçe masaj yapın, köpürtün ve ılık suyla durulayın.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": true
+      },
+      {
+        "label": "Toner",
+        "icon": "/assets/icons/guide/toner.svg",
+        "current": false
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": false
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": false
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/beauty-of-joseon-green-plum-refreshing-cleanser-ingredient-texture.png",
+      "product": "/assets/img/products/beauty-of-joseon/beauty-of-joseon-green-plum-refreshing-cleanser-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/cleanser-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/cleanser-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/beauty-of-joseon-green-plum-refreshing-cleanser-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/beauty-of-joseon/beauty-of-joseon-green-plum-refreshing-cleanser-card.webp",
+        "/assets/img/ingredients/beauty-of-joseon-green-plum-refreshing-cleanser-ingredient-texture.png"
+      ]
+    },
+    "texture": "Ferahlık veren jel",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Hassas ciltlerde ilk kullanım öncesi yama testi önerilir."
+  },
+  "by-wishtrend-pure-vitamin-c-21-5-serum": {
+    "title": "Pure Vitamin C 21.5% Advanced Serum kimler için uygun?",
+    "brand": "By Wishtrend",
+    "name": "Pure Vitamin C 21.5% Advanced Serum",
+    "category": "Serum & Ampul",
+    "kind": "serum",
+    "idealSkinTypes": [
+      "Leke görünümü",
+      "Mat cilt",
+      "İleri seviye aktif bakım"
+    ],
+    "benefits": [
+      "21.5% Vitamin C",
+      "Aydınlık görünüm",
+      "Ton eşitsizliği",
+      "Aktif bakım"
+    ],
+    "lead": "Pure Vitamin C 21.5% Advanced Serum; yüksek C vitamini odağıyla ton eşitsizliği ve mat görünüm hedefleyen, aktif içerik deneyimi gerektiren güçlü bir serumdur.",
+    "editorNote": "COSMOSKIN notu: Sulu aktif serum karakteriyle Serum & Ampul adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Ascorbic Acid 21.5%",
+        "description": "Aydınlık görünüm ve ton eşitsizliği odağında güçlü aktif C vitamini bileşeni."
+      },
+      {
+        "name": "Sodium Hyaluronate",
+        "description": "Aktif serum kullanımında nem hissini destekleyen hyaluronik asit türevi."
+      },
+      {
+        "name": "Minimal aktif formül",
+        "description": "Hassas ciltlerde yavaş başlanması gereken yoğun aktif serum karakteri."
+      }
+    ],
+    "usageTime": "Rutine göre",
+    "usage": "Akşamları 1-2 damla ile başlayın; hassasiyet varsa seyrek kullanın. Gündüz mutlaka SPF uygulayın.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Toner",
+        "icon": "/assets/icons/guide/toner.svg",
+        "current": false
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": true
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": false
+      }
+    ],
+    "images": {
+      "heroBgCustom": "/assets/img/guide/by-wishtrend-pure-vitamin-c-21-5-serum/hero-bg.webp",
+      "ingredientVisualCustom": "/assets/img/ingredients/by-wishtrend-pure-vitamin-c-21-5-serum-ingredient-texture.png",
+      "product": "/assets/img/products/by-wishtrend/by-wishtrend-pure-vitamin-c-21-5-serum-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/serum-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/serum-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/by-wishtrend-pure-vitamin-c-21-5-serum-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/by-wishtrend/by-wishtrend-pure-vitamin-c-21-5-serum-card.webp",
+        "/assets/img/ingredients/by-wishtrend-pure-vitamin-c-21-5-serum-ingredient-texture.png"
+      ]
+    },
+    "texture": "Sulu aktif serum",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Aktif/asit/arındırıcı ürünlerde haftada birkaç kez başlayın; tahriş durumunda kullanımı azaltın ve gündüz SPF kullanın."
+  },
+  "cosrx-advanced-snail-96-mucin-essence": {
+    "title": "Advanced Snail 96 Mucin Power Essence kimler için uygun?",
+    "brand": "COSRX",
+    "name": "Advanced Snail 96 Mucin Power Essence",
+    "category": "Tonik & Essence",
+    "kind": "toner",
+    "idealSkinTypes": [
+      "Kuru cilt",
+      "Nem kaybı",
+      "Bariyer konforu",
+      "Hassasiyet"
+    ],
+    "benefits": [
+      "96.3% snail secretion filtrate",
+      "Esnek nem hissi",
+      "Parlak görünüm",
+      "Hafif essence"
+    ],
+    "lead": "Advanced Snail 96 Mucin Power Essence; yüksek oranda snail secretion filtrate odağıyla cilde esnek, nemli ve daha dolgun bir his vermek için kullanılan hafif essence adımıdır.",
+    "editorNote": "COSMOSKIN notu: Şeffaf essence jel karakteriyle Tonik & Essence adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Snail Secretion Filtrate 96.3%",
+        "description": "Cilde yoğun nem, konfor ve daha pürüzsüz görünüm hissi vermeye yardımcı ana içerik."
+      },
+      {
+        "name": "Sodyum Hyaluronate",
+        "description": "Nem tutma hissini destekleyen hyaluronik asit türevi."
+      },
+      {
+        "name": "Hafif essence bazı",
+        "description": "Yapışkanlığı dengelenmiş, serum öncesi/sonrası katmanlanabilir yapı."
+      }
+    ],
+    "usageTime": "Sabah & Akşam",
+    "usage": "Tonik sonrası 1-2 pompa uygulayın; cilt tarafından emildikten sonra serum veya nemlendiriciyle devam edin.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Toner",
+        "icon": "/assets/icons/guide/toner.svg",
+        "current": true
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": false
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": false
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/cosrx-advanced-snail-96-mucin-essence-ingredient-texture.png",
+      "product": "/assets/img/products/cosrx/cosrx-advanced-snail-96-mucin-essence-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/toner-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/toner-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/cosrx-advanced-snail-96-mucin-essence-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/cosrx/cosrx-advanced-snail-96-mucin-essence-card.webp",
+        "/assets/img/ingredients/cosrx-advanced-snail-96-mucin-essence-ingredient-texture.png"
+      ]
+    },
+    "texture": "Şeffaf essence jel",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Hassas ciltlerde ilk kullanım öncesi yama testi önerilir."
+  },
+  "cosrx-the-vitamin-c-23-serum": {
+    "title": "The Vitamin C 23 Serum kimler için uygun?",
+    "brand": "COSRX",
+    "name": "The Vitamin C 23 Serum",
+    "category": "Serum & Ampul",
+    "kind": "serum",
+    "idealSkinTypes": [
+      "Leke görünümü",
+      "Matlık",
+      "İleri aktif bakım"
+    ],
+    "benefits": [
+      "Vitamin C 23%",
+      "Vitamin E",
+      "Aydınlık görünüm",
+      "Aktif serum"
+    ],
+    "lead": "The Vitamin C 23 Serum; yüksek askorbik asit odağıyla matlık ve ton eşitsizliği görünümü hedefleyen, deneyimli rutinler için güçlü aktif serum adımıdır.",
+    "editorNote": "COSMOSKIN notu: Sulu C vitamini serum karakteriyle Serum & Ampul adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Ascorbic Acid 23%",
+        "description": "Aydınlık görünüm ve ton eşitsizliği odağıyla kullanılan güçlü C vitamini aktifi."
+      },
+      {
+        "name": "Tocotrienol / Vitamin E odağı",
+        "description": "Antioksidan bakım desteğiyle formül karakterini tamamlar."
+      },
+      {
+        "name": "Hafif aktif serum bazı",
+        "description": "Aktif içerik yoğunluğu nedeniyle hassas ciltlerde dikkatli başlanmalıdır."
+      }
+    ],
+    "usageTime": "Rutine göre",
+    "usage": "Akşam rutinde az miktarla başlayın; tahriş riskini azaltmak için diğer asit/retinoidlerle aynı rutinde kullanmayın.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Toner",
+        "icon": "/assets/icons/guide/toner.svg",
+        "current": false
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": true
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": false
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/cosrx-the-vitamin-c-23-serum-ingredient-texture.png",
+      "product": "/assets/img/products/cosrx/vitamin-c-23-serum-card.png",
+      "fallbackHeroBg": "/assets/img/guide/fallback/serum-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/serum-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/cosrx-the-vitamin-c-23-serum-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/cosrx/vitamin-c-23-serum-card.png",
+        "/assets/img/ingredients/cosrx-the-vitamin-c-23-serum-ingredient-texture.png"
+      ]
+    },
+    "texture": "Sulu C vitamini serum",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Aktif/asit/arındırıcı ürünlerde haftada birkaç kez başlayın; tahriş durumunda kullanımı azaltın ve gündüz SPF kullanın."
+  },
+  "cosrx-acne-pimple-master-patch": {
+    "title": "Acne Pimple Master Patch kimler için uygun?",
+    "brand": "COSRX",
+    "name": "Acne Pimple Master Patch",
+    "category": "Maskeler",
+    "kind": "spot",
+    "idealSkinTypes": [
+      "Akne eğilimi",
+      "Lokal bakım",
+      "Yağlı cilt"
+    ],
+    "benefits": [
+      "Hidrokolloid patch",
+      "Lokal koruma",
+      "Dokunmayı azaltma",
+      "Gece kullanımı"
+    ],
+    "lead": "Acne Pimple Master Patch; lokal sivilce görünümünü dış temaslardan korumaya ve bölgeyi daha kontrollü takip etmeye yardımcı hidrokolloid patch ürünüdür.",
+    "editorNote": "COSMOSKIN notu: İnce hidrokolloid patch karakteriyle Maskeler adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Hydrocolloid yapı",
+        "description": "Lokal bölgeyi kapatarak dış temas ve dokunma alışkanlığını azaltmaya yardımcı olur."
+      },
+      {
+        "name": "İnce patch formu",
+        "description": "Gece kullanımına ve lokal bakım adımına uygun pratik yapı."
+      },
+      {
+        "name": "Farklı boyutlar",
+        "description": "Farklı lokal bölge ihtiyaçlarına göre seçilebilir patch ölçüleri."
+      }
+    ],
+    "usageTime": "Rutine göre",
+    "usage": "Temiz ve kuru cilde uygulayın; patch beyazlaştığında veya ürün talimatına göre değiştirin.",
+    "routineSteps": [
+      {
+        "label": "Temizle",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Kurula",
+        "icon": "/assets/icons/guide/hand-drop.png",
+        "current": false
+      },
+      {
+        "label": "Patch",
+        "icon": "/assets/icons/guide/sparkle.svg",
+        "current": true
+      },
+      {
+        "label": "Rutin",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": false
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/cosrx-acne-pimple-master-patch-ingredient-texture.png",
+      "product": "/assets/img/products/cosrx/cosrx-acne-pimple-master-patch-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/spot-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/spot-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/cosrx-acne-pimple-master-patch-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/cosrx/cosrx-acne-pimple-master-patch-card.webp",
+        "/assets/img/ingredients/cosrx-acne-pimple-master-patch-ingredient-texture.png"
+      ]
+    },
+    "texture": "İnce hidrokolloid patch",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Hassas ciltlerde ilk kullanım öncesi yama testi önerilir."
+  },
+  "cosrx-aha-bha-clarifying-treatment-toner": {
+    "title": "AHA/BHA Clarifying Treatment Toner kimler için uygun?",
+    "brand": "COSRX",
+    "name": "AHA/BHA Clarifying Treatment Toner",
+    "category": "Tonik & Essence",
+    "kind": "toner",
+    "idealSkinTypes": [
+      "Gözenek görünümü",
+      "Akne eğilimi",
+      "Yağlı cilt",
+      "Doku pürüzü"
+    ],
+    "benefits": [
+      "AHA/BHA odağı",
+      "Arındırıcı tonik",
+      "Gözenek bakımı",
+      "Yavaş başlangıç"
+    ],
+    "lead": "AHA/BHA Clarifying Treatment Toner; cilt dokusu, gözenek ve sebum görünümü odağında kullanılan hafif asit tonik adımıdır.",
+    "editorNote": "COSMOSKIN notu: Sprey tonik karakteriyle Tonik & Essence adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "AHA/BHA kompleksi",
+        "description": "Ölü deri ve gözenek görünümü odağında kontrollü arındırıcı bakım sağlar."
+      },
+      {
+        "name": "Willow Bark Water",
+        "description": "Sebum ve gözenek görünümü odaklı bitkisel destek olarak konumlanır."
+      },
+      {
+        "name": "Sprey toner formu",
+        "description": "İnce uygulama ile rutine kontrollü şekilde eklenebilir."
+      }
+    ],
+    "usageTime": "Sabah & Akşam",
+    "usage": "Temizleme sonrası haftada 2-3 kez başlayın; gündüz mutlaka SPF kullanın.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Toner",
+        "icon": "/assets/icons/guide/toner.svg",
+        "current": true
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": false
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": false
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/cosrx-aha-bha-clarifying-treatment-toner-ingredient-texture.png",
+      "product": "/assets/img/products/cosrx/cosrx-aha-bha-clarifying-treatment-toner-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/toner-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/toner-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/cosrx-aha-bha-clarifying-treatment-toner-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/cosrx/cosrx-aha-bha-clarifying-treatment-toner-card.webp",
+        "/assets/img/ingredients/cosrx-aha-bha-clarifying-treatment-toner-ingredient-texture.png"
+      ]
+    },
+    "texture": "Sprey tonik",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Aktif/asit/arındırıcı ürünlerde haftada birkaç kez başlayın; tahriş durumunda kullanımı azaltın ve gündüz SPF kullanın."
+  },
+  "cosrx-low-ph-good-morning-gel-cleanser": {
+    "title": "Low pH Good Morning Gel Cleanser kimler için uygun?",
+    "brand": "COSRX",
+    "name": "Low pH Good Morning Gel Cleanser",
+    "category": "Temizleyiciler",
+    "kind": "cleanser",
+    "idealSkinTypes": [
+      "Karma cilt",
+      "Yağlı cilt",
+      "Sabah temizliği",
+      "Hafif arındırma"
+    ],
+    "benefits": [
+      "Düşük pH yaklaşımı",
+      "Tea tree odağı",
+      "Günlük jel temizlik",
+      "Sebum dengesi"
+    ],
+    "lead": "Low pH Good Morning Gel Cleanser; cildin sabah/akşam rutininde nazik arındırma ve ferah temizlik hissi için kullanılan düşük pH yaklaşımına sahip jel temizleyicidir.",
+    "editorNote": "COSMOSKIN notu: Düşük pH jel karakteriyle Temizleyiciler adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Tea Tree Leaf Oil odağı",
+        "description": "Ferahlık ve sebum görünümü odağında destekleyici bakım karakteri."
+      },
+      {
+        "name": "Betaine Salicylate",
+        "description": "Nazik arındırma ve doku görünümü odağıyla formül karakterini tamamlar."
+      },
+      {
+        "name": "Jel temizleyici bazı",
+        "description": "Günlük kullanımda hafif köpüren, durulanan temizlik adımı."
+      }
+    ],
+    "usageTime": "Sabah & Akşam",
+    "usage": "Islak cilde az miktar uygulayın, nazikçe köpürtün ve durulayın.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": true
+      },
+      {
+        "label": "Toner",
+        "icon": "/assets/icons/guide/toner.svg",
+        "current": false
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": false
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": false
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/cosrx-low-ph-good-morning-gel-cleanser-ingredient-texture.png",
+      "product": "/assets/img/products/cosrx/cosrx-low-ph-good-morning-gel-cleanser-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/cleanser-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/cleanser-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/cosrx-low-ph-good-morning-gel-cleanser-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/cosrx/cosrx-low-ph-good-morning-gel-cleanser-card.webp",
+        "/assets/img/ingredients/cosrx-low-ph-good-morning-gel-cleanser-ingredient-texture.png"
+      ]
+    },
+    "texture": "Düşük pH jel",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Hassas ciltlerde ilk kullanım öncesi yama testi önerilir."
+  },
+  "cosrx-salicylic-acid-daily-gentle-cleanser": {
+    "title": "Salicylic Acid Daily Gentle Cleanser kimler için uygun?",
+    "brand": "COSRX",
+    "name": "Salicylic Acid Daily Gentle Cleanser",
+    "category": "Temizleyiciler",
+    "kind": "cleanser",
+    "idealSkinTypes": [
+      "Akne eğilimi",
+      "Yağlı cilt",
+      "Gözenek görünümü"
+    ],
+    "benefits": [
+      "Salicylic acid",
+      "Arındırıcı temizlik",
+      "Sebum dengesi",
+      "Dikkatli başlangıç"
+    ],
+    "lead": "Salicylic Acid Daily Gentle Cleanser; sebum, gözenek ve akne eğilimi görünümü odağında arındırıcı temizlik isteyenler için salisilik asit odaklı temizleyicidir.",
+    "editorNote": "COSMOSKIN notu: Köpüren arındırıcı jel karakteriyle Temizleyiciler adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Salicylic Acid",
+        "description": "Gözenek ve sebum görünümü odağında arındırıcı bakım desteği sağlar."
+      },
+      {
+        "name": "Tea Tree Leaf Oil",
+        "description": "Ferah ve temiz cilt hissiyle formül karakterini destekler."
+      },
+      {
+        "name": "Köpüren temizleme bazı",
+        "description": "Yağlı/karma ciltlerde arındırıcı temizlik hissi verir."
+      }
+    ],
+    "usageTime": "Sabah & Akşam",
+    "usage": "Islak cilde uygulayın ve durulayın; kuruluk/hassasiyet varsa kullanım sıklığını azaltın.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": true
+      },
+      {
+        "label": "Toner",
+        "icon": "/assets/icons/guide/toner.svg",
+        "current": false
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": false
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": false
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/cosrx-salicylic-acid-daily-gentle-cleanser-ingredient-texture.png",
+      "product": "/assets/img/products/cosrx/cosrx-salicylic-acid-daily-gentle-cleanser-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/cleanser-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/cleanser-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/cosrx-salicylic-acid-daily-gentle-cleanser-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/cosrx/cosrx-salicylic-acid-daily-gentle-cleanser-card.webp",
+        "/assets/img/ingredients/cosrx-salicylic-acid-daily-gentle-cleanser-ingredient-texture.png"
+      ]
+    },
+    "texture": "Köpüren arındırıcı jel",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Aktif/asit/arındırıcı ürünlerde haftada birkaç kez başlayın; tahriş durumunda kullanımı azaltın ve gündüz SPF kullanın."
+  },
+  "cosrx-oil-free-ultra-moisturizing-lotion": {
+    "title": "Oil-Free Ultra Moisturizing Lotion kimler için uygun?",
+    "brand": "COSRX",
+    "name": "Oil-Free Ultra Moisturizing Lotion",
+    "category": "Nemlendiriciler",
+    "kind": "moisturizer",
+    "idealSkinTypes": [
+      "Yağlı cilt",
+      "Karma cilt",
+      "Hafif nem",
+      "Sebum dengesi"
+    ],
+    "benefits": [
+      "Oil-free his",
+      "Birch sap odağı",
+      "Hafif losyon",
+      "Günlük nem"
+    ],
+    "lead": "Oil-Free Ultra Moisturizing Lotion; hafif, yağsız hisli bir nemlendirici arayan karma/yağlı ciltler için günlük losyon adımıdır.",
+    "editorNote": "COSMOSKIN notu: Hafif losyon karakteriyle Nemlendiriciler adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Birch Sap / Willow Bark Water",
+        "description": "Ciltte hafif nem ve konfor hissini destekleyen bitkisel su odağı."
+      },
+      {
+        "name": "Hafif losyon bazı",
+        "description": "Yağlı his bırakmadan günlük nemlendirme için ince yapı."
+      },
+      {
+        "name": "Glycerin/Betaine odağı",
+        "description": "Nem hissini destekleyen humektan karakterli bileşenler."
+      }
+    ],
+    "usageTime": "Sabah & Akşam",
+    "usage": "Serum sonrası ince bir kat uygulayın; sabah rutinde SPF ile tamamlayın.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Toner",
+        "icon": "/assets/icons/guide/toner.svg",
+        "current": false
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": false
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": true
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/cosrx-oil-free-ultra-moisturizing-lotion-ingredient-texture.png",
+      "product": "/assets/img/products/cosrx/cosrx-oil-free-ultra-moisturizing-lotion-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/moisturizer-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/moisturizer-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/cosrx-oil-free-ultra-moisturizing-lotion-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/cosrx/cosrx-oil-free-ultra-moisturizing-lotion-card.webp",
+        "/assets/img/ingredients/cosrx-oil-free-ultra-moisturizing-lotion-ingredient-texture.png"
+      ]
+    },
+    "texture": "Hafif losyon",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Hassas ciltlerde ilk kullanım öncesi yama testi önerilir."
+  },
+  "dr-jart-ceramidin-cream": {
+    "title": "Ceramidin Cream kimler için uygun?",
+    "brand": "Dr. Jart+",
+    "name": "Ceramidin Cream",
+    "category": "Nemlendiriciler",
+    "kind": "moisturizer",
+    "idealSkinTypes": [
+      "Kuru cilt",
+      "Bariyer desteği",
+      "Hassasiyet",
+      "Gerginlik hissi"
+    ],
+    "benefits": [
+      "5 Ceramides",
+      "Panthenol",
+      "Glycerin",
+      "Yoğun bariyer konforu"
+    ],
+    "lead": "Ceramidin Cream; 5 seramid kompleksi, panthenol ve glycerin odağıyla kuru, gergin veya bariyer desteği isteyen ciltlerde konforlu nem hissi sağlayan zengin kremdir.",
+    "editorNote": "COSMOSKIN notu: Zengin bariyer kremi karakteriyle Nemlendiriciler adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "5 Ceramides",
+        "description": "Cilt bariyeri görünümünü ve nem tutma hissini destekleyen seramid kompleksi."
+      },
+      {
+        "name": "Panthenol",
+        "description": "Cilt konforu ve nem hissi için kullanılan yatıştırıcı B5 vitamini türevi."
+      },
+      {
+        "name": "Glycerin",
+        "description": "Kuru ve gergin histe nem desteği sağlayan temel humektan bileşen."
+      }
+    ],
+    "usageTime": "Sabah & Akşam",
+    "usage": "Serum sonrası ihtiyaç duyulan miktarda uygulayın; çok kuru bölgelerde lokal olarak daha yoğun kullanılabilir.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Toner",
+        "icon": "/assets/icons/guide/toner.svg",
+        "current": false
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": false
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": true
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/dr-jart-ceramidin-cream-ingredient-texture.png",
+      "product": "/assets/img/products/dr-jart/dr-jart-ceramidin-cream-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/moisturizer-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/moisturizer-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/dr-jart-ceramidin-cream-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/dr-jart/dr-jart-ceramidin-cream-card.webp",
+        "/assets/img/ingredients/dr-jart-ceramidin-cream-ingredient-texture.png"
+      ]
+    },
+    "texture": "Zengin bariyer kremi",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Hassas ciltlerde ilk kullanım öncesi yama testi önerilir."
+  },
+  "goodal-green-tangerine-vitamin-c-serum": {
+    "title": "Green Tangerine Vita C Dark Spot Serum kimler için uygun?",
+    "brand": "Goodal",
+    "name": "Green Tangerine Vita C Dark Spot Serum",
+    "category": "Serum & Ampul",
+    "kind": "serum",
+    "idealSkinTypes": [
+      "Leke görünümü",
+      "Matlık",
+      "Işıltı",
+      "Normal/Karma cilt"
+    ],
+    "benefits": [
+      "Green tangerine extract",
+      "Vitamin C türevleri",
+      "Niacinamide",
+      "Aydınlık görünüm"
+    ],
+    "lead": "Green Tangerine Vita C Dark Spot Serum; yeşil mandalina ve aydınlık görünüm odağıyla ton eşitsizliği, matlık ve leke görünümü hedefleyen günlük serum adımıdır.",
+    "editorNote": "COSMOSKIN notu: Hafif ışıltı serumu karakteriyle Serum & Ampul adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Green Tangerine Extract",
+        "description": "Daha canlı ve aydınlık görünüm hissi için yeşil mandalina özü odağı."
+      },
+      {
+        "name": "Vitamin C türevleri",
+        "description": "Ton eşitsizliği ve ışıltı görünümünü destekleyen antioksidan bakım yaklaşımı."
+      },
+      {
+        "name": "Niacinamide",
+        "description": "Cilt tonu ve sebum dengesi görünümü odağında destek sağlar."
+      }
+    ],
+    "usageTime": "Rutine göre",
+    "usage": "Tonik sonrası uygulanır; gündüz kullanımında SPF ile tamamlanmalıdır.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Toner",
+        "icon": "/assets/icons/guide/toner.svg",
+        "current": false
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": true
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": false
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/goodal-green-tangerine-vitamin-c-serum-ingredient-texture.png",
+      "product": "/assets/img/products/goodal/goodal-green-tangerine-vitamin-c-serum-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/serum-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/serum-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/goodal-green-tangerine-vitamin-c-serum-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/goodal/goodal-green-tangerine-vitamin-c-serum-card.webp",
+        "/assets/img/ingredients/goodal-green-tangerine-vitamin-c-serum-ingredient-texture.png"
+      ]
+    },
+    "texture": "Hafif ışıltı serumu",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Aktif/asit/arındırıcı ürünlerde haftada birkaç kez başlayın; tahriş durumunda kullanımı azaltın ve gündüz SPF kullanın."
+  },
+  "im-from-rice-toner": {
+    "title": "Rice Toner kimler için uygun?",
+    "brand": "I'm From",
+    "name": "Rice Toner",
+    "category": "Tonik & Essence",
+    "kind": "toner",
+    "idealSkinTypes": [
+      "Kuru cilt",
+      "Matlık",
+      "Işıltı",
+      "Nem kaybı"
+    ],
+    "benefits": [
+      "Rice extract",
+      "Çift fazlı tonik",
+      "Nemli parlaklık",
+      "Yumuşak görünüm"
+    ],
+    "lead": "I'm From Rice Toner; pirinç özü odağıyla cilde daha yumuşak, nemli ve canlı bir görünüm hissi veren, çalkalanarak kullanılan sütlü tonik adımıdır.",
+    "editorNote": "COSMOSKIN notu: Sütlü pirinç tonik karakteriyle Tonik & Essence adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Rice Extract",
+        "description": "Ciltte nemli ve daha aydınlık görünüm hissini destekleyen pirinç özü odağı."
+      },
+      {
+        "name": "Çift fazlı sütlü doku",
+        "description": "Kullanmadan önce çalkalanarak homojenleşen, konforlu tonik yapısı."
+      },
+      {
+        "name": "Nem destekleyici baz",
+        "description": "Temizleme sonrası cildi yumuşak ve dengeli hissettirmeye yardımcı olur."
+      }
+    ],
+    "usageTime": "Sabah & Akşam",
+    "usage": "Şişeyi çalkalayın; temizleme sonrası avuç içi veya pamukla uygulayın.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Toner",
+        "icon": "/assets/icons/guide/toner.svg",
+        "current": true
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": false
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": false
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/im-from-rice-toner-ingredient-texture.png",
+      "product": "/assets/img/products/im-from/im-from-rice-toner-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/toner-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/toner-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/im-from-rice-toner-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/im-from/im-from-rice-toner-card.webp",
+        "/assets/img/ingredients/im-from-rice-toner-ingredient-texture.png"
+      ]
+    },
+    "texture": "Sütlü pirinç tonik",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Hassas ciltlerde ilk kullanım öncesi yama testi önerilir."
+  },
+  "innisfree-super-volcanic-clay-mask": {
+    "title": "Super Volcanic Clay Mask 2X kimler için uygun?",
+    "brand": "Innisfree",
+    "name": "Super Volcanic Clay Mask 2X",
+    "category": "Maskeler",
+    "kind": "mask",
+    "idealSkinTypes": [
+      "Yağlı cilt",
+      "Gözenek görünümü",
+      "Sebum fazlalığı",
+      "Haftalık arındırma"
+    ],
+    "benefits": [
+      "Volcanic clusters",
+      "Kil maskesi",
+      "Sebum emme",
+      "Gözenek görünümü"
+    ],
+    "lead": "Super Volcanic Clay Mask 2X; Jeju volkanik küme/kil odağıyla sebum fazlalığı, parlama ve gözenek görünümü için haftalık arındırıcı maske adımıdır.",
+    "editorNote": "COSMOSKIN notu: Kil maske karakteriyle Maskeler adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Jeju Volcanic Clusters",
+        "description": "Sebum fazlalığı ve gözenek görünümü odağında arındırıcı kil karakteri."
+      },
+      {
+        "name": "Kaolin/Bentonite kil yapısı",
+        "description": "Cilt yüzeyindeki yağlı hissi ve parlama görünümünü azaltmaya yardımcı olur."
+      },
+      {
+        "name": "Durulanan maske bazı",
+        "description": "Haftalık rutinde kısa süreli arındırıcı bakım olarak kullanılır."
+      }
+    ],
+    "usageTime": "Akşam / haftalık",
+    "usage": "Temiz kuru cilde uygulayın, göz/dudak çevresinden kaçının; belirtilen süre sonunda durulayın.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Toner",
+        "icon": "/assets/icons/guide/toner.svg",
+        "current": false
+      },
+      {
+        "label": "Maske",
+        "icon": "/assets/icons/guide/cream.svg",
+        "current": true
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": false
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/innisfree-super-volcanic-clay-mask-ingredient-texture.png",
+      "product": "/assets/img/products/innisfree/innisfree-super-volcanic-clay-mask-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/mask-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/mask-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/innisfree-super-volcanic-clay-mask-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/innisfree/innisfree-super-volcanic-clay-mask-card.webp",
+        "/assets/img/ingredients/innisfree-super-volcanic-clay-mask-ingredient-texture.png"
+      ]
+    },
+    "texture": "Kil maske",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Aktif/asit/arındırıcı ürünlerde haftada birkaç kez başlayın; tahriş durumunda kullanımı azaltın ve gündüz SPF kullanın."
+  },
+  "isntree-hyaluronic-acid-watery-sun-gel": {
+    "title": "Hyaluronic Acid Watery Sun Gel SPF 50+ PA++++ kimler için uygun?",
+    "brand": "Isntree",
+    "name": "Hyaluronic Acid Watery Sun Gel SPF 50+ PA++++",
+    "category": "Güneş Koruyucular",
+    "kind": "sunscreen",
+    "idealSkinTypes": [
+      "Kuru cilt",
+      "Karma cilt",
+      "Nemsizlik",
+      "Hafif SPF"
+    ],
+    "benefits": [
+      "Hyaluronic acid",
+      "Watery gel SPF",
+      "SPF50+ PA++++",
+      "Nemli bitiş"
+    ],
+    "lead": "Hyaluronic Acid Watery Sun Gel; hyaluronik asit odağıyla nemli, su bazlı his veren SPF50+ PA++++ güneş koruyucu seçeneğidir.",
+    "editorNote": "COSMOSKIN notu: Su bazlı SPF jel karakteriyle Güneş Koruyucular adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Hyaluronic Acid Complex",
+        "description": "Farklı hyaluronik asit formlarıyla nemli ve dolgun his sağlamaya yardımcı olur."
+      },
+      {
+        "name": "SPF50+ PA++++",
+        "description": "Gündüz rutininin yüksek koruma adımını tamamlar."
+      },
+      {
+        "name": "Watery gel doku",
+        "description": "Krem ağırlığı istemeyen kullanıcılar için hafif, nemli bitişli yapı."
+      }
+    ],
+    "usageTime": "Sabah",
+    "usage": "Sabah rutinin son adımı olarak yeterli miktarda uygulayın; gün içinde yenileyin.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": false
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": false
+      },
+      {
+        "label": "SPF",
+        "icon": "/assets/icons/guide/shield.svg",
+        "current": true
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/isntree-hyaluronic-acid-watery-sun-gel-ingredient-texture.png",
+      "product": "/assets/img/products/isntree/isntree-hyaluronic-acid-watery-sun-gel-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/sunscreen-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/sunscreen-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/isntree-hyaluronic-acid-watery-sun-gel-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/isntree/isntree-hyaluronic-acid-watery-sun-gel-card.webp",
+        "/assets/img/ingredients/isntree-hyaluronic-acid-watery-sun-gel-ingredient-texture.png"
+      ]
+    },
+    "texture": "Su bazlı SPF jel",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Güneş koruyucular düzenli yenileme gerektirir; ürün ambalajındaki kullanım talimatını esas alın."
+  },
+  "laneige-water-sleeping-mask": {
+    "title": "Water Sleeping Mask kimler için uygun?",
+    "brand": "Laneige",
+    "name": "Water Sleeping Mask",
+    "category": "Maskeler",
+    "kind": "mask",
+    "idealSkinTypes": [
+      "Kuru cilt",
+      "Nemsizlik",
+      "Gece bakımı",
+      "Matlık"
+    ],
+    "benefits": [
+      "Gece nem maskesi",
+      "Su bazlı jel",
+      "Yumuşak görünüm",
+      "Uyku rutini"
+    ],
+    "lead": "Water Sleeping Mask; gece bakımının son adımı olarak cilde sabaha daha nemli, yumuşak ve dinlenmiş görünüm hissi kazandırmayı hedefleyen su bazlı uyku maskesidir.",
+    "editorNote": "COSMOSKIN notu: Su bazlı gece maskesi karakteriyle Maskeler adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Su bazlı nem kompleksi",
+        "description": "Gece boyunca cildi nemli ve konforlu hissettirmeyi hedefleyen jel yapı."
+      },
+      {
+        "name": "Jel-krem maske dokusu",
+        "description": "Ağırlık hissi azaltılmış, gece kullanımına uygun konforlu bitiş."
+      },
+      {
+        "name": "Yumuşatıcı bakım bazı",
+        "description": "Sabah daha pürüzsüz ve canlı görünüm hissini destekler."
+      }
+    ],
+    "usageTime": "Akşam / haftalık",
+    "usage": "Akşam rutininin son adımı olarak ince tabaka uygulayın; sabah durulayın.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Toner",
+        "icon": "/assets/icons/guide/toner.svg",
+        "current": false
+      },
+      {
+        "label": "Bakım",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": false
+      },
+      {
+        "label": "Gece Maskesi",
+        "icon": "/assets/icons/guide/cream.svg",
+        "current": true
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/laneige-water-sleeping-mask-ingredient-texture.png",
+      "product": "/assets/img/products/laneige/laneige-water-sleeping-mask-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/mask-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/mask-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/laneige-water-sleeping-mask-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/laneige/laneige-water-sleeping-mask-card.webp",
+        "/assets/img/ingredients/laneige-water-sleeping-mask-ingredient-texture.png"
+      ]
+    },
+    "texture": "Su bazlı gece maskesi",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Hassas ciltlerde ilk kullanım öncesi yama testi önerilir."
+  },
+  "medicube-zero-pore-pad": {
+    "title": "Zero Pore Pad kimler için uygun?",
+    "brand": "Medicube",
+    "name": "Zero Pore Pad",
+    "category": "Tonik & Essence",
+    "kind": "toner",
+    "idealSkinTypes": [
+      "Gözenek görünümü",
+      "Yağlı cilt",
+      "Doku pürüzü",
+      "Karma cilt"
+    ],
+    "benefits": [
+      "Toner pad",
+      "Sebum dengesi",
+      "Pürüzsüz his",
+      "Pratik kullanım"
+    ],
+    "lead": "Zero Pore Pad; gözenek görünümü, sebum dengesi ve cilt dokusu hissi için pratik pamuk pad formunda kullanılan tonik/bakım adımıdır.",
+    "editorNote": "COSMOSKIN notu: Toner pad karakteriyle Tonik & Essence adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Pad tonik dokusu",
+        "description": "Ölçülü uygulama ve pratik rutin için önceden ıslatılmış pad formu."
+      },
+      {
+        "name": "Sebum/gözenek odağı",
+        "description": "Yağlı ve karma ciltlerde daha dengeli görünüm hedefler."
+      },
+      {
+        "name": "Yüzey pürüzsüzlüğü desteği",
+        "description": "Cilt dokusunu daha temiz ve rafine hissettirmeye yardımcı olur."
+      }
+    ],
+    "usageTime": "Sabah & Akşam",
+    "usage": "Temizleme sonrası pad ile nazikçe silin; hassasiyet varsa haftada birkaç kez başlayın.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Toner Pad",
+        "icon": "/assets/icons/guide/toner.svg",
+        "current": true
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": false
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": false
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/medicube-zero-pore-pad-ingredient-texture.png",
+      "product": "/assets/img/products/medicube/medicube-zero-pore-pad-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/toner-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/toner-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/medicube-zero-pore-pad-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/medicube/medicube-zero-pore-pad-card.webp",
+        "/assets/img/ingredients/medicube-zero-pore-pad-ingredient-texture.png"
+      ]
+    },
+    "texture": "Toner pad",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Aktif/asit/arındırıcı ürünlerde haftada birkaç kez başlayın; tahriş durumunda kullanımı azaltın ve gündüz SPF kullanın."
+  },
+  "medicube-collagen-night-wrapping-mask": {
+    "title": "Collagen Night Wrapping Mask kimler için uygun?",
+    "brand": "Medicube",
+    "name": "Collagen Night Wrapping Mask",
+    "category": "Maskeler",
+    "kind": "mask",
+    "idealSkinTypes": [
+      "Gece bakımı",
+      "Elastikiyet görünümü",
+      "Nem",
+      "Yorgun görünüm"
+    ],
+    "benefits": [
+      "Collagen odağı",
+      "Peel-off/wrapping his",
+      "Gece bariyeri",
+      "Dolgun görünüm"
+    ],
+    "lead": "Collagen Night Wrapping Mask; gece rutininin son adımında ciltte film/wrapping hissi oluşturarak nemli, daha dolgun ve bakımlı görünüm hedefleyen maskedir.",
+    "editorNote": "COSMOSKIN notu: Gece wrapping maskesi karakteriyle Maskeler adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Collagen Extract odağı",
+        "description": "Dolgun ve esnek görünüm hissi için bakım karakteri."
+      },
+      {
+        "name": "Wrapping film dokusu",
+        "description": "Gece boyunca nemi ciltte tutmaya yardımcı hissedilen film formu."
+      },
+      {
+        "name": "Nem destekleyici baz",
+        "description": "Sabah daha pürüzsüz ve konforlu cilt görünümünü destekler."
+      }
+    ],
+    "usageTime": "Akşam / haftalık",
+    "usage": "Akşam bakımının son adımı olarak uygulayın; tamamen kuruduktan sonra gece boyunca bırakın ve sabah çıkarın/durulayın.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Toner",
+        "icon": "/assets/icons/guide/toner.svg",
+        "current": false
+      },
+      {
+        "label": "Bakım",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": false
+      },
+      {
+        "label": "Gece Maskesi",
+        "icon": "/assets/icons/guide/cream.svg",
+        "current": true
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/medicube-collagen-night-wrapping-mask-ingredient-texture.png",
+      "product": "/assets/img/products/medicube/medicube-collagen-night-wrapping-mask-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/mask-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/mask-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/medicube-collagen-night-wrapping-mask-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/medicube/medicube-collagen-night-wrapping-mask-card.webp",
+        "/assets/img/ingredients/medicube-collagen-night-wrapping-mask-ingredient-texture.png"
+      ]
+    },
+    "texture": "Gece wrapping maskesi",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Hassas ciltlerde ilk kullanım öncesi yama testi önerilir."
+  },
+  "mediheal-nmf-aquaring-sheet-mask": {
+    "title": "NMF Aquaring Ampoule Mask kimler için uygun?",
+    "brand": "Mediheal",
+    "name": "NMF Aquaring Ampoule Mask",
+    "category": "Maskeler",
+    "kind": "mask",
+    "idealSkinTypes": [
+      "Nemsizlik",
+      "Kuru cilt",
+      "Hızlı destek",
+      "Haftalık bakım"
+    ],
+    "benefits": [
+      "NMF odağı",
+      "Sheet mask",
+      "Yoğun nem hissi",
+      "Pratik bakım"
+    ],
+    "lead": "NMF Aquaring Ampoule Mask; kısa sürede yoğun nem hissi ve konforlu bakım isteyenler için ampul emdirilmiş sheet mask seçeneğidir.",
+    "editorNote": "COSMOSKIN notu: Ampul sheet mask karakteriyle Maskeler adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "NMF / nem faktörü odağı",
+        "description": "Cilde su tutma ve yoğun nem hissi vermeye yardımcı bakım yaklaşımı."
+      },
+      {
+        "name": "Ampul essence dokusu",
+        "description": "Maske kumaşına emdirilmiş nemli, kaygan serum yapısı."
+      },
+      {
+        "name": "Sheet mask formu",
+        "description": "Haftalık destek veya özel bakım akşamlarında pratik uygulama sunar."
+      }
+    ],
+    "usageTime": "Akşam / haftalık",
+    "usage": "Temiz cilde maskeyi yerleştirin; ürün talimatındaki süre sonunda çıkarıp kalan essence’i cilde yedirin.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Toner",
+        "icon": "/assets/icons/guide/toner.svg",
+        "current": false
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": true
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": false
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/mediheal-nmf-aquaring-sheet-mask-ingredient-texture.png",
+      "product": "/assets/img/products/mediheal/mediheal-nmf-aquaring-sheet-mask-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/serum-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/serum-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/mediheal-nmf-aquaring-sheet-mask-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/mediheal/mediheal-nmf-aquaring-sheet-mask-card.webp",
+        "/assets/img/ingredients/mediheal-nmf-aquaring-sheet-mask-ingredient-texture.png"
+      ]
+    },
+    "texture": "Ampul sheet mask",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Hassas ciltlerde ilk kullanım öncesi yama testi önerilir."
+  },
+  "round-lab-1025-dokdo-cleanser": {
+    "title": "1025 Dokdo Cleanser kimler için uygun?",
+    "brand": "Round Lab",
+    "name": "1025 Dokdo Cleanser",
+    "category": "Temizleyiciler",
+    "kind": "cleanser",
+    "idealSkinTypes": [
+      "Hassas cilt",
+      "Normal cilt",
+      "Günlük temizlik",
+      "Karma cilt"
+    ],
+    "benefits": [
+      "Dokdo mineral water",
+      "Nazik köpük",
+      "Günlük arındırma",
+      "Konforlu temizlik"
+    ],
+    "lead": "1025 Dokdo Cleanser; günlük kullanımda cildi nazikçe arındırmayı ve temizleme sonrası konfor hissini korumayı hedefleyen köpüren temizleyicidir.",
+    "editorNote": "COSMOSKIN notu: Nazik köpük temizleyici karakteriyle Temizleyiciler adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Dokdo mineral water odağı",
+        "description": "Mineral su konseptiyle cilt konforu ve ferahlık hissi desteklenir."
+      },
+      {
+        "name": "Nazik köpüren baz",
+        "description": "Günlük sabah/akşam temizliğinde dengeli arındırma sağlar."
+      },
+      {
+        "name": "Nem destekleyici yapı",
+        "description": "Temizleme sonrası gerginlik hissini azaltmaya yardımcı formül karakteri."
+      }
+    ],
+    "usageTime": "Sabah & Akşam",
+    "usage": "Islak cilde köpürtüp masaj yapın ve ılık suyla durulayın.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": true
+      },
+      {
+        "label": "Toner",
+        "icon": "/assets/icons/guide/toner.svg",
+        "current": false
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": false
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": false
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/round-lab-1025-dokdo-cleanser-ingredient-texture.png",
+      "product": "/assets/img/products/round-lab/round-lab-1025-dokdo-cleanser-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/cleanser-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/cleanser-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/round-lab-1025-dokdo-cleanser-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/round-lab/round-lab-1025-dokdo-cleanser-card.webp",
+        "/assets/img/ingredients/round-lab-1025-dokdo-cleanser-ingredient-texture.png"
+      ]
+    },
+    "texture": "Nazik köpük temizleyici",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Hassas ciltlerde ilk kullanım öncesi yama testi önerilir."
+  },
+  "round-lab-dokdo-toner": {
+    "title": "Dokdo Toner kimler için uygun?",
+    "brand": "Round Lab",
+    "name": "Dokdo Toner",
+    "category": "Tonik & Essence",
+    "kind": "toner",
+    "idealSkinTypes": [
+      "Hassas cilt",
+      "Nemsizlik",
+      "Normal cilt",
+      "Karma cilt"
+    ],
+    "benefits": [
+      "Dokdo mineral water",
+      "Hafif toner",
+      "Nem dengesi",
+      "Temizlik sonrası hazırlık"
+    ],
+    "lead": "Dokdo Toner; temizleme sonrası cilde hafif nem ve konfor hissi veren, katmanlanabilir sulu tonik adımıdır.",
+    "editorNote": "COSMOSKIN notu: Sulu mineral toner karakteriyle Tonik & Essence adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Deep Sea Water / mineral konsepti",
+        "description": "Cilde ferah ve dengeli his veren mineral su odağı."
+      },
+      {
+        "name": "Hafif tonik bazı",
+        "description": "Günlük kullanımda ağırlık yapmadan nem katmanı oluşturur."
+      },
+      {
+        "name": "Dengeleyici bakım",
+        "description": "Sonraki serum/nemlendirici adımlarına cildi hazırlar."
+      }
+    ],
+    "usageTime": "Sabah & Akşam",
+    "usage": "Temizleme sonrası avuç içi veya pamukla uygulayın; ihtiyaç halinde ince katmanlar halinde kullanılabilir.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Toner",
+        "icon": "/assets/icons/guide/toner.svg",
+        "current": true
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": false
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": false
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/round-lab-dokdo-toner-ingredient-texture.png",
+      "product": "/assets/img/products/round-lab/round-lab-dokdo-toner-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/toner-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/toner-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/round-lab-dokdo-toner-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/round-lab/round-lab-dokdo-toner-card.webp",
+        "/assets/img/ingredients/round-lab-dokdo-toner-ingredient-texture.png"
+      ]
+    },
+    "texture": "Sulu mineral toner",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Hassas ciltlerde ilk kullanım öncesi yama testi önerilir."
+  },
+  "round-lab-birch-juice-sunscreen": {
+    "title": "Birch Juice Moisturizing Sunscreen SPF 50+ PA++++ kimler için uygun?",
+    "brand": "Round Lab",
+    "name": "Birch Juice Moisturizing Sunscreen SPF 50+ PA++++",
+    "category": "Güneş Koruyucular",
+    "kind": "sunscreen",
+    "idealSkinTypes": [
+      "Kuru cilt",
+      "Normal cilt",
+      "Nemsizlik",
+      "Günlük SPF"
+    ],
+    "benefits": [
+      "Birch sap",
+      "Niacinamide",
+      "Hyaluronic acid",
+      "SPF50+ PA++++"
+    ],
+    "lead": "Birch Juice Moisturizing Sunscreen; huş ağacı suyu, niacinamide ve hyaluronic acid odağıyla nemli bitişli SPF50+ PA++++ güneş koruması arayanlar için konumlanır.",
+    "editorNote": "COSMOSKIN notu: Nemli krem SPF karakteriyle Güneş Koruyucular adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Birch Sap / Silver Birch Juice",
+        "description": "Cilde nemli ve konforlu bir his vermeye yardımcı huş özü odağı."
+      },
+      {
+        "name": "Niacinamide",
+        "description": "Cilt tonu ve parlaklık görünümü odağında destekleyici bakım bileşeni."
+      },
+      {
+        "name": "Hyaluronic Acid Complex",
+        "description": "Nem tutma hissini destekleyerek SPF dokusunu daha konforlu kılar."
+      }
+    ],
+    "usageTime": "Sabah",
+    "usage": "Sabah rutininin son adımı olarak yeterli miktarda uygulayın; gün içinde yenileyin.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": false
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": false
+      },
+      {
+        "label": "SPF",
+        "icon": "/assets/icons/guide/shield.svg",
+        "current": true
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/round-lab-birch-juice-sunscreen-ingredient-texture.png",
+      "product": "/assets/img/products/round-lab/round-lab-birch-juice-sunscreen-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/sunscreen-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/sunscreen-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/round-lab-birch-juice-sunscreen-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/round-lab/round-lab-birch-juice-sunscreen-card.webp",
+        "/assets/img/ingredients/round-lab-birch-juice-sunscreen-ingredient-texture.png"
+      ]
+    },
+    "texture": "Nemli krem SPF",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Güneş koruyucular düzenli yenileme gerektirir; ürün ambalajındaki kullanım talimatını esas alın."
+  },
+  "round-lab-soybean-nourishing-cream": {
+    "title": "Soybean Nourishing Cream kimler için uygun?",
+    "brand": "Round Lab",
+    "name": "Soybean Nourishing Cream",
+    "category": "Nemlendiriciler",
+    "kind": "moisturizer",
+    "idealSkinTypes": [
+      "Kuru cilt",
+      "Bariyer desteği",
+      "Besleyici bakım",
+      "Normal cilt"
+    ],
+    "benefits": [
+      "Soybean extract",
+      "Besleyici krem",
+      "Bariyer konforu",
+      "Yumuşak bitiş"
+    ],
+    "lead": "Soybean Nourishing Cream; soya fasulyesi özü odağıyla kuru/normal ciltlerde besleyici, yumuşak ve konforlu nemlendirme hissi için kullanılan kremdir.",
+    "editorNote": "COSMOSKIN notu: Besleyici krem karakteriyle Nemlendiriciler adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Soybean Extract",
+        "description": "Besleyici bakım hissi ve daha yumuşak cilt görünümü için soya fasulyesi özü odağı."
+      },
+      {
+        "name": "Krem bazlı nem desteği",
+        "description": "Kuru ve gergin hissi azaltmaya yardımcı zengin doku."
+      },
+      {
+        "name": "Bariyer konforu",
+        "description": "Nemlendirici adımda cilt konforunu destekleyen bakım yaklaşımı."
+      }
+    ],
+    "usageTime": "Sabah & Akşam",
+    "usage": "Serum sonrası yeterli miktarda uygulayın; sabah kullanımında SPF ile tamamlayın.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Toner",
+        "icon": "/assets/icons/guide/toner.svg",
+        "current": false
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": false
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": true
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/round-lab-soybean-nourishing-cream-ingredient-texture.png",
+      "product": "/assets/img/products/round-lab/soybean-nourishing-cream-card.png",
+      "fallbackHeroBg": "/assets/img/guide/fallback/moisturizer-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/moisturizer-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/round-lab-soybean-nourishing-cream-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/round-lab/soybean-nourishing-cream-card.png",
+        "/assets/img/ingredients/round-lab-soybean-nourishing-cream-ingredient-texture.png"
+      ]
+    },
+    "texture": "Besleyici krem",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Hassas ciltlerde ilk kullanım öncesi yama testi önerilir."
+  },
+  "skin1004-madagascar-centella-ampoule": {
+    "title": "Madagascar Centella Ampoule kimler için uygun?",
+    "brand": "SKIN1004",
+    "name": "Madagascar Centella Ampoule",
+    "category": "Serum & Ampul",
+    "kind": "serum",
+    "idealSkinTypes": [
+      "Hassas cilt",
+      "Kızarıklık eğilimi",
+      "Bariyer desteği",
+      "Minimal bakım"
+    ],
+    "benefits": [
+      "Centella Asiatica",
+      "Tek içerik odağı",
+      "Yatıştırıcı his",
+      "Hafif ampul"
+    ],
+    "lead": "Madagascar Centella Ampoule; Madagascar Centella Asiatica extract odağıyla hassasiyet ve konfor hedefleyen, minimal yapılı hafif ampul adımıdır.",
+    "editorNote": "COSMOSKIN notu: Şeffaf centella ampul karakteriyle Serum & Ampul adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Centella Asiatica Extract",
+        "description": "Ciltte yatışmış, daha konforlu ve dengeli bir his sağlamaya yardımcı ana içerik."
+      },
+      {
+        "name": "Hafif ampul dokusu",
+        "description": "Su gibi emilen, günlük rutinde kolay katmanlanan yapı."
+      },
+      {
+        "name": "Minimal formül yaklaşımı",
+        "description": "Hassas ciltlerde sade rutin kurmak isteyenler için uygun konumlandırma."
+      }
+    ],
+    "usageTime": "Rutine göre",
+    "usage": "Tonik sonrası birkaç damla uygulayın; nemlendiriciyle tamamlayın.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Toner",
+        "icon": "/assets/icons/guide/toner.svg",
+        "current": false
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": true
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": false
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/skin1004-madagascar-centella-ampoule-ingredient-texture.png",
+      "product": "/assets/img/products/skin1004/skin1004-madagascar-centella-ampoule-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/serum-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/serum-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/skin1004-madagascar-centella-ampoule-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/skin1004/skin1004-madagascar-centella-ampoule-card.webp",
+        "/assets/img/ingredients/skin1004-madagascar-centella-ampoule-ingredient-texture.png"
+      ]
+    },
+    "texture": "Şeffaf centella ampul",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Hassas ciltlerde ilk kullanım öncesi yama testi önerilir."
+  },
+  "skin1004-centella-toning-toner": {
+    "title": "Madagascar Centella Tone Brightening Toner kimler için uygun?",
+    "brand": "SKIN1004",
+    "name": "Madagascar Centella Tone Brightening Toner",
+    "category": "Tonik & Essence",
+    "kind": "toner",
+    "idealSkinTypes": [
+      "Hassas cilt",
+      "Matlık",
+      "Ton görünümü",
+      "Karma cilt"
+    ],
+    "benefits": [
+      "Centella Asiatica",
+      "Tone brightening odağı",
+      "Hafif tonik",
+      "Günlük hazırlık"
+    ],
+    "lead": "Madagascar Centella Tone Brightening Toner; centella odağını ton ve parlaklık görünümü desteğiyle birleştiren hafif tonik adımıdır.",
+    "editorNote": "COSMOSKIN notu: Sulu centella tonik karakteriyle Tonik & Essence adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Centella Asiatica Extract",
+        "description": "Hassasiyet hissi ve cilt konforu odağında yatıştırıcı bakım desteği."
+      },
+      {
+        "name": "Tone brightening kompleksi",
+        "description": "Daha canlı ve dengeli görünüm hedefleyen destekleyici içerik yaklaşımı."
+      },
+      {
+        "name": "Sulu tonik bazı",
+        "description": "Temizleme sonrası cildi ince nem katmanıyla hazırlar."
+      }
+    ],
+    "usageTime": "Sabah & Akşam",
+    "usage": "Temizleme sonrası avuç içi veya pamukla uygulayın; gündüz SPF ile tamamlayın.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Toner",
+        "icon": "/assets/icons/guide/toner.svg",
+        "current": true
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": false
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": false
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/skin1004-centella-toning-toner-ingredient-texture.png",
+      "product": "/assets/img/products/skin1004/skin1004-centella-toning-toner-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/toner-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/toner-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/skin1004-centella-toning-toner-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/skin1004/skin1004-centella-toning-toner-card.webp",
+        "/assets/img/ingredients/skin1004-centella-toning-toner-ingredient-texture.png"
+      ]
+    },
+    "texture": "Sulu centella tonik",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Hassas ciltlerde ilk kullanım öncesi yama testi önerilir."
+  },
+  "skin1004-hyalu-cica-water-fit-sun-serum": {
+    "title": "Hyalu-Cica Water-Fit Sun Serum SPF 50+ PA++++ kimler için uygun?",
+    "brand": "SKIN1004",
+    "name": "Hyalu-Cica Water-Fit Sun Serum SPF 50+ PA++++",
+    "category": "Güneş Koruyucular",
+    "kind": "sunscreen",
+    "idealSkinTypes": [
+      "Hassas cilt",
+      "Kuru cilt",
+      "Nemsizlik",
+      "Hafif SPF"
+    ],
+    "benefits": [
+      "Hyalu-Cica",
+      "Centella",
+      "Hyaluronic acid",
+      "SPF50+ PA++++"
+    ],
+    "lead": "Hyalu-Cica Water-Fit Sun Serum; centella ve hyaluronic acid odağıyla serum gibi hafif his veren, nemli bitişli SPF50+ PA++++ güneş koruyucudur.",
+    "editorNote": "COSMOSKIN notu: Su bazlı güneş serumu karakteriyle Güneş Koruyucular adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Hyalu-Cica Formula",
+        "description": "Hyaluronic acid ve centella odağıyla nem ve konfor hissini birlikte hedefler."
+      },
+      {
+        "name": "SPF50+ PA++++",
+        "description": "Gündüz rutininin yüksek UV koruma adımı olarak konumlanır."
+      },
+      {
+        "name": "Water-fit serum dokusu",
+        "description": "Hafif, su bazlı ve hızlı yayılan güneş serumu hissi verir."
+      }
+    ],
+    "usageTime": "Sabah",
+    "usage": "Sabah bakımının son adımı olarak yeterli miktarda uygulayın; dış ortamda gün içinde yenileyin.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": false
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": false
+      },
+      {
+        "label": "SPF",
+        "icon": "/assets/icons/guide/shield.svg",
+        "current": true
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/skin1004-hyalu-cica-water-fit-sun-serum-ingredient-texture.png",
+      "product": "/assets/img/products/skin1004/skin1004-hyalu-cica-water-fit-sun-serum-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/sunscreen-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/sunscreen-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/skin1004-hyalu-cica-water-fit-sun-serum-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/skin1004/skin1004-hyalu-cica-water-fit-sun-serum-card.webp",
+        "/assets/img/ingredients/skin1004-hyalu-cica-water-fit-sun-serum-ingredient-texture.png"
+      ]
+    },
+    "texture": "Su bazlı güneş serumu",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Güneş koruyucular düzenli yenileme gerektirir; ürün ambalajındaki kullanım talimatını esas alın."
+  },
+  "some-by-mi-aha-bha-miracle-toner": {
+    "title": "AHA BHA PHA 30 Days Miracle Toner kimler için uygun?",
+    "brand": "Some By Mi",
+    "name": "AHA BHA PHA 30 Days Miracle Toner",
+    "category": "Tonik & Essence",
+    "kind": "toner",
+    "idealSkinTypes": [
+      "Akne eğilimi",
+      "Gözenek görünümü",
+      "Yağlı cilt",
+      "Doku pürüzü"
+    ],
+    "benefits": [
+      "AHA/BHA/PHA",
+      "Tea Tree",
+      "Niacinamide",
+      "Arındırıcı tonik"
+    ],
+    "lead": "AHA BHA PHA 30 Days Miracle Toner; asit kompleksi, tea tree ve niacinamide odağıyla gözenek, sebum ve pürüzlü doku görünümünü hedefleyen arındırıcı toniktir.",
+    "editorNote": "COSMOSKIN notu: Arındırıcı asit tonik karakteriyle Tonik & Essence adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "AHA/BHA/PHA kompleksi",
+        "description": "Cilt yüzeyi ve gözenek görünümü odağında kontrollü arındırıcı bakım sağlar."
+      },
+      {
+        "name": "Tea Tree Leaf Water",
+        "description": "Yağlı/akneye eğilimli ciltlerde ferah ve dengeli his desteği sunar."
+      },
+      {
+        "name": "Niacinamide",
+        "description": "Sebum dengesi ve ton görünümü odağında formül karakterini tamamlar."
+      }
+    ],
+    "usageTime": "Sabah & Akşam",
+    "usage": "Temizleme sonrası haftada birkaç kez başlayın; hassasiyet durumunda seyrekleştirin ve gündüz SPF kullanın.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Toner",
+        "icon": "/assets/icons/guide/toner.svg",
+        "current": true
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": false
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": false
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/some-by-mi-aha-bha-miracle-toner-ingredient-texture.png",
+      "product": "/assets/img/products/some-by-mi/some-by-mi-aha-bha-miracle-toner-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/toner-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/toner-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/some-by-mi-aha-bha-miracle-toner-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/some-by-mi/some-by-mi-aha-bha-miracle-toner-card.webp",
+        "/assets/img/ingredients/some-by-mi-aha-bha-miracle-toner-ingredient-texture.png"
+      ]
+    },
+    "texture": "Arındırıcı asit tonik",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Aktif/asit/arındırıcı ürünlerde haftada birkaç kez başlayın; tahriş durumunda kullanımı azaltın ve gündüz SPF kullanın."
+  },
+  "torriden-dive-in-hyaluronic-acid-serum": {
+    "title": "DIVE-IN Low Molecular Hyaluronic Acid Serum kimler için uygun?",
+    "brand": "Torriden",
+    "name": "DIVE-IN Low Molecular Hyaluronic Acid Serum",
+    "category": "Serum & Ampul",
+    "kind": "serum",
+    "idealSkinTypes": [
+      "Nemsizlik",
+      "Kuru cilt",
+      "Karma cilt",
+      "Hafif serum"
+    ],
+    "benefits": [
+      "5D Hyaluronic Acid",
+      "Panthenol",
+      "Allantoin",
+      "Katmanlı nem"
+    ],
+    "lead": "DIVE-IN Low Molecular Hyaluronic Acid Serum; farklı molekül ağırlıklarında hyaluronik asit, panthenol ve allantoin odağıyla hafif ama dolgun nem hissi sunan serumdur.",
+    "editorNote": "COSMOSKIN notu: Mavi sulu serum karakteriyle Serum & Ampul adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "5D Hyaluronic Acid Complex",
+        "description": "Farklı boyutlarda hyaluronik asitlerle çok katmanlı nem hissi sağlamaya yardımcı olur."
+      },
+      {
+        "name": "Panthenol",
+        "description": "Cilt konforu ve nem desteği için kullanılan yatıştırıcı B5 vitamini türevi."
+      },
+      {
+        "name": "Allantoin",
+        "description": "Hassasiyet hissi ve konfor odağında destekleyici bakım bileşeni."
+      }
+    ],
+    "usageTime": "Rutine göre",
+    "usage": "Tonik sonrası 2-4 damla uygulayın; nemlendiriciyle kapatın.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Toner",
+        "icon": "/assets/icons/guide/toner.svg",
+        "current": false
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": true
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": false
+      }
+    ],
+    "images": {
+      "heroBgCustom": "/assets/img/guide/torriden-dive-in-hyaluronic-acid-serum/hero-bg.webp",
+      "ingredientVisualCustom": "/assets/img/ingredients/torriden-dive-in-hyaluronic-acid-serum-ingredient-texture.png",
+      "product": "/assets/img/products/torriden/torriden-dive-in-hyaluronic-acid-serum-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/serum-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/serum-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/torriden-dive-in-hyaluronic-acid-serum-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/torriden/torriden-dive-in-hyaluronic-acid-serum-card.webp",
+        "/assets/img/ingredients/torriden-dive-in-hyaluronic-acid-serum-ingredient-texture.png"
+      ]
+    },
+    "texture": "Mavi sulu serum",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Hassas ciltlerde ilk kullanım öncesi yama testi önerilir."
+  },
+  "torriden-solid-in-ceramide-cream": {
+    "title": "SOLID-IN Ceramide Cream kimler için uygun?",
+    "brand": "Torriden",
+    "name": "SOLID-IN Ceramide Cream",
+    "category": "Nemlendiriciler",
+    "kind": "moisturizer",
+    "idealSkinTypes": [
+      "Kuru cilt",
+      "Bariyer desteği",
+      "Hassasiyet",
+      "Nem kaybı"
+    ],
+    "benefits": [
+      "Ceramide",
+      "Panthenol",
+      "Bariyer konforu",
+      "Yoğun nem"
+    ],
+    "lead": "SOLID-IN Ceramide Cream; seramid ve bariyer konforu odağıyla kuru/hassas ciltlerde nem kaybı hissini azaltmaya yardımcı zengin nemlendirici adımdır.",
+    "editorNote": "COSMOSKIN notu: Seramid krem karakteriyle Nemlendiriciler adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Ceramide Complex",
+        "description": "Cilt bariyeri görünümünü ve nem tutma hissini destekleyen seramid odağı."
+      },
+      {
+        "name": "Panthenol",
+        "description": "Gerginlik ve hassasiyet hissinde konfor sağlayan yatıştırıcı nem desteği."
+      },
+      {
+        "name": "Zengin krem bazı",
+        "description": "Kuru bölgelerde uzun süreli yumuşaklık ve koruyucu bakım hissi verir."
+      }
+    ],
+    "usageTime": "Sabah & Akşam",
+    "usage": "Serum sonrası uygulayın; çok kuru bölgelerde daha yoğun katmanlanabilir.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Toner",
+        "icon": "/assets/icons/guide/toner.svg",
+        "current": false
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": false
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": true
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/torriden-solid-in-ceramide-cream-ingredient-texture.png",
+      "product": "/assets/img/products/torriden/torriden-solid-in-ceramide-cream-card.webp",
+      "fallbackHeroBg": "/assets/img/guide/fallback/moisturizer-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/moisturizer-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/torriden-solid-in-ceramide-cream-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/torriden/torriden-solid-in-ceramide-cream-card.webp",
+        "/assets/img/ingredients/torriden-solid-in-ceramide-cream-ingredient-texture.png"
+      ]
+    },
+    "texture": "Seramid krem",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Hassas ciltlerde ilk kullanım öncesi yama testi önerilir."
+  },
+  "torriden-dive-in-watery-moisture-sun-cream": {
+    "title": "DIVE-IN Watery Moisture Sun Cream SPF 50+ PA++++ kimler için uygun?",
+    "brand": "Torriden",
+    "name": "DIVE-IN Watery Moisture Sun Cream SPF 50+ PA++++",
+    "category": "Güneş Koruyucular",
+    "kind": "sunscreen",
+    "idealSkinTypes": [
+      "Nemsizlik",
+      "Karma cilt",
+      "Kuru cilt",
+      "Günlük SPF"
+    ],
+    "benefits": [
+      "Watery moisture",
+      "Hyaluronic acid",
+      "SPF50+ PA++++",
+      "Hafif nemli bitiş"
+    ],
+    "lead": "DIVE-IN Watery Moisture Sun Cream; Torriden’in nem odağını SPF adımıyla birleştiren, hafif ve su bazlı his veren günlük güneş koruyucu seçeneğidir.",
+    "editorNote": "COSMOSKIN notu: Su bazlı SPF krem karakteriyle Güneş Koruyucular adımında konumlanır; cilt profilinizdeki hassasiyet ve bakım hedeflerine göre kademeli kullanım önerilir.",
+    "ingredients": [
+      {
+        "name": "Hyaluronic Acid odağı",
+        "description": "Nemli ve dolgun his veren Torriden DIVE-IN çizgisine uyumlu bakım karakteri."
+      },
+      {
+        "name": "SPF50+ PA++++",
+        "description": "Gündüz rutininin yüksek koruma adımı olarak konumlanır."
+      },
+      {
+        "name": "Watery cream texture",
+        "description": "Hafif krem-su dokusuyla hızlı yayılan ve nemli bitiş bırakan yapı."
+      }
+    ],
+    "usageTime": "Sabah",
+    "usage": "Sabah rutininizin son adımı olarak uygulayın; güneşe maruz kalma süresince yenileyin.",
+    "routineSteps": [
+      {
+        "label": "Temizleyici",
+        "icon": "/assets/icons/guide/cleanser.svg",
+        "current": false
+      },
+      {
+        "label": "Serum",
+        "icon": "/assets/icons/guide/serum.svg",
+        "current": false
+      },
+      {
+        "label": "Nemlendirici",
+        "icon": "/assets/icons/guide/moisturizer.svg",
+        "current": false
+      },
+      {
+        "label": "SPF",
+        "icon": "/assets/icons/guide/shield.svg",
+        "current": true
+      }
+    ],
+    "images": {
+      "heroBgCustom": "",
+      "ingredientVisualCustom": "/assets/img/ingredients/torriden-dive-in-watery-moisture-sun-cream-ingredient-texture.png",
+      "product": "/assets/img/products/torriden/watery-moisture-sun-cream-card.png",
+      "fallbackHeroBg": "/assets/img/guide/fallback/sunscreen-guide-bg.webp",
+      "fallbackIngredientVisual": "/assets/img/guide/fallback/sunscreen-ingredient-visual.png",
+      "ingredientVisual": "/assets/img/ingredients/torriden-dive-in-watery-moisture-sun-cream-ingredient-texture.png",
+      "gallery": [
+        "/assets/img/products/torriden/watery-moisture-sun-cream-card.png",
+        "/assets/img/ingredients/torriden-dive-in-watery-moisture-sun-cream-ingredient-texture.png"
+      ]
+    },
+    "texture": "Su bazlı SPF krem",
+    "inciNote": "Tam içerik listesi için ürün ambalajındaki güncel INCI bilgisini esas alın.",
+    "caution": "Güneş koruyucular düzenli yenileme gerektirir; ürün ambalajındaki kullanım talimatını esas alın."
+  }
+}

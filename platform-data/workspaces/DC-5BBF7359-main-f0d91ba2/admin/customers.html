@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="noindex, nofollow, noarchive" name="robots"/>
+<title>Müşteriler · COSMOSKIN Admin</title>
+<link href="/favicon.png" rel="icon" type="image/png"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="/assets/admin-inventory.css?v=20260511-admin-unified" rel="stylesheet"/>
+<link href="/assets/master-upgrade.css?v=20260718-inspect-stretch1" rel="stylesheet"/>
+<link href="/assets/admin-runtime.css?v=20260616-security" rel="stylesheet"/>
+<script defer="" src="/assets/admin-runtime.js?v=20260616-security"></script>
+<meta content="Müşteriler · COSMOSKIN Admin sayfasında COSMOSKIN ürün, sipariş ve müşteri işlemlerine güvenli biçimde erişin." name="description"/>
+<link href="https://www.cosmoskin.com.tr/admin/customers.html" rel="canonical"/>
+<link href="/assets/legal-modal.css?v=20260626-launch" rel="stylesheet"/>
+  <link rel="stylesheet" href="/assets/cosmoskin-final-uat-fix.css?v=20260629-uat-v3-searchicon">
+</head>
+<body>
+<div class="cs-admin-shell">
+<aside aria-label="Admin menüsü" class="cs-admin-sidebar">
+<a class="cs-brand" href="/admin/index.html"><span>C</span><strong>COSMOSKIN</strong></a>
+<nav aria-label="Admin menüsü" class="cs-sidebar-nav"><a href="/admin/index.html">Panel</a>
+<a href="/admin/inventory.html">Stok</a>
+<a href="/admin/orders/">Siparişler</a>
+<a href="/admin/shipments.html">Kargo</a>
+<a href="/admin/returns.html">İade</a>
+<a href="/admin/products.html">Ürünler</a>
+<a class="is-active" href="/admin/customers.html">Müşteriler</a>
+<a href="/admin/reviews/">Yorumlar</a>
+<a href="/admin/email-logs.html">E-posta Logları</a>
+<a href="/admin/invoices.html">Faturalar</a>
+<a href="/admin/suppliers.html">Tedarikçiler</a>
+<a href="/admin/compliance.html">Uyumluluk</a>
+<a href="/admin/legal-settings.html">Yasal Ayarlar</a>
+<a href="/admin/admin-users.html">Admin Rolleri</a></nav>
+<section aria-label="Güvenlik notu" class="cs-session-card">
+<strong>Güvenli admin oturumu</strong>
+<p>Admin token kısa ömürlü, imzalı bir oturuma dönüştürülür; kaynak kodda veya kalıcı tarayıcı depolamasında tutulmaz.</p>
+</section>
+</aside>
+<main class="cs-admin-main">
+<header class="cs-admin-topbar">
+<div>
+<p class="cs-kicker">Müşteri Operasyonu</p>
+<h1>Müşteriler</h1>
+<p>Müşteri özetini hassas veri göstermeden, sipariş ve ödeme sinyalleriyle takip edin.</p>
+</div>
+</header>
+<section class="cs-toolbar">
+<label class="cs-search" for="customerToken">Admin Token<input autocomplete="off" id="customerToken" placeholder="ADMIN_TOKEN" type="password"/></label>
+<div class="cs-filter-row"><button class="cs-btn cs-btn-dark" id="customerLoad" type="button">Müşterileri Yükle</button></div>
+<p aria-live="polite" id="customerStatus">Veri sızıntısı riskini azaltmak için yalnızca özet alanlar gösterilir.</p>
+</section>
+<section class="cs-table-card"><div class="cs-table-wrap"><table class="cs-inventory-table"><thead><tr><th>Müşteri</th><th>Sipariş</th><th>Ödenen Sipariş</th><th>Ödenen Tutar</th><th>Son Sipariş</th></tr></thead><tbody id="customerBody"><tr><td colspan="5">Liste yüklenmedi.</td></tr></tbody></table></div></section>
+<script defer="" src="/assets/admin-customers.js?v=20260511-admin-unified"></script>
+</main>
+</div>
+<div aria-live="polite" class="cs-toast-stack" id="inventoryToasts"></div>
+<script defer="" src="/assets/master-upgrade.js?v=20260513-master"></script>
+<script defer="" src="/assets/routine-route-bridge.js?v=20260516-routefix"></script>
+<script src="/api/public-config?v=20260627-auth-config"></script>
+<script src="/assets/site-config.js"></script><script src="/assets/site-chrome.js"></script><script src="/assets/bottom-nav.js"></script><script defer src="/assets/legal-modal.js?v=20260626-launch"></script>
+  <script defer src="/assets/cosmoskin-final-uat-fix.js?v=20260629-uat-final"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "privacy-consent",
+  "displayName": "Privacy & Consent Governor",
+  "version": "1.0.0",
+  "category": "governance",
+  "modes": [
+    "audit",
+    "advisory",
+    "fix"
+  ],
+  "risk": "high",
+  "domains": [
+    "privacy",
+    "security",
+    "crm"
+  ],
+  "capabilities": [],
+  "compatibleWithClaudeCode": true,
+  "agent": {
+    "role": "specialist",
+    "auditTools": [
+      "Read",
+      "Glob",
+      "Grep"
+    ],
+    "fixTools": [
+      "Read",
+      "Edit",
+      "Write",
+      "Glob",
+      "Grep"
+    ],
+    "maxTurns": 10,
+    "effort": "high"
+  },
+  "outputs": [
+    "findings",
+    "opportunities",
+    "recommendations",
+    "fix_plan"
+  ],
+  "tags": [
+    "crm",
+    "governance",
+    "privacy",
+    "security"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "content-merchandising",
+  "displayName": "Content & Merchandising Director",
+  "version": "1.0.0",
+  "category": "growth",
+  "modes": [
+    "audit",
+    "advisory",
+    "fix"
+  ],
+  "risk": "medium",
+  "domains": [
+    "content",
+    "design",
+    "seo"
+  ],
+  "capabilities": [
+    "catalog"
+  ],
+  "compatibleWithClaudeCode": true,
+  "agent": {
+    "role": "specialist",
+    "auditTools": [
+      "Read",
+      "Glob",
+      "Grep"
+    ],
+    "fixTools": [
+      "Read",
+      "Edit",
+      "Write",
+      "Glob",
+      "Grep"
+    ],
+    "maxTurns": 10,
+    "effort": "high"
+  },
+  "outputs": [
+    "findings",
+    "opportunities",
+    "recommendations",
+    "fix_plan"
+  ],
+  "tags": [
+    "catalog",
+    "content",
+    "design",
+    "growth",
+    "seo"
+  ]
+}

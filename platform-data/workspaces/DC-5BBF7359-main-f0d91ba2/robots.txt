@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /supabase-email-template.html
+Sitemap: https://www.cosmoskin.com.tr/sitemap.xml

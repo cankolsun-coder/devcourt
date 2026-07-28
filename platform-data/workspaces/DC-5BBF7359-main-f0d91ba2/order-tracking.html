@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head><meta content="noindex, nofollow, noarchive" name="robots"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="#f2ece4" name="theme-color"/>
+<title>Sipariş Takibi · COSMOSKIN</title>
+<meta content="COSMOSKIN sipariş durumunu sipariş numarası ve e-posta adresiyle güvenli şekilde takip et." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="/favicon.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="/favicon.ico" rel="shortcut icon"/>
+<link href="/site.webmanifest" rel="manifest"/>
+<link href="/assets/style.css?v=20260627-auth-hotfix" rel="stylesheet"/>
+<link href="/assets/cosmoskin-fixes.css?v=20260510-newsletter" rel="stylesheet"/>
+<link href="/assets/phase6-commerce.css?v=20260510phase1ops" rel="stylesheet"/>
+<link href="/assets/mobile-redesign.css?v=20260512-reference-ui" rel="stylesheet"/>
+<link href="/assets/master-upgrade.css?v=20260718-inspect-stretch1" rel="stylesheet"/>
+<link href="/assets/legal-modal.css?v=20260626-launch" rel="stylesheet"/>
+<link href="/assets/cosmoskin-final-uat-fix.css?v=20260629-uat-v7-searchtiming" rel="stylesheet"/>
+<link href="/assets/cosmoskin-mobile-redesign-v1.css?v=20260718-order-tracking5" rel="stylesheet"/>
+<link href="https://www.cosmoskin.com.tr/order-tracking.html" rel="canonical"/>
+<style>
+  .tracking-page{min-height:100vh;background:linear-gradient(180deg,#fbf7f1 0%,#f3ebe2 48%,#efe4d6 100%);padding:120px 18px 70px;color:#17120d}
+  .tracking-shell{width:min(980px,100%);margin:0 auto;display:grid;grid-template-columns:minmax(0,.85fr) minmax(340px,1fr);gap:22px;align-items:start}
+  .tracking-hero,.tracking-card{border:1px solid rgba(53,40,29,.1);border-radius:30px;background:linear-gradient(165deg,#fffdf9 0%,#f8f1e9 100%);box-shadow:0 20px 56px rgba(28,20,15,.07);padding:32px}
+  .tracking-kicker{display:block;font:700 11px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#9a7344}
+  .tracking-hero h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(40px,5vw,62px);line-height:.96;margin:14px 0 16px;letter-spacing:-.03em;color:#17120d}
+  .tracking-lede,.tracking-note{margin:0;color:#6a5f55;font:500 15px/1.7 "Plus Jakarta Sans",system-ui,sans-serif}
+  .tracking-lede{max-width:38ch}
+  .tracking-note{margin-top:14px;padding-top:14px;border-top:1px solid rgba(53,40,29,.09);font-size:13px;color:#85786c}
+  .tracking-trust{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+  .tracking-trust li{display:inline-flex;align-items:center;gap:7px;min-height:34px;padding:0 12px;border-radius:999px;border:1px solid rgba(53,40,29,.1);background:rgba(255,253,249,.88);font:650 11px/1 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:.02em;color:#5f554c}
+  .tracking-trust li svg{width:14px;height:14px;flex:0 0 auto;stroke:#9a7344}
+  .tracking-card-head{margin:0 0 18px}
+  .tracking-card-head strong{display:block;font:600 18px/1.2 "Cormorant Garamond",Georgia,serif;letter-spacing:-.02em;color:#17120d}
+  .tracking-card-head span{display:block;margin-top:6px;font:500 13px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;color:#7a6f64}
+  .tracking-form{display:grid;gap:16px}
+  .tracking-field{display:grid;gap:8px}
+  .tracking-field label{font:700 11px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#7a6f64}
+  .tracking-field input{height:54px;border:1px solid rgba(53,40,29,.14);border-radius:16px;background:#fffdf9;padding:0 16px;outline:none;font:500 15px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;color:#17120d;transition:border-color .18s ease,box-shadow .18s ease,background .18s ease}
+  .tracking-field input::placeholder{color:#a89a8c}
+  .tracking-field input:hover{border-color:rgba(53,40,29,.22)}
+  .tracking-field input:focus{border-color:#b58a4a;box-shadow:0 0 0 4px rgba(181,138,74,.14);background:#fff}
+  .tracking-field input:-webkit-autofill,
+  .tracking-field input:-webkit-autofill:hover,
+  .tracking-field input:-webkit-autofill:focus{-webkit-text-fill-color:#17120d;box-shadow:0 0 0 1000px #fffdf9 inset;transition:background-color 9999s ease-in-out 0s}
+  .tracking-status{min-height:20px;margin:0;color:#6a5f55;font:500 13px/1.55 "Plus Jakarta Sans",system-ui,sans-serif}
+  .tracking-status.is-error{color:#8a3b2f}
+  .tracking-status.is-success{color:#3d6b4f}
+  .tracking-result{margin-top:20px;display:grid;gap:14px}
+  .tracking-summary{border:1px solid rgba(53,40,29,.1);border-radius:22px;background:rgba(255,253,249,.92);padding:18px;display:grid;gap:12px}
+  .tracking-summary-row{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding-bottom:11px;border-bottom:1px solid rgba(53,40,29,.08)}
+  .tracking-summary-row:last-child{border-bottom:0;padding-bottom:0}
+  .tracking-summary-row span{color:#85786c;font:700 10px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.14em}
+  .tracking-summary-row strong{text-align:right;font:600 14px/1.35 "Plus Jakarta Sans",system-ui,sans-serif;color:#17120d}
+  .tracking-items{display:grid;gap:10px}
+  .tracking-item{display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center;border:1px solid rgba(53,40,29,.09);border-radius:18px;background:#fffdf9;padding:12px}
+  .tracking-item img{width:56px;height:56px;object-fit:contain;border-radius:14px;background:#f4eadf}
+  .tracking-item span{font:700 10px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.12em;color:#9a7344}
+  .tracking-item strong{display:block;margin-top:3px;font:600 13px/1.3 "Plus Jakarta Sans",system-ui,sans-serif;color:#17120d}
+  .tracking-item b{font:700 12px/1 "Plus Jakarta Sans",system-ui,sans-serif;color:#6a5f55}
+  .tracking-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;border-radius:999px;background:#17120d;color:#fffdf9;text-decoration:none;min-height:52px;padding:0 22px;font:700 13px/1 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:.04em;border:0;cursor:pointer;transition:transform .16s ease,background .16s ease,opacity .16s ease}
+  .tracking-btn:hover{background:#2a221a}
+  .tracking-btn:active{transform:scale(.985)}
+  .tracking-btn:disabled{opacity:.62;cursor:wait}
+  .tracking-btn.secondary{background:#fffdf9;color:#17120d;border:1px solid rgba(53,40,29,.14)}
+  .tracking-btn.secondary:hover{background:#f7f0e8}
+  .tracking-summary .tracking-btn,.tracking-summary .tracking-note{margin-top:4px}
+  @media(max-width:820px){
+    .tracking-page{padding-top:92px}
+    .tracking-shell{grid-template-columns:1fr}
+    .tracking-hero,.tracking-card{padding:24px}
+    .tracking-item{grid-template-columns:48px 1fr}
+    .tracking-item b{grid-column:2}
+  }
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<div class="announcement"><div class="marquee"><span>Türkiye Geneli Hızlı Gönderim</span><span>Orijinal K-Beauty Seçkisi</span><span>Güvenli Ödeme</span><span>2.500 TL Üzeri Ücretsiz Kargo</span></div></div>
+<main class="tracking-page">
+<div class="tracking-shell">
+<section class="tracking-hero" aria-labelledby="trackingHeroTitle">
+<span class="tracking-kicker">Sipariş Takibi</span>
+<h1 id="trackingHeroTitle">Siparişini güvenle takip et</h1>
+<p class="tracking-lede">Sipariş numaranı ve siparişte kullandığın e-posta adresini gir. Sistem yalnızca eşleşen siparişi gösterir; başka müşteri bilgisi paylaşılmaz.</p>
+<ul class="tracking-trust" aria-label="Güven notları">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-2.9 7.8-7 9-4.1-1.2-7-4.5-7-9V6l7-3z"/><path d="M9.2 12.1l1.9 1.9 3.7-3.8"/></svg>Güvenli eşleşme</li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Gizli sorgu</li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 1.5"/></svg>Canlı durum</li>
+</ul>
+<p class="tracking-note">Kargo takip linki güncellenince burada görünür.</p>
+</section>
+<section class="tracking-card" aria-labelledby="trackingFormTitle">
+<div class="tracking-card-head">
+<strong id="trackingFormTitle">Siparişini sorgula</strong>
+<span>Sipariş no ve e-posta ile anında görüntüle.</span>
+</div>
+<form class="tracking-form" id="orderTrackingForm" novalidate="">
+<div class="tracking-field"><label for="trackingOrderNumber">Sipariş No</label><input autocomplete="off" id="trackingOrderNumber" inputmode="text" name="order_number" placeholder="CS-..." required="" spellcheck="false"/></div>
+<div class="tracking-field"><label for="trackingEmail">E-posta</label><input autocomplete="email" id="trackingEmail" name="email" placeholder="mail@adresin.com" required="" type="email"/></div>
+<button class="tracking-btn" id="trackingSubmit" type="submit">Siparişi Göster</button>
+<div aria-live="polite" class="tracking-status" id="trackingStatus" role="status"></div>
+</form>
+<div class="tracking-result" hidden="" id="trackingResult"></div>
+</section>
+</div>
+</main>
+<div class="backdrop" id="backdrop"></div>
+<div class="modal" id="accountModal"><div class="modal-card"><div class="modal-head"><div><h2>COSMOSKIN hesabı</h2><div class="account-mini">Daha hızlı ödeme ve sipariş takibi için hesabınızı oluşturun.</div></div><button class="icon-close close-any" type="button">×</button></div><div class="tab-row"><button class="tab-btn active" data-tab="loginPanel" type="button">Giriş Yap</button><button class="tab-btn" data-tab="registerPanel" type="button">Hesap Oluştur</button></div><div class="tab-panel active" id="loginPanel"><form class="form-grid compact" id="loginForm"><div class="field full"><label>E-posta</label><input id="loginEmail" placeholder="ornek@eposta.com" required="" type="email"/></div><div class="field full"><label>Şifre</label><div class="password-wrap"><input id="loginPassword" placeholder="Şifreniz" required="" type="password"/><button aria-label="Şifreyi göster" class="password-toggle" data-toggle-password="loginPassword" type="button">Göster</button></div></div><div class="field full form-inline"><label class="checkline"><input type="checkbox"/> Beni hatırla</label><a data-forgot-password="" href="/auth/reset.html">Şifremi unuttum</a></div><div class="field full"><button class="btn btn-primary" type="submit">Giriş Yap</button><div class="form-status" id="loginStatus"></div></div></form></div><div class="tab-panel" id="registerPanel"><form class="form-grid compact" id="registerForm"><div class="field"><label>Ad</label><input id="registerFirstName" required="" type="text"/></div><div class="field"><label>Soyad</label><input id="registerLastName" required="" type="text"/></div><div class="field full"><label>E-posta</label><input id="registerEmail" placeholder="ornek@eposta.com" required="" type="email"/></div><div class="field full"><label>Şifre</label><div class="password-wrap"><input id="registerPassword" minlength="8" placeholder="En az 8 karakter" required="" type="password"/><button aria-label="Şifreyi göster" class="password-toggle" data-toggle-password="registerPassword" type="button">Göster</button></div></div><div class="field full"><label class="checkline"><input name="membership_terms" required="" type="checkbox"/> <a href="/legal/uyelik-sozlesmesi.html">Üyelik Sözleşmesi</a>’ni ve <a href="/legal/kvkk-aydinlatma-metni.html">KVKK Aydınlatma Metni</a>’ni okudum.</label></div><div class="field full"><label class="checkline"><input name="marketing_email_opt_in" type="checkbox"/> Kampanya, indirim, ürün önerileri ve bilgilendirme amaçlı ticari elektronik ileti almak istiyorum.</label></div><div class="field full"><button class="btn btn-primary" type="submit">Hesap Oluştur</button><div class="form-status" id="registerStatus"></div></div></form></div></div></div>
+<script defer="" src="/assets/order-tracking.js?v=20260718-order-tracking1"></script>
+<script defer="" src="/assets/cosmoskin-phase3.js?v=20260511-phase3"></script>
+<script defer="" src="/assets/master-upgrade.js?v=20260513-master"></script>
+<script defer="" src="/assets/routine-route-bridge.js?v=20260516-routefix"></script>
+<script src="/api/public-config?v=20260627-auth-config"></script>
+<script src="/assets/site-config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="/assets/site-chrome.js"></script>
+<script src="/assets/bottom-nav.js"></script>
+<script src="/assets/auth.js?v=20260627-auth-hotfix" type="module"></script>
+<script src="/assets/auth-ui-hotfix.js?v=20260717-auth-overlay-hoist"></script>
+<script defer src="/assets/legal-modal.js?v=20260626-launch"></script>
+<script defer src="/assets/cosmoskin-final-uat-fix.js?v=20260629-uat-final"></script>
+<script defer src="/assets/cosmoskin-mobile-redesign-v1.js?v=20260718-home-scrolltop1"></script>
+</body>
+</html>

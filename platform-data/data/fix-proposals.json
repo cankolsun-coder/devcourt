@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "fixProposals": [
+    {
+      "id": "FIX-9c8eb96d-1604-48d0-86a6-f48f5abf2f52",
+      "projectId": "PRJ-8bd389a1-dc4d-4090-a9cf-f1444b107e5c",
+      "projectName": "COSMOSKIN",
+      "courtCaseId": "DC-5BBF7359@main",
+      "sourceBranch": "main",
+      "baseBranch": "design/smart-routine-ecosystem-v1",
+      "proposedAgentBranch": "devcourt/p1-critical-journey-not-evidenced",
+      "provider": "ollama_local",
+      "status": "failed",
+      "startedAt": "2026-07-28T10:59:03.260Z",
+      "completedAt": "2026-07-28T11:05:36.175Z",
+      "workspace": {
+        "id": "WS-f0d91ba2-ae71-42da-b144-b2930541fc45",
+        "rootPath": "/Users/can/Downloads/devcourt-v0.9-2.1/platform-data/workspaces/DC-5BBF7359-main-f0d91ba2",
+        "retained": true
+      },
+      "error": "fetch failed",
+      "humanApprovalRequired": true,
+      "mergeAllowed": false,
+      "updatedAt": "2026-07-28T11:05:36.182Z"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+button.is-admin-loading,
+[role="button"].is-admin-loading {
+  cursor: wait !important;
+  opacity: .68;
+}
+button.is-admin-loading::after {
+  content: "";
+  display: inline-block;
+  width: .85em;
+  height: .85em;
+  margin-left: .5em;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 999px;
+  vertical-align: -.1em;
+  animation: cs-admin-spin .7s linear infinite;
+}
+@keyframes cs-admin-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  button.is-admin-loading::after { animation-duration: 1.6s; }
+}
+
+.cs-admin-token-field-hidden {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0 0 0 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+.cs-admin-runtime-login {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483000;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: rgba(246, 241, 231, .94);
+  backdrop-filter: blur(14px);
+}
+
+.cs-admin-runtime-card {
+  width: min(100%, 460px);
+  border: 1px solid rgba(28, 22, 17, .14);
+  border-radius: 28px;
+  background: #fffaf1;
+  color: #17120f;
+  box-shadow: 0 30px 90px rgba(28, 22, 17, .18);
+  padding: 30px;
+  font-family: Manrope, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.cs-admin-runtime-card h2 {
+  margin: 4px 0 10px;
+  font-family: Fraunces, Georgia, serif;
+  font-size: clamp(1.65rem, 5vw, 2.35rem);
+  line-height: 1.05;
+}
+
+.cs-admin-runtime-card p {
+  margin: 0 0 18px;
+  color: rgba(23, 18, 15, .68);
+  line-height: 1.55;
+}
+
+.cs-admin-runtime-card form {
+  display: grid;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.cs-admin-runtime-card label {
+  font-weight: 800;
+  font-size: .86rem;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+
+.cs-admin-runtime-card input {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid rgba(28, 22, 17, .18);
+  border-radius: 16px;
+  background: #fff;
+  padding: 14px 15px;
+  font: inherit;
+}
+
+.cs-admin-runtime-card button {
+  min-height: 46px;
+  border: 0;
+  border-radius: 999px;
+  background: #17120f;
+  color: #fff;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.cs-admin-runtime-status {
+  min-height: 1.4em;
+  margin-top: 14px !important;
+  color: #7f5d49 !important;
+  font-size: .9rem;
+}
+
+.cs-admin-auth-open .cs-admin-runtime-login ~ *:not(script):not(style) {
+  pointer-events: none;
+}
+
+.cs-admin-logout-btn {
+  white-space: nowrap;
+}
+
+.cs-admin-runtime-permission {
+  position: fixed;
+  top: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2147483001;
+  max-width: min(92vw, 520px);
+  padding: 12px 18px;
+  border-radius: 14px;
+  border: 1px solid rgba(122, 31, 31, .24);
+  background: #fff4f2;
+  color: #7a1f1f;
+  box-shadow: 0 16px 40px rgba(28, 22, 17, .14);
+  font: 600 14px/1.45 Manrope, system-ui, sans-serif;
+}

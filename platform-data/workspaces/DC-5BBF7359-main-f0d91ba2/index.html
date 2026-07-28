@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+
+<html lang="tr"><head><title>COSMOSKIN | Seçilmiş Kore Cilt Bakımı</title><meta content="Seçilmiş Kore cilt bakım ürünlerini sade, güvenli ve premium bir alışveriş deneyimiyle sunan COSMOSKIN" name="description"/><meta content="COSMOSKIN | Seçilmiş Kore Cilt Bakımı" property="og:title"/><meta content="Premium Kore cilt bakım ürünleri. Seçilmiş serumlar, güvenli ödeme ve premium alışveriş deneyimi." property="og:description"/><meta content="https://www.cosmoskin.com.tr/og-image.jpg?v=20260414a" property="og:image"/><meta content="https://www.cosmoskin.com.tr/" property="og:url"/><meta content="website" property="og:type"/><meta content="summary_large_image" name="twitter:card"/><meta content="COSMOSKIN | Seçilmiş Kore Cilt Bakımı" name="twitter:title"/><meta content="Premium Kore cilt bakım ürünleri. Seçilmiş serumlar ve premium alışveriş deneyimi." name="twitter:description"/><meta content="https://www.cosmoskin.com.tr/og-image.jpg?v=20260414a" name="twitter:image"/><link href="https://www.cosmoskin.com.tr/" rel="canonical"/><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="#f2ece4" name="theme-color"/><meta content="@cosmoskin.tr" name="twitter:site"/><meta content="index, follow" name="robots"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="/favicon.png" rel="icon" sizes="32x32" type="image/png"/><link href="/apple-touch-icon.png" rel="apple-touch-icon"/><link href="/favicon.ico" rel="shortcut icon"/><link href="/site.webmanifest" rel="manifest"/><link href="/assets/style.css?v=20260627-auth-hotfix" rel="stylesheet"/><link href="/assets/cosmoskin-fixes.css?v=20260718-curation1" rel="stylesheet"/><link href="/assets/product-routine.css?v=20260415a" rel="stylesheet"/><link href="/assets/home-routine.css?v=20260427darkfinal" rel="stylesheet"/><link href="/assets/homepage-phase4.css?v=20260720-campaign-hero2" rel="stylesheet"/><link href="/assets/bestsellers.css?v=20260718-inspect-stretch1" rel="stylesheet"/><link href="/assets/smart-routine.css?v=20260720-desktop-premium" rel="stylesheet"/>
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-BN92V6LG4J"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+
+  gtag('consent', 'default', {
+    analytics_storage: 'denied',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied'
+  });
+
+  gtag('js', new Date());
+  gtag('config', 'G-BN92V6LG4J', {
+    anonymize_ip: true,
+    page_path: window.location.pathname + window.location.search + window.location.hash
+  });
+
+  (function() {
+    const CONSENT_KEY = 'cosmoskin_cookie_prefs_v1';
+
+    function readPrefs() {
+      try {
+        return JSON.parse(localStorage.getItem(CONSENT_KEY) || '{}');
+      } catch (e) {
+        return {};
+      }
+    }
+
+    function writePrefs(prefs) {
+      const normalized = {
+        essential: true,
+        analytics: !!prefs.analytics,
+        functional: !!prefs.functional,
+        marketing: !!prefs.marketing,
+        version: 'legal-20260702',
+        updatedAt: new Date().toISOString()
+      };
+      localStorage.setItem(CONSENT_KEY, JSON.stringify(normalized));
+      localStorage.setItem('cosmoskin_consent', JSON.stringify(normalized));
+      return normalized;
+    }
+
+    function applyConsent(prefs) {
+      const normalized = prefs || {};
+      gtag('consent', 'update', {
+        analytics_storage: normalized.analytics ? 'granted' : 'denied',
+        ad_storage: normalized.marketing ? 'granted' : 'denied',
+        ad_user_data: normalized.marketing ? 'granted' : 'denied',
+        ad_personalization: normalized.marketing ? 'granted' : 'denied'
+      });
+    }
+
+    const prefs = readPrefs();
+    applyConsent(prefs);
+
+    document.addEventListener('DOMContentLoaded', function() {
+      const analyticsCheckbox = document.getElementById('prefAnalytics');
+      const functionalCheckbox = document.getElementById('prefFunctional');
+      const marketingCheckbox = document.getElementById('prefMarketing');
+      const acceptAllBtn = document.getElementById('cookieAcceptAll');
+      const acceptEssentialBtn = document.getElementById('cookieAcceptEssential');
+      const savePrefsBtn = document.getElementById('cookieSavePrefs');
+
+      function hydrate() {
+        const current = readPrefs();
+        if (analyticsCheckbox) analyticsCheckbox.checked = !!current.analytics;
+        if (functionalCheckbox) functionalCheckbox.checked = !!current.functional;
+        if (marketingCheckbox) marketingCheckbox.checked = !!current.marketing;
+      }
+
+      function commit(prefs) {
+        applyConsent(writePrefs(prefs));
+      }
+
+      hydrate();
+
+      if (acceptAllBtn) {
+        acceptAllBtn.addEventListener('click', function() {
+          commit({ analytics: true, functional: true, marketing: true });
+        });
+      }
+
+      if (acceptEssentialBtn) {
+        acceptEssentialBtn.addEventListener('click', function() {
+          commit({ analytics: false, functional: false, marketing: false });
+        });
+      }
+
+      if (savePrefsBtn) {
+        savePrefsBtn.addEventListener('click', function() {
+          commit({
+            analytics: analyticsCheckbox ? analyticsCheckbox.checked : false,
+            functional: functionalCheckbox ? functionalCheckbox.checked : false,
+            marketing: marketingCheckbox ? marketingCheckbox.checked : false
+          });
+        });
+      }
+    });
+  })();
+</script>
+<style id="favorites-collections-safari-fix">
+.product-card{overflow:hidden}
+.product-media-wrap{
+  position:relative;
+}
+.product-media{
+  display:block;
+  position:relative;
+  overflow:hidden;
+}
+.favorite-btn{
+  position:absolute;
+  top:18px;
+  right:18px;
+  width:40px;
+  height:40px;
+  border:1px solid rgba(26,21,16,.08);
+  border-radius:999px;
+  background:rgba(255,255,255,.98);
+  box-shadow:0 10px 24px rgba(0,0,0,.10);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  cursor:pointer;
+  z-index:40;
+  transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+  padding:0;
+  margin:0;
+  -webkit-appearance:none;
+  appearance:none;
+  outline:none;
+}
+.favorite-btn:hover{
+  transform:scale(1.04);
+  box-shadow:0 12px 28px rgba(0,0,0,.14);
+}
+.favorite-btn svg{
+  width:20px;
+  height:20px;
+  display:block;
+  pointer-events:none;
+}
+.favorite-btn svg path{
+  fill:none;
+  stroke:#1a1510;
+  stroke-width:1.6;
+  transition:fill .18s ease, stroke .18s ease;
+}
+.favorite-btn.is-active{
+  background:#fff7f8;
+  border-color:rgba(216,75,91,.18);
+}
+.favorite-btn.is-active svg path{
+  fill:#d84b5b;
+  stroke:#d84b5b;
+}
+@media (max-width:768px){
+  .favorite-btn{
+    top:14px;
+    right:14px;
+    width:38px;
+    height:38px;
+  }
+}
+
+.favorite-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(16px);background:#1a1510;color:#fff;padding:12px 18px;border-radius:999px;box-shadow:0 14px 34px rgba(0,0,0,.18);font-size:12px;font-weight:600;letter-spacing:.02em;opacity:0;pointer-events:none;z-index:9999;transition:opacity .22s ease, transform .22s ease;}
+.favorite-toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+
+</style>
+<script id="site-jsonld" type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "COSMOSKIN", "url": "https://www.cosmoskin.com.tr", "potentialAction": {"@type": "SearchAction", "target": "https://www.cosmoskin.com.tr/search.html?q={search_term_string}", "query-input": "required name=search_term_string"}}</script><script id="organization-jsonld" type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"COSMOSKIN","url":"https://www.cosmoskin.com.tr","logo":"https://www.cosmoskin.com.tr/assets/img/brand/cosmoskin-wordmark.svg","contactPoint":[{"@type":"ContactPoint","contactType":"customer support","email":"destek@cosmoskin.com.tr","availableLanguage":["tr","en"]}],"hasMerchantReturnPolicy":{"@type":"MerchantReturnPolicy","applicableCountry":"TR","returnPolicyCountry":"TR","returnPolicyCategory":"https://schema.org/MerchantReturnFiniteReturnWindow","merchantReturnDays":14,"returnMethod":"https://schema.org/ReturnByMail","returnFees":"https://schema.org/ReturnFeesCustomerResponsibility"}}</script><link href="/assets/mobile.css?v=20260425f" rel="stylesheet"/><link href="/assets/phase6-commerce.css?v=20260503-ratingux" rel="stylesheet"/>
+<link href="/assets/mobile-redesign.css?v=20260516-editorial-hero" rel="stylesheet"/>
+<link href="/assets/master-upgrade.css?v=20260718-inspect-stretch1" rel="stylesheet"/>
+<link as="image" fetchpriority="high" href="/assets/img/hero/hero-bg.webp" media="(min-width: 761px)" rel="preload"/>
+<link as="image" fetchpriority="high" href="/assets/img/home/mobile-hero-cosmoskin.webp" media="(max-width: 760px)" rel="preload"/>
+<link href="/assets/legal-modal.css?v=20260626-launch" rel="stylesheet"/>
+  <link rel="stylesheet" href="/assets/cosmoskin-final-uat-fix.css?v=20260629-uat-v7-searchtiming">
+<link href="/assets/cosmoskin-mobile-redesign-v1.css?v=20260719-assurance2" rel="stylesheet"/>
+</head><body><div class="progress" id="progress"></div><div class="announcement"><div class="marquee"><span>Türkiye Geneli Hızlı Gönderim</span><span>Orijinal K-Beauty Seçkisi</span><span>Güvenli Ödeme</span><span>2.500 TL Üzeri Ücretsiz Kargo</span></div></div>
+<header class="header">
+<a aria-label="COSMOSKIN anasayfa" class="brand" href="/index.html">
+<img alt="COSMOSKIN logo" class="brand-logo" src="/assets/logo-mark.png"/>
+<span class="brand-word">COSMOSKIN</span>
+</a>
+<nav aria-label="Ana gezinme" class="site-nav">
+<div class="nav-shell">
+<ul class="nav">
+<li class="categories-wrap">
+<button aria-expanded="false" class="linkish categories-trigger">Kategoriler</button>
+<div class="mega mega--categories mega--discovery">
+<div><h4>Ürün Tipi</h4><a href="/collections/cleanse.html">Temizleyiciler<span>Jel, köpük ve günlük arındırma ürünleri</span></a><a href="/collections/hydrate.html">Tonik &amp; Essence<span>Nem katmanını destekleyen hafif dokular</span></a><a href="/collections/treat.html">Serum &amp; Ampul<span>Leke, ışıltı ve hedef bakım odaklı serumlar</span></a><a href="/collections/care.html">Nemlendiriciler<span>Krem, göz çevresi ve destek bakım ürünleri</span></a><a href="/collections/protect.html">Güneş Koruyucular<span>Günlük şehir kullanımına uygun SPF seçkileri</span></a><a href="/collections/masks.html">Maskeler<span>Sheet mask ve destek bakım editleri</span></a></div>
+<div><h4>Cilt Tipi</h4><a href="/collections/kuru-cilt.html">Kuru Cilt<span>Nem ve konfor odaklı hafif katmanlar</span></a><a href="/collections/yagli-cilt.html">Yağlı Cilt<span>Dengeli, hafif ve parlama hissini azaltan seçimler</span></a><a href="/collections/karma-cilt.html">Karma Cilt<span>T-bölgeye denge, kuru alanlara nem</span></a><a href="/collections/hassas-cilt.html">Hassas Cilt<span>Bariyer dostu ve yatıştırıcı destek bakım</span></a><a href="/collections/normal-cilt.html">Normal Cilt<span>Sade, bariyer dostu günlük bakım</span></a><a href="/collections/akneye-egilimli-cilt.html">Akneye Eğilimli<span>Gözenek ve sebum dengesi odaklı seçki</span></a></div>
+<div><h4>Cilt Problemleri</h4><a href="/collections/hydration.html">Nemsizlik<span>Su tutmaya yardımcı, dolgunluk hissi veren seçimler</span></a><a href="/collections/sensitivity.html">Hassasiyet &amp; Kızarıklık<span>Yatıştırıcı ve bariyer dostu bakım önerileri</span></a><a href="/collections/blemish.html">Leke Görünümü<span>Daha eşit ve aydınlık görünüm odaklı serumlar</span></a><a href="/collections/acne-balance.html">Akne Eğilimi<span>Gözenek ve sebum dengesini hedefleyen bakım</span></a><a href="/collections/pore-sebum.html">Gözenek &amp; Sebum<span>Sebum dengesi ve sıkı görünüm odaklı seçki</span></a><a href="/collections/barrier.html">Bariyer Desteği<span>Konforu artıran krem ve essence katmanları</span></a></div>
+<div><h4>Öne Çıkan İçerikler</h4><a href="/collections/hydration.html">DIVE-IN Serum<span>Günlük nem ve dolgun görünüm desteği</span></a><a href="/collections/glow.html">Niacinamide<span>Ton eşitsizliği ve görünüm dengesi</span></a><a href="/collections/sensitivity.html">Centella Asiatica<span>Yatıştırıcı ve hassasiyet odaklı bakım</span></a><a href="/collections/acne-balance.html">Salicylic Acid<span>Akne eğilimi ve gözenek görünümüne destek</span></a><a href="/collections/glow.html">Vitamin C<span>Daha aydınlık ve canlı görünüm için</span></a><a href="/collections/glow.html">Rice Extract<span>Işıltı hissini destekleyen hafif seçkiler</span></a></div>
+</div>
+</li>
+<li class="brands-wrap">
+<button aria-expanded="false" class="linkish brands-trigger">Markalar</button>
+<div class="mega brands-mega">
+<div><h4>Seçili Markalar</h4><a href="/brands/anua.html">Anua<span>Heartleaf ile hassas ve yatıştırıcı günlük bakım seçkisi</span></a><a href="/brands/cosrx.html">COSRX<span>Essence, bariyer desteği ve bakım ikonları</span></a><a href="/brands/beauty-of-joseon.html">Beauty of Joseon<span>Rahat dokulu SPF ve glow odaklı serumlar</span></a><a href="/brands/round-lab.html">Round Lab<span>Nazik temizleyiciler ve günlük denge ürünleri</span></a><a href="/brands/torriden.html">Torriden<span>Nem odaklı serum ve SPF seçkileri</span></a><a href="/brands/skin1004.html">SKIN1004<span>Centella odaklı serum ve yatıştırıcı bakım</span></a></div>
+<div><h4>K-Beauty Editi</h4><a href="/brands/by-wishtrend.html">By Wishtrend<span>Vitamin C ve aktif içerik odaklı profesyonel seçki</span></a><a href="/brands/dr-jart.html">Dr. Jart+<span>Seramid ve bariyer odaklı dermatoloji tasarım markası</span></a><a href="/brands/goodal.html">Goodal<span>Yeşil mandalin Vitamin C ile parlaklık odağı</span></a><a href="/brands/im-from.html">I'm From<span>Pirinç ve doğal içerikli sade K-beauty seçkisi</span></a><a href="/brands/innisfree.html">Innisfree<span>Jeju adası kaynaklı doğal içerikli cilt bakımı</span></a><a href="/brands/isntree.html">Isntree<span>Hyaluronik asit odaklı dermatoloji dostu ürünler</span></a></div>
+<div><h4>Özel Seçki</h4><a href="/brands/laneige.html">Laneige<span>Su bazlı nem teknolojisi ve uyku maskesi ikonu</span></a><a href="/brands/medicube.html">Medicube<span>Gözenek ve akne odaklı aktif içerik seçkisi</span></a><a href="/brands/mediheal.html">Mediheal<span>Sheet mask ve profesyonel nem yoğunlaşması</span></a><a href="/brands/some-by-mi.html">Some By Mi<span>AHA BHA Miracle serisi ile akne ve gözenek bakımı</span></a></div>
+<div class="mega-side"><small>Markalar</small><strong>Rafine seçki,<br/>tek bakışta net.</strong><p>Marka bazlı gezinme ile ürünü daha hızlı bulmanızı sağlayan sade yapı.</p><a class="btn btn-secondary" href="/contact.html">Marka Talebi</a></div>
+</div>
+</li><li><a href="/collections/bestsellers.html">Çok Satanlar</a></li>
+<li><a href="/routine.html">Rutinler</a></li>
+<li><a href="/contact.html">Destek</a></li>
+</ul><form autocomplete="off" class="site-search-form" role="search">
+<div aria-label="Site içi arama" class="site-search">
+<span aria-hidden="true" class="site-search-icon">
+<svg fill="none" viewbox="0 0 24 24"><path d="M11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14Zm8 2-3.6-3.6" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg>
+</span>
+<input aria-label="Ürün, marka veya içerik ara" class="site-search-input" name="q" placeholder="Ürün, marka veya içerik ara" type="search"/>
+<button aria-label="Aramayı temizle" class="site-search-clear" type="button">Sil</button>
+</div>
+<div class="site-search-results" hidden=""></div>
+</form>
+</div>
+</nav>
+<div class="header-tools">
+<button aria-label="Menüyü aç" class="tool-btn mobile-toggle" id="mobileToggle"><svg fill="none" viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round" stroke-width="1.8"></path></svg></button>
+<button aria-label="Hesap" class="tool-btn" id="accountBtn"><svg fill="none" viewbox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 8a7 7 0 1 1 14 0" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg></button>
+<a aria-label="Favoriler" class="tool-btn" data-favorites-link="true" href="/favorites.html"><svg fill="none" viewbox="0 0 24 24"><path d="M12.1 20.3 4.9 13.4a4.8 4.8 0 0 1 6.8-6.8l.3.3.3-.3a4.8 4.8 0 1 1 6.8 6.8l-7.2 6.9a.6.6 0 0 1-.8 0Z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg></a><button aria-label="Sepet" class="tool-btn" id="cartBtn"><svg fill="none" viewbox="0 0 24 24"><path d="M3 5h2l2.2 10.2a1 1 0 0 0 1 .8h8.8a1 1 0 0 0 1-.8L21 8H7" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path><circle cx="10" cy="19" r="1.4" stroke-width="1.8"></circle><circle cx="18" cy="19" r="1.4" stroke-width="1.8"></circle></svg><span class="cart-count">0</span></button>
+</div>
+</header>
+<div class="mobile-nav" id="mobileNav">
+<a href="/categories.html">Kategoriler</a>
+<a href="/brands.html">Markalar</a>
+<a href="/routine.html">Rutinler</a>
+<a href="/contact.html">Destek</a>
+</div><main>
+<section aria-labelledby="homeHeroTitle" class="home-hero home-hero--premium section" id="heroSection">
+<div class="home-hero__canvas">
+<figure class="home-hero__media" aria-hidden="true">
+<picture>
+<source media="(max-width: 767px)" srcset="/assets/img/home/mobile-hero-cosmoskin.webp" type="image/webp"/>
+<source media="(max-width: 767px)" srcset="/assets/img/home/mobile-hero-cosmoskin.png" type="image/png"/>
+<img alt="" decoding="async" fetchpriority="high" height="1672" width="941" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="/>
+</picture>
+</figure>
+<div class="home-hero__stage" aria-hidden="false">
+<picture>
+<source media="(min-width: 768px)" srcset="/assets/img/home/hero-cosrx-lowph.jpg"/>
+<img class="home-hero__campaign" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="1536" height="1024" fetchpriority="high" decoding="async" alt="COSRX Low pH Good Morning Gel Cleanser — cildi nazikçe arındıran, nem dengesini koruyan sabah temizleyicisi"/>
+</picture>
+<div class="home-hero__foam" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+<div class="home-hero__campaign-cta">
+<a class="hero-btn hero-btn--primary" href="/products/cosrx-low-ph-good-morning-gel-cleanser.html"><span>Ürünü İncele</span><svg aria-hidden="true" fill="none" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></a>
+<a class="hero-btn hero-btn--secondary" href="/allproducts.html"><span>Tüm Ürünler</span><svg aria-hidden="true" fill="none" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></a>
+</div>
+</div>
+<div class="container home-hero__grid">
+<div class="home-hero__copy reveal">
+<p class="eyebrow home-hero__eyebrow">Kore’den. Bilimin ışığında.</p>
+<h1 id="homeHeroTitle"><span class="home-hero__line">Cildin. <span class="home-hero__shine-word">Işıltın.</span></span><em class="home-hero__line"><span class="home-hero__script">Senin hikayen.</span></em></h1>
+<p class="home-hero__lead">Seçilmiş K-Beauty formülleri. Orijinal ürün. Sade alışveriş.</p>
+<div aria-label="Hero aksiyonları" class="home-hero__actions">
+<a class="hero-btn hero-btn--primary" href="/allproducts.html"><span>Alışverişe Başla</span><svg aria-hidden="true" fill="none" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></a>
+<a class="hero-btn hero-btn--secondary" href="/account/routines/"><span>Rutini Keşfet</span><svg aria-hidden="true" fill="none" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></a>
+</div>
+</div>
+</div>
+<div aria-label="COSMOSKIN alışveriş güvenceleri" class="home-hero__trust">
+<div class="container hero-trust__grid">
+<article class="hero-trust__item"><span aria-hidden="true" class="hero-trust__icon"><svg fill="none" viewBox="0 0 24 24"><path d="M12 21s7-3.5 7-10V5.7L12 3 5 5.7V11c0 6.5 7 10 7 10Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path><path d="m8.8 12.2 2.1 2.1 4.6-5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg></span><div><strong>%100 Orijinal</strong><span>Markadan güvenle.</span></div></article>
+<article class="hero-trust__item"><span aria-hidden="true" class="hero-trust__icon"><svg fill="none" viewBox="0 0 24 24"><path d="M3 7h11v9H3V7Zm11 3h3.4l3.1 3.2V16H14v-6Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"></path><path d="M6.5 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm10.8 0a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" stroke="currentColor" stroke-width="1.5"></path></svg></span><div><strong>Ücretsiz Kargo</strong><span>2.500 TL üzeri.</span></div></article>
+<article class="hero-trust__item"><span aria-hidden="true" class="hero-trust__icon"><svg fill="none" viewBox="0 0 24 24"><path d="M4 9h16v11H4V9Zm0 0h16M12 9v11M7.5 5.5c0-1.2 1-2.2 2.2-2.2C11.5 3.3 12 6 12 9c0-3 1-5.7 2.8-5.7 1.2 0 2.2 1 2.2 2.2S16 7.8 14.8 7.8H12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.45"></path></svg></span><div><strong>Özenli Paket</strong><span>Her siparişte.</span></div></article>
+<article class="hero-trust__item"><span aria-hidden="true" class="hero-trust__icon"><svg fill="none" viewBox="0 0 24 24"><path d="M7 10V8a5 5 0 0 1 10 0v2" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"></path><path d="M6 10h12v10H6V10Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"></path><path d="M12 14v2.5" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"></path></svg></span><div><strong>Güvenli Ödeme</strong><span>Korumalı altyapı.</span></div></article>
+</div>
+</div>
+</div>
+</section>
+<section aria-label="Seçili markalar" class="brand-ribbon reveal" id="brand-strip">
+<div class="container brand-ribbon__inner">
+<a aria-label="Anua" class="brand-ribbon__item" href="/brands.html#brand-anua"><img alt="Anua" src="/assets/img/brands/anua.svg"/></a>
+<a aria-label="Beauty of Joseon" class="brand-ribbon__item" href="/brands.html#brand-beauty-of-joseon"><img alt="Beauty of Joseon" src="/assets/img/brands/beauty-of-joseon.svg"/></a>
+<a aria-label="COSRX" class="brand-ribbon__item" href="/brands.html#brand-cosrx"><img alt="COSRX" src="/assets/img/brands/cosrx.svg"/></a>
+<a aria-label="Round Lab" class="brand-ribbon__item" href="/brands.html#brand-round-lab"><img alt="Round Lab" src="/assets/img/brands/round-lab.svg"/></a>
+<a aria-label="Skin1004" class="brand-ribbon__item" href="/brands.html#brand-skin1004"><img alt="Skin1004" src="/assets/img/brands/skin1004.svg"/></a>
+<a aria-label="Torriden" class="brand-ribbon__item" href="/brands.html#brand-torriden"><img alt="Torriden" src="/assets/img/brands/torriden.svg"/></a>
+<a aria-label="Thank You Farmer" class="brand-ribbon__item" href="/brands.html#brand-thank-you-farmer"><img alt="Thank You Farmer" src="/assets/img/brands/thank-you-farmer.svg"/></a>
+</div>
+</section>
+<section class="section reveal concern-section" id="concerns">
+<div class="container">
+<div class="section-head">
+<div>
+<p class="kicker">Hedef Odaklı</p>
+<h2>İhtiyacına göre daha hızlı seçim yap.</h2>
+</div>
+</div>
+<div class="concern-grid">
+<a class="concern-card concern-card--light" href="/collections/cleanse.html">
+<img alt="COSRX Low pH Good Morning Gel Cleanser — temizleme kampanya görseli" loading="lazy" src="/assets/img/editorial/cosrx-low-ph-good-morning-gel-cleanser-campaign-card.webp" width="1638" height="2048"/>
+<div class="concern-card__body"><span class="kicker">Temizle</span><h3>Temizleyiciler &amp; arındırıcılar</h3><p>Günün ilk ve son adımı için dengeli temizlik ürünleri.</p><span class="concern-card__link">Keşfet</span></div>
+</a>
+<a class="concern-card concern-card--light" href="/collections/hydrate.html">
+<img alt="Anua Heartleaf 77 Soothing Toner — nem kampanya görseli" loading="lazy" src="/assets/img/editorial/anua-heartleaf-77-soothing-toner-campaign-card.webp" width="1638" height="2048"/>
+<div class="concern-card__body"><span class="kicker">Nem</span><h3>Tonik, essence ve serumlar</h3><p>Hafif yapıdan yoğun neme uzanan seçilmiş nem katmanları.</p><span class="concern-card__link">Keşfet</span></div>
+</a>
+<a class="concern-card concern-card--light" href="/collections/treat.html">
+<img alt="Beauty of Joseon Glow Serum — hedef bakım kampanya görseli" loading="lazy" src="/assets/img/editorial/beauty-of-joseon-glow-serum-campaign-card.webp" width="1638" height="2048"/>
+<div class="concern-card__body"><span class="kicker">Hedef Bakım</span><h3>Işıltı, bariyer ve ton eşitliği</h3><p>Cilt ihtiyacına göre odaklı bakım ürünleriyle rutini tamamla.</p><span class="concern-card__link">Keşfet</span></div>
+</a>
+<a class="concern-card concern-card--light" href="/collections/protect.html">
+<img alt="Round Lab Birch Juice Moisturizing Sun Cream — SPF kampanya görseli" loading="lazy" src="/assets/img/editorial/round-lab-birch-juice-sunscreen-campaign-card.webp" width="1638" height="2048"/>
+<div class="concern-card__body"><span class="kicker">Koru</span><h3>Günlük SPF koruması</h3><p>Konforlu bitiş, görünmez his ve günlük kullanım için seçilmiş güneş ürünleri.</p><span class="concern-card__link">Keşfet</span></div>
+</a>
+</div>
+</div>
+</section>
+<section aria-labelledby="bestsellerTitle" class="section reveal bestsellers-premium" id="bestsellers">
+<div class="container">
+<div class="bestseller-hero">
+<div>
+<p class="bestseller-kicker">ÇOK SATANLAR</p>
+<h2 class="bestseller-title" id="bestsellerTitle">İlk alışveriş için güven veren seçimler.</h2>
+</div>
+<div>
+<p class="bestseller-intro">Cilt bakımına yeni başlıyorsanız, en çok tercih edilen ve güvenilen ürünlerle rutininizi kolayca oluşturun. Uzmanların favorisi formüllerle cildinize iyi gelecek adımları keşfedin.</p>
+<div aria-label="Çok satan ürün avantajları" class="bestseller-benefits">
+<div class="bestseller-benefit"><svg aria-hidden="true" fill="none" viewbox="0 0 24 24"><path d="M20 4.5C12.2 4.5 6.4 8.7 4.4 16.9c4.3-.2 8-1.8 11.1-4.9" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path d="M7.3 16.8c1.3 1.9 3.6 3.1 6.2 2.8" stroke="currentColor" stroke-linecap="round"></path></svg><span>Yeni başlayanlar için ideal</span></div>
+<div class="bestseller-benefit"><svg aria-hidden="true" fill="none" viewbox="0 0 24 24"><path d="M12 3.2l2.65 5.36 5.92.86-4.28 4.18 1.01 5.9L12 16.72 6.7 19.5l1.01-5.9-4.28-4.18 5.92-.86L12 3.2Z" stroke="currentColor" stroke-linejoin="round"></path></svg><span>En çok tercih edilen ürünler</span></div>
+<div class="bestseller-benefit"><svg aria-hidden="true" fill="none" viewbox="0 0 24 24"><path d="M12 3.2s6.1 6.55 6.1 11.1a6.1 6.1 0 1 1-12.2 0C5.9 9.75 12 3.2 12 3.2Z" stroke="currentColor" stroke-linejoin="round"></path><path d="M9.3 15.2c.4 1.4 1.5 2.2 2.9 2.2" stroke="currentColor" stroke-linecap="round"></path></svg><span>Günlük kullanıma uygun</span></div>
+</div>
+</div>
+</div>
+<div class="bestseller-shell" data-bestseller-shell="">
+<div aria-label="Çok satanlar kategorileri" class="bestseller-tabs" role="tablist">
+<button aria-selected="true" class="bestseller-tab is-active" data-bestseller-tab="tumu" role="tab" type="button">Tümü</button>
+<button aria-selected="false" class="bestseller-tab" data-bestseller-tab="nem-bariyer" role="tab" type="button">Nem &amp; Bariyer</button>
+<button aria-selected="false" class="bestseller-tab" data-bestseller-tab="gunes-korumasi" role="tab" type="button">Güneş Koruması</button>
+<button aria-selected="false" class="bestseller-tab" data-bestseller-tab="akne-denge" role="tab" type="button">Akne &amp; Denge</button>
+<button aria-selected="false" class="bestseller-tab" data-bestseller-tab="isilti" role="tab" type="button">Işıltı</button>
+<button aria-selected="false" class="bestseller-tab" data-bestseller-tab="hassas-cilt" role="tab" type="button">Hassas Cilt</button>
+</div>
+<div class="bestseller-layout">
+<article class="bestseller-featured bestseller-featured--campaign" data-bestseller-featured="" data-bestseller-variant="campaign" style="--editorial-bg:url('/assets/img/editorial/beauty-of-joseon-relief-sun-campaign-card.webp')"></article>
+<div aria-live="polite" class="bestseller-grid" data-bestseller-grid=""></div>
+</div>
+<div class="bestseller-footer-cta">
+<a class="bestseller-all-link" href="/allproducts.html">Tüm Çok Satanları Keşfet <svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 12h15" stroke-linecap="round" stroke-width="1.7"></path><path d="m13 6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"></path></svg></a>
+</div>
+</div>
+</div>
+</section>
+<section aria-labelledby="smartRoutineTitle" class="smart-routine reveal" id="smart-routine">
+<div class="container">
+<div class="smart-routine__shell">
+<div class="smart-routine__left">
+<p class="smart-routine__eyebrow">AKILLI RUTİN SEÇİMİ</p>
+<h2 class="smart-routine__title" id="smartRoutineTitle">Cildin için kişisel Kore bakım rotanı oluşturalım.</h2>
+<p class="smart-routine__lede">Cilt hedefini ve cilt tipini seç; sana uygun sabah, akşam ve haftalık bakım yönünü premium bir akışla hazırlayalım.</p>
+<span class="smart-routine__badge"><img alt="" aria-hidden="true" loading="lazy" role="presentation" src="/assets/icons/cosmoskin/routine-goal-radiance.svg" style="--sr-icon:url(/assets/icons/cosmoskin/routine-goal-radiance.svg)"/> Kişisel rutin rotası</span>
+<div aria-label="Cilt hedefi seçimi" class="smart-routine__panel">
+<h3 class="smart-routine__panel-title"><span class="smart-routine__number">1</span> Cilt hedefini seç</h3>
+<div class="smart-routine__goals" data-sr-goals=""></div>
+<div class="smart-routine__selection-line">
+<span class="smart-routine__selected-count" data-sr-selected-count="">2 hedef seçildi</span>
+<button class="smart-routine__clear" data-sr-clear-goals="" type="button">Temizle</button>
+</div>
+</div>
+<div aria-label="Cilt tipi seçimi" class="smart-routine__panel">
+<p class="smart-routine__skin-title">Cilt tipini seç <span>(isteğe bağlı)</span></p>
+<div class="smart-routine__skin-types" data-sr-skins=""></div>
+</div>
+</div>
+<div class="smart-routine__middle">
+<h3 class="smart-routine__column-title"><span class="smart-routine__number">2</span><span>Rutin haritası<small>Sabah, akşam ve SPF adımı net bir akışta</small></span></h3>
+<div class="smart-routine__steps" data-sr-steps=""></div>
+<div class="smart-routine__note">
+<img alt="" aria-hidden="true" loading="lazy" role="presentation" src="/assets/icons/cosmoskin/routine-goal-tone.svg" style="--sr-icon:url(/assets/icons/cosmoskin/routine-goal-tone.svg)"/>
+<span>Seçtiğin hedeflere göre ürün adımları kozmetik bakım rehberi olarak düzenlenir; tıbbi teşhis veya tedavi amacı taşımaz.</span>
+</div>
+</div>
+<div class="smart-routine__right">
+<div class="smart-routine__right-head">
+<h3 class="smart-routine__routine-title"><span class="smart-routine__number">3</span> Ön rutin yönün <span class="smart-routine__routine-subtitle" data-sr-routine-subtitle="">Kuru cilt için Nem + Bariyer odağı</span></h3>
+<span class="smart-routine__match"><span data-sr-match="">%96 eşleşme</span> <img alt="" aria-hidden="true" loading="lazy" role="presentation" src="/assets/icons/cosmoskin/routine-goal-radiance.svg" style="--sr-icon:url(/assets/icons/cosmoskin/routine-goal-radiance.svg)"/></span>
+</div>
+<div class="smart-routine__daypart smart-routine__daypart--day">
+<h4 class="smart-routine__daypart-title"><img alt="" aria-hidden="true" loading="lazy" role="presentation" src="/assets/icons/cosmoskin/routine-step-spf.svg" style="--sr-icon:url(/assets/icons/cosmoskin/routine-step-spf.svg)"/> GÜNDÜZ</h4>
+<div aria-live="polite" class="smart-routine__product-flow" data-sr-day-products=""></div>
+</div>
+<div class="smart-routine__daypart smart-routine__daypart--night">
+<h4 class="smart-routine__daypart-title"><img alt="" aria-hidden="true" loading="lazy" role="presentation" src="/assets/icons/cosmoskin/routine-step-night.svg" style="--sr-icon:url(/assets/icons/cosmoskin/routine-step-night.svg)"/> GECE</h4>
+<div aria-live="polite" class="smart-routine__product-flow" data-sr-night-products=""></div>
+</div>
+<div class="smart-routine__bundle-offer" data-sr-offer="" hidden="">
+<div class="smart-routine__offer-icon">%</div>
+<div><strong>Rutin Set Avantajı</strong><span>Gündüz + gece rutininde 2+ üründe sepette %10 avantaj.</span></div>
+<b>-234 TL</b>
+</div>
+<div aria-label="Rutin özeti" class="smart-routine__meta-grid">
+<div class="smart-routine__meta-item"><img alt="" aria-hidden="true" loading="lazy" role="presentation" src="/assets/icons/cosmoskin/commerce-heart.svg" style="--sr-icon:url(/assets/icons/cosmoskin/commerce-heart.svg)"/><div><span>Rutin Toplamı</span><strong data-sr-total="">2.340 TL</strong><small data-sr-original-total=""></small></div></div>
+<div class="smart-routine__meta-item"><img alt="" aria-hidden="true" loading="lazy" role="presentation" src="/assets/icons/cosmoskin/routine-goal-radiance.svg" style="--sr-icon:url(/assets/icons/cosmoskin/routine-goal-radiance.svg)"/><div><span>Rutin Avantajı</span><strong data-sr-discount="">-234 TL</strong></div></div>
+<div class="smart-routine__meta-item"><img alt="" aria-hidden="true" loading="lazy" role="presentation" src="/assets/icons/cosmoskin/status-sync.svg" style="--sr-icon:url(/assets/icons/cosmoskin/status-sync.svg)"/><div><span>Tahmini</span><strong data-sr-time="">3 dakikada hazır</strong></div></div>
+<div class="smart-routine__meta-item"><img alt="" aria-hidden="true" loading="lazy" role="presentation" src="/assets/icons/cosmoskin/status-check.svg" style="--sr-icon:url(/assets/icons/cosmoskin/status-check.svg)"/><div><span>Stokta</span><strong data-sr-stock="">✓</strong></div></div>
+</div>
+<div class="smart-routine__actions">
+<button class="smart-routine__btn smart-routine__btn--primary" data-sr-add-cart="" type="button">Tüm Rutini Sepete Ekle <img alt="" aria-hidden="true" loading="lazy" role="presentation" src="/assets/icons/cosmoskin/commerce-cart.svg" style="--sr-icon:url(/assets/icons/cosmoskin/commerce-cart.svg)"/></button>
+<button class="smart-routine__btn smart-routine__btn--secondary" data-sr-save="" type="button">Rutini Kaydet <img alt="" aria-hidden="true" loading="lazy" role="presentation" src="/assets/icons/cosmoskin/commerce-heart.svg" style="--sr-icon:url(/assets/icons/cosmoskin/commerce-heart.svg)"/></button>
+<button class="smart-routine__btn smart-routine__btn--secondary smart-routine__btn--view" data-sr-view-routine="" type="button">Detaylı Rutinimi Hazırla <img alt="" aria-hidden="true" loading="lazy" role="presentation" src="/assets/icons/cosmoskin/system-arrow-right.svg" style="--sr-icon:url(/assets/icons/cosmoskin/system-arrow-right.svg)"/></button>
+</div>
+<button class="smart-routine__tertiary" data-sr-show-alternatives="" type="button">Alternatifleri Gör <img alt="" aria-hidden="true" loading="lazy" role="presentation" src="/assets/icons/cosmoskin/system-arrow-right.svg" style="--sr-icon:url(/assets/icons/cosmoskin/system-arrow-right.svg)"/></button>
+<p class="smart-routine__privacy"><img alt="" aria-hidden="true" loading="lazy" role="presentation" src="/assets/icons/cosmoskin/status-lock.svg" style="--sr-icon:url(/assets/icons/cosmoskin/status-lock.svg)"/> Rutin tercihlerin giriş yapana kadar güvenli draft olarak saklanır.</p>
+</div>
+<div aria-label="Akıllı rutin güven bilgileri" class="smart-routine__trustbar">
+<div class="smart-routine__trust-item"><img alt="" aria-hidden="true" loading="lazy" role="presentation" src="/assets/icons/cosmoskin/status-sync.svg" style="--sr-icon:url(/assets/icons/cosmoskin/status-sync.svg)"/><div><strong>Hızlı Başlangıç</strong><span>Uzun quiz olmadan ilk yönünü belirle</span></div></div>
+<div class="smart-routine__trust-item"><img alt="" aria-hidden="true" loading="lazy" role="presentation" src="/assets/icons/cosmoskin/routine-goal-radiance.svg" style="--sr-icon:url(/assets/icons/cosmoskin/routine-goal-radiance.svg)"/><div><strong>Gerçek Ürün Verisi</strong><span>Öneriler katalog ürünlerinden oluşturulur</span></div></div>
+<div class="smart-routine__trust-item"><img alt="" aria-hidden="true" loading="lazy" role="presentation" src="/assets/icons/cosmoskin/routine-goal-tone.svg" style="--sr-icon:url(/assets/icons/cosmoskin/routine-goal-tone.svg)"/><div><strong>Hedef Odaklı</strong><span>Nem, bariyer, leke görünümü ve hassasiyet odağı</span></div></div>
+<div class="smart-routine__trust-item smart-routine__trust-item--avatars"><div aria-hidden="true" class="smart-routine__avatars"><span class="smart-routine__avatar">C</span><span class="smart-routine__avatar">S</span><span class="smart-routine__avatar">K</span></div><div><strong>Akıllı Rutin</strong><span>Hesabım ekranına aktarılabilir</span></div></div>
+</div>
+</div>
+</div>
+<div aria-hidden="true" aria-label="Alternatif rutin ürünleri" aria-modal="true" class="smart-routine__modal" data-sr-alternative-modal="" role="dialog">
+<div class="smart-routine__modal-card">
+<div class="smart-routine__modal-head">
+<div><h3>Alternatifleri Gör</h3><p>Her adım için aynı veri kaynağından gelen uygun ürünleri seçebilirsin.</p></div>
+<button aria-label="Alternatifleri kapat" class="smart-routine__modal-close" data-sr-modal-close="" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6.75 6.75l10.5 10.5M17.25 6.75l-10.5 10.5"/></svg></button>
+</div>
+<div class="smart-routine__alternatives" data-sr-alternatives=""></div>
+</div>
+</div>
+</section>
+<section aria-label="Öne çıkan seçki" class="section reveal cs-spotlight" id="spotlight">
+<div class="container cs-spotlight__shell">
+<div class="cs-spotlight__stage">
+<figure class="cs-spotlight__media">
+<img alt="Bariyer, nem ve SPF — Anua Heartleaf Toner, COSRX Snail Essence ve Beauty of Joseon Relief Sun" decoding="async" height="1024" loading="lazy" src="/assets/img/home/spotlight-barrier-moisture-spf.jpg" width="1536"/>
+</figure>
+<div class="cs-spotlight__intro">
+<p class="cs-spotlight__eyebrow">Öne çıkan seçki</p>
+<h2 class="cs-spotlight__title">Bariyer, nem ve günlük SPF — tek editte.</h2>
+<p class="cs-spotlight__lede">Sade bir vitrin, doğrudan alışveriş. Seçilmiş üç ürünle rutinin temelini tek bakışta kur.</p>
+<div class="cs-spotlight__actions">
+<a class="cs-spotlight__cta cs-spotlight__cta--primary" href="/collections/barrier.html">Seçkiyi Keşfet</a>
+<a class="cs-spotlight__cta cs-spotlight__cta--ghost" href="/collections/bestsellers.html">Çok Satanlar</a>
+</div>
+</div>
+</div>
+<div class="cs-spotlight__shop" aria-label="Seçkiden alışveriş">
+<header class="cs-spotlight__shop-head">
+<div>
+<p class="cs-spotlight__shop-kicker">Shop the edit</p>
+<h3 class="cs-spotlight__shop-title">Bu editteki ürünler</h3>
+<p class="cs-spotlight__shop-lede">Nem, bariyer ve SPF — üç gerçek ürün, üç net adım.</p>
+</div>
+<a class="cs-spotlight__shop-all" href="/collections/care.html">Tüm bakımı gör</a>
+</header>
+<div class="cs-spotlight__stories" data-cs-spotlight-stories>
+<article class="cs-spotlight__story is-visible" data-spot-story style="--cs-spot-i:0">
+<a class="cs-spotlight__story-main" href="/products/anua-heartleaf-77-soothing-toner.html">
+<span class="cs-spotlight__story-media">
+<img alt="Anua Heartleaf 77% Soothing Toner" decoding="async" loading="lazy" src="/assets/img/products/anua/anua-heartleaf-77-soothing-toner-card.webp" width="720" height="720"/>
+<em class="cs-spotlight__story-index" aria-hidden="true">01</em>
+</span>
+<span class="cs-spotlight__story-copy">
+<span class="cs-spotlight__story-role">Nem · Toner</span>
+<span class="cs-spotlight__story-brand">Anua</span>
+<strong class="cs-spotlight__story-name">Heartleaf 77% Soothing Toner</strong>
+<span class="cs-spotlight__story-text">Hassasiyet, kızarıklık görünümü ve günlük nem dengesi için yatıştırıcı tonik. Heartleaf özlü formül, sonraki bakım adımlarına hazırlık sağlar.</span>
+<span class="cs-spotlight__story-tags" aria-label="Ürün etiketleri">
+<span>250 ml</span>
+<span>Hassasiyet</span>
+<span>Nem</span>
+</span>
+<span class="cs-spotlight__story-foot">
+<span class="cs-spotlight__price">₺849</span>
+<span class="cs-spotlight__story-cta">Ürünü incele</span>
+</span>
+</span>
+</a>
+<button class="cs-spotlight__story-cart" type="button" data-add-cart="" data-brand="Anua" data-id="anua-heartleaf-77-soothing-toner" data-image="/assets/img/products/anua/anua-heartleaf-77-soothing-toner-card.webp" data-name="Heartleaf 77% Soothing Toner" data-price="849" data-slug="anua-heartleaf-77-soothing-toner" data-url="/products/anua-heartleaf-77-soothing-toner.html">Sepete ekle</button>
+</article>
+<article class="cs-spotlight__story" data-spot-story style="--cs-spot-i:1">
+<a class="cs-spotlight__story-main" href="/products/cosrx-advanced-snail-96-mucin-essence.html">
+<span class="cs-spotlight__story-media">
+<img alt="COSRX Advanced Snail 96 Mucin Power Essence" decoding="async" loading="lazy" src="/assets/img/products/cosrx/cosrx-advanced-snail-96-mucin-essence-card.webp" width="720" height="720"/>
+<em class="cs-spotlight__story-index" aria-hidden="true">02</em>
+</span>
+<span class="cs-spotlight__story-copy">
+<span class="cs-spotlight__story-role">Bariyer · Essence</span>
+<span class="cs-spotlight__story-brand">COSRX</span>
+<strong class="cs-spotlight__story-name">Advanced Snail 96 Mucin Power Essence</strong>
+<span class="cs-spotlight__story-text">Nem kaybı, esneklik ve bariyer konforu için essence adımı. Salyangoz müsin filtratı odağıyla cildi daha nemli ve rahat hissettirmeye yardımcı olur.</span>
+<span class="cs-spotlight__story-tags" aria-label="Ürün etiketleri">
+<span>100 ml</span>
+<span>Bariyer</span>
+<span>Nem</span>
+</span>
+<span class="cs-spotlight__story-foot">
+<span class="cs-spotlight__price">₺979</span>
+<span class="cs-spotlight__story-cta">Ürünü incele</span>
+</span>
+</span>
+</a>
+<button class="cs-spotlight__story-cart" type="button" data-add-cart="" data-brand="COSRX" data-id="cosrx-advanced-snail-96-mucin-essence" data-image="/assets/img/products/cosrx/cosrx-advanced-snail-96-mucin-essence-card.webp" data-name="Advanced Snail 96 Mucin Power Essence" data-price="979" data-slug="cosrx-advanced-snail-96-mucin-essence" data-url="/products/cosrx-advanced-snail-96-mucin-essence.html">Sepete ekle</button>
+</article>
+<article class="cs-spotlight__story" data-spot-story style="--cs-spot-i:2">
+<a class="cs-spotlight__story-main" href="/products/beauty-of-joseon-relief-sun-spf50.html">
+<span class="cs-spotlight__story-media">
+<img alt="Beauty of Joseon Relief Sun SPF 50+" decoding="async" loading="lazy" src="/assets/img/products/beauty-of-joseon/relief-sun-spf50-card.png" width="720" height="720"/>
+<em class="cs-spotlight__story-index" aria-hidden="true">03</em>
+</span>
+<span class="cs-spotlight__story-copy">
+<span class="cs-spotlight__story-role">SPF · Güneş</span>
+<span class="cs-spotlight__story-brand">Beauty of Joseon</span>
+<strong class="cs-spotlight__story-name">Relief Sun: Rice + Probiotics SPF 50+ PA++++</strong>
+<span class="cs-spotlight__story-text">Günlük kullanımda hafif, konforlu ve beyaz iz bırakmayan güneş koruması. Pirinç özü ve probiyotik kompleksiyle gündüz rutininin son adımı.</span>
+<span class="cs-spotlight__story-tags" aria-label="Ürün etiketleri">
+<span>50 ml</span>
+<span>SPF 50+</span>
+<span>PA++++</span>
+</span>
+<span class="cs-spotlight__story-foot">
+<span class="cs-spotlight__price">₺899</span>
+<span class="cs-spotlight__story-cta">Ürünü incele</span>
+</span>
+</span>
+</a>
+<button class="cs-spotlight__story-cart" type="button" data-add-cart="" data-brand="Beauty of Joseon" data-id="beauty-of-joseon-relief-sun-spf50" data-image="/assets/img/products/beauty-of-joseon/relief-sun-spf50-card.png" data-name="Relief Sun: Rice + Probiotics SPF 50+ PA++++" data-price="899" data-slug="beauty-of-joseon-relief-sun-spf50" data-url="/products/beauty-of-joseon-relief-sun-spf50.html">Sepete ekle</button>
+</article>
+</div>
+<p class="cs-spotlight__scroll-hint" aria-hidden="true"><span>Kaydır</span></p>
+</div>
+</div>
+</section>
+<section aria-labelledby="selectionCriteriaTitle" class="section reveal cs-curation" id="brands">
+<div class="container cs-curation__shell">
+<header class="cs-curation__head">
+<p class="cs-curation__eyebrow">Standartlarımız</p>
+<h2 class="cs-curation__title" id="selectionCriteriaTitle">Sayıyı değil, isabeti büyütüyoruz.</h2>
+<p class="cs-curation__lede">Her ürün dört ölçütten geçer. Hepsi tutarsa seçkiye girer — aksi halde rafta yer bulmaz.</p>
+</header>
+<ol class="cs-curation__pillars">
+<li class="cs-curation__pillar" style="--cs-cur-i:0">
+<span class="cs-curation__index" aria-hidden="true">01</span>
+<div class="cs-curation__pillar-copy">
+<p class="cs-curation__label">Cilt güvenliği</p>
+<h3>Hassas ciltte konfor önceliği</h3>
+<p>Dengeli aktifler, sakin formüller. Agresif esans ve gereksiz katkı tercih edilmez.</p>
+<span>Bariyer · Yatıştırma · Düşük tetikleme</span>
+</div>
+</li>
+<li class="cs-curation__pillar" style="--cs-cur-i:1">
+<span class="cs-curation__index" aria-hidden="true">02</span>
+<div class="cs-curation__pillar-copy">
+<p class="cs-curation__label">Formül netliği</p>
+<h3>İçerik doğrulanabilir olmalı</h3>
+<p>Marka yayını ve Kore market sürümüyle çapraz kontrol. Belirsiz formüllere yer yok.</p>
+<span>Şeffaflık · Doku · Oran</span>
+</div>
+</li>
+<li class="cs-curation__pillar" style="--cs-cur-i:2">
+<span class="cs-curation__index" aria-hidden="true">03</span>
+<div class="cs-curation__pillar-copy">
+<p class="cs-curation__label">Günlük uyum</p>
+<h3>Gerçek tempoya oturmalı</h3>
+<p>Katmanlanan, yormayan dokular. Sabah ve akşam rutinde tekrarlanabilir olmalı.</p>
+<span>Doku · Hız · Kalıcılık</span>
+</div>
+</li>
+<li class="cs-curation__pillar" style="--cs-cur-i:3">
+<span class="cs-curation__index" aria-hidden="true">04</span>
+<div class="cs-curation__pillar-copy">
+<p class="cs-curation__label">Rutine uyum</p>
+<h3>Zincirde yeri net olmalı</h3>
+<p>Tek başına değil; temizleyici–tonik–serum–nem–SPF sırasında tamamlayıcı olmalı.</p>
+<span>Sıralama · Tamamlayıcılık</span>
+</div>
+</li>
+</ol>
+<div class="cs-curation__proof">
+<div class="cs-curation__proof-copy">
+<p class="cs-curation__proof-kicker">Seçili markalar</p>
+<h3>Katalog kalabalık değil — küratörlü.</h3>
+<p>Her marka aynı dört ölçütten geçer. Keşfetmek için marka sayfasına geç.</p>
+</div>
+<div class="cs-curation__brands" aria-label="Seçili markalar">
+<a class="cs-curation__brand" href="/brands/anua.html" aria-label="Anua"><img alt="" src="/assets/img/brands/anua.svg"/></a>
+<a class="cs-curation__brand" href="/brands/cosrx.html" aria-label="COSRX"><img alt="" src="/assets/img/brands/cosrx.svg"/></a>
+<a class="cs-curation__brand" href="/brands/beauty-of-joseon.html" aria-label="Beauty of Joseon"><img alt="" src="/assets/img/brands/beauty-of-joseon.svg"/></a>
+<a class="cs-curation__brand" href="/brands/round-lab.html" aria-label="Round Lab"><img alt="" src="/assets/img/brands/round-lab.svg"/></a>
+<a class="cs-curation__brand" href="/brands/torriden.html" aria-label="Torriden"><img alt="" src="/assets/img/brands/torriden.svg"/></a>
+<a class="cs-curation__brand" href="/brands/skin1004.html" aria-label="SKIN1004"><img alt="" src="/assets/img/brands/skin1004.svg"/></a>
+</div>
+</div>
+<div class="cs-curation__actions">
+<a class="cs-curation__cta cs-curation__cta--primary" href="/brands.html">Markaları Keşfet</a>
+<a class="cs-curation__cta cs-curation__cta--ghost" href="/collections/care.html">Bakım seçkisini aç</a>
+</div>
+</div>
+</section>
+<section aria-labelledby="homeAssuranceTitle" class="section reveal assurance-section" id="guvence">
+<div class="container home-assurance">
+<header class="home-assurance__head">
+<p class="home-assurance__kicker">Güvence</p>
+<h2 class="home-assurance__title" id="homeAssuranceTitle">Alışverişin her adımı net.</h2>
+</header>
+<ol class="home-assurance__rail">
+<li class="home-assurance__item" style="--cs-ass-i:0">
+<a class="home-assurance__link" href="/teslimat-kargo.html">
+<span class="home-assurance__index" aria-hidden="true">01</span>
+<span class="home-assurance__meta">
+<strong>Ücretsiz kargo</strong>
+<small>2.500 TL ve üzeri</small>
+</span>
+<span class="home-assurance__go" aria-hidden="true">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+</span>
+</a>
+</li>
+<li class="home-assurance__item" style="--cs-ass-i:1">
+<a class="home-assurance__link" href="/odeme-ve-guvenlik.html">
+<span class="home-assurance__index" aria-hidden="true">02</span>
+<span class="home-assurance__meta">
+<strong>Güvenli ödeme</strong>
+<small>iyzico · Visa · Troy</small>
+</span>
+<span class="home-assurance__go" aria-hidden="true">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+</span>
+</a>
+</li>
+<li class="home-assurance__item" style="--cs-ass-i:2">
+<a class="home-assurance__link" href="/iade-degisim.html">
+<span class="home-assurance__index" aria-hidden="true">03</span>
+<span class="home-assurance__meta">
+<strong>14 gün iade</strong>
+<small>Hijyen kurallarına uygun</small>
+</span>
+<span class="home-assurance__go" aria-hidden="true">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+</span>
+</a>
+</li>
+<li class="home-assurance__item" style="--cs-ass-i:3">
+<a class="home-assurance__link" href="/order-tracking.html">
+<span class="home-assurance__index" aria-hidden="true">04</span>
+<span class="home-assurance__meta">
+<strong>Sipariş takibi</strong>
+<small>Anında durum sorgula</small>
+</span>
+<span class="home-assurance__go" aria-hidden="true">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+</span>
+</a>
+</li>
+</ol>
+<a class="home-assurance__routine" href="/account/routines/">
+<span class="home-assurance__routine-copy">
+<em>Akıllı Rutin</em>
+<strong>Cildine uygun rutini kur</strong>
+</span>
+<span class="home-assurance__routine-cta">Başla</span>
+</a>
+</div>
+</section>
+</main><section class="section reveal faq-section faq-section--premium" id="faq"><div class="container"><div class="section-head compact"><div><p class="kicker">Sık Sorulan Sorular</p><h2>Alışveriş öncesi net cevaplar.</h2></div><p>Orijinal ürün, ödeme, teslimat, iade ve Akıllı Rutin konularını tek yerde topladık.</p></div><div class="faq-list faq-list--premium"><details class="faq-item"><summary>COSMOSKIN’de ürünler orijinal mi?</summary><p>COSMOSKIN seçkisi güvenilir tedarik, şeffaf ürün bilgisi ve orijinallik odağıyla hazırlanır. Ürün sayfalarında içerik ve kullanım bilgileri kozmetik bakım rehberi olarak sunulur.</p></details><details class="faq-item"><summary>Siparişim ne zaman hazırlanır?</summary><p>Siparişler ödeme onayından sonra hazırlanır. 14:00’a kadar verilen siparişler aynı gün işleme alınır; standart hazırlık süresi 1–2 iş günüdür.</p></details><details class="faq-item"><summary>Kargo süreci nasıl işler?</summary><p>Standart kargo ücreti 89 TL’dir. Sepet tutarı 2.500 TL ve üzeri olduğunda standart kargo ücretsiz uygulanır. Kargo bilgileri sipariş sürecinde ve e-postalarda paylaşılır.</p></details><details class="faq-item"><summary>Hangi ödeme yöntemleri var?</summary><p>Kredi/banka kartı ve Havale/EFT akışları sistem yapılandırmasına göre kullanılır. Kapıda ödeme yoktur. Havale/EFT siparişlerinde ödeme açıklamasına sipariş numarası yazılmalıdır.</p></details><details class="faq-item"><summary>Havale/EFT siparişim ne zaman onaylanır?</summary><p>Ödemeniz kontrol edildikten sonra siparişiniz onaylanır ve hazırlık sürecine alınır. Banka hesabı bilgileri sipariş sırasında aktif sistem kaydından gösterilir.</p></details><details class="faq-item"><summary>İade talebi nasıl oluşturulur?</summary><p>Sipariş teslim edildikten sonra Hesabım &gt; İade Taleplerim alanından iade talebi oluşturabilirsiniz. Sistem yalnızca teslim edilmiş ve 14 günlük iade süresi devam eden siparişleri listeler.</p></details><details class="faq-item"><summary>Kozmetik ürünlerde iade koşulları nelerdir?</summary><p>Cayma hakkı kapsamındaki iade talepleri ürünün kullanılmamış, ambalajı açılmamış, koruma bandı/mührü/jelatini bozulmamış ve yeniden satışa uygun olması şartıyla değerlendirilir. Hasarlı, yanlış veya eksik ürün bildirimlerinde fotoğraf/video istenir.</p></details><details class="faq-item"><summary>Akıllı Rutin nedir?</summary><p>Akıllı Rutin, cilt tipi, hedef ve kullanım alışkanlığınıza göre ürünleri sabah, akşam ve haftalık destek adımlarıyla anlamlı şekilde eşleştiren kozmetik bakım rehberidir.</p></details><details class="faq-item"><summary>Cilt profilime uygun ürünleri nasıl bulurum?</summary><p>Akıllı Rutin Merkezi’nde profilinizi oluşturabilir, ürün sayfalarındaki “Cilt Profilime Uygun mu?” alanından ürünün sizin bakım hedeflerinizle ilişkisini görebilirsiniz.</p></details><details class="faq-item"><summary>COSMOSKIN Club puanları nasıl işler?</summary><p>Essential, Signature ve Elite seviyeleri alışveriş geçmişinize göre şekillenir. Puanlar nakde çevrilemez; iade veya iptal edilen siparişlerde ilgili puanlar geri alınabilir.</p></details></div></div></section><footer class="footer">
+<section aria-labelledby="csNewsletterTitle" class="footer-newsletter">
+  <div class="footer-newsletter__copy">
+    <p class="footer-newsletter__kicker">COSMOSKIN Journal</p>
+    <h2 class="footer-newsletter__title" id="csNewsletterTitle">Yeni seçkiler ve bakım notları, ilk senin posta kutunda.</h2>
+    <p class="footer-newsletter__lede">COSMOSKIN Journal, kampanya, ürün önerileri ve cilt bakım seçkileri hakkında e-posta almak için kaydol.</p>
+  </div>
+  <form action="/api/newsletter/subscribe" class="footer-newsletter__form" data-newsletter-form="" data-newsletter-source="footer" method="post" novalidate="">
+    <label class="footer-newsletter__field" for="csNewsletterEmail">
+      <span class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%)">E-posta adresi</span>
+      <input autocomplete="email" id="csNewsletterEmail" name="email" placeholder="E-posta adresin" required="" type="email"/>
+    </label>
+    <button class="footer-newsletter__btn" type="submit"><span>Kaydol</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+    <p class="footer-newsletter__note">COSMOSKIN Journal formunu göndererek kampanya, ürün önerileri ve cilt bakım seçkileri hakkında e-posta almak için açık izin vermiş olursunuz. İzninizi dilediğiniz zaman e-postalardaki abonelikten çık bağlantısı üzerinden geri alabilirsiniz. Detaylar: <a href="/legal/ticari-elektronik-ileti-izni.html">Ticari Elektronik İleti Onayı</a> ve <a href="/legal/kvkk-aydinlatma-metni.html">KVKK Aydınlatma Metni</a>.</p>
+    <p aria-live="polite" class="footer-newsletter__status" data-newsletter-status=""></p>
+  </form>
+</section>
+<div class="container footer-grid">
+  <div>
+    <a class="brand footer-brandlock" href="/index.html"><span class="brand-word">COSMOSKIN</span></a>
+    <p class="footer-copy">COSMOSKIN, orijinal Kore cilt bakım ürünlerini seçilmiş markalar, şeffaf fiyatlama ve güvenli alışveriş deneyimiyle sunar.</p>
+  </div>
+  <div class="footer-col">
+    <h5>Kurumsal</h5>
+    <a href="/hakkimizda.html">Hakkımızda</a>
+    <a href="/cosmoskin-club.html">COSMOSKIN Club</a>
+    <a href="/contact.html">İletişim / Destek Merkezi</a>
+    <a href="https://etbis.ticaret.gov.tr/tr/SiteSorgulamaSonuc?siteId=42e611d4-51da-453d-a68a-90cb532f89dd" target="_blank" rel="noopener noreferrer">ETBİS Bilgilendirme</a>
+  </div>
+  <div class="footer-col">
+    <h5>Yardım</h5>
+    <a href="/legal/teslimat-ve-kargo.html">Teslimat ve Kargo</a>
+    <a href="/legal/iade-ve-cayma-politikasi.html">İade ve Cayma</a>
+    <a href="/odeme-ve-guvenlik.html">Ödeme ve Güvenlik</a>
+    <a href="/index.html#faq">Sıkça Sorulan Sorular</a>
+  </div>
+  <div class="footer-col">
+    <h5>Yasal</h5>
+    <a href="/legal/on-bilgilendirme-formu.html">Ön Bilgilendirme Formu</a>
+    <a href="/legal/mesafeli-satis-sozlesmesi.html">Mesafeli Satış Sözleşmesi</a>
+    <a href="/legal/kvkk-aydinlatma-metni.html">KVKK Aydınlatma Metni</a>
+    <a href="/legal/gizlilik-ve-guvenlik-politikasi.html">Gizlilik Politikası</a>
+    <a href="/legal/cerez-politikasi.html">Çerez Politikası</a>
+    <a href="/legal/uyelik-sozlesmesi.html">Üyelik Sözleşmesi</a>
+    <a href="/legal/cosmoskin-club-kurallari.html">COSMOSKIN Club Kuralları</a>
+    <a href="/legal/ticari-elektronik-ileti-izni.html">Ticari Elektronik İleti Onayı</a>
+    <a href="/legal/acik-riza-metni.html">Açık Rıza Metni</a>
+    <a href="/legal/veri-sahibi-basvuru-formu.html">Veri Sahibi Başvuru Formu</a>
+  </div>
+  <div class="footer-col footer-col--contact">
+    <h5>Destek</h5>
+    <a href="mailto:destek@cosmoskin.com.tr">destek@cosmoskin.com.tr</a>
+    <a href="/contact.html">Destek Merkezi</a>
+    <span>İstanbul, Türkiye</span>
+    <div aria-label="COSMOSKIN sosyal medya" class="footer-socials">
+      <a aria-label="COSMOSKIN Instagram" class="footer-social-link" href="https://instagram.com/cosmoskin.tr" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" class="footer-social-icon" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg></a>
+      <a aria-label="COSMOSKIN TikTok" class="footer-social-link" href="https://www.tiktok.com/@cosmoskin.tr" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" class="footer-social-icon" viewBox="0 0 24 24"><path d="M14.2 4c.45 2.55 1.9 4.18 4.55 4.42v3.05a7.2 7.2 0 0 1-4.5-1.46v5.65c0 3.1-2.18 5.34-5.26 5.34-2.77 0-4.99-1.94-4.99-4.62 0-2.83 2.37-4.78 5.34-4.78.42 0 .84.04 1.24.13v3.16a3.14 3.14 0 0 0-1.13-.2c-1.23 0-2.17.68-2.17 1.65 0 .94.78 1.56 1.81 1.56 1.18 0 1.96-.7 1.96-2.18V4h3.15Z" fill="currentColor"/></svg></a>
+    </div>
+  </div>
+</div>
+<div class="container footer-trustbar">
+  <div class="footer-payment-block">
+    <span class="footer-meta-label">Ödeme Yöntemleri</span>
+    <div aria-label="iyzico, Visa, Mastercard, Troy ve Havale/EFT ödeme yöntemleri" class="payment-logos">
+      <span aria-label="iyzico" class="payment-logo payment-logo--iyzico"><img alt="iyzico" loading="lazy" src="/assets/img/payments/iyzico-monochrome.svg"/></span>
+      <span aria-label="Visa" class="payment-logo payment-logo--visa"><img alt="Visa" loading="lazy" src="/assets/img/payments/visa.svg"/></span>
+      <span aria-label="Mastercard" class="payment-logo payment-logo--mastercard"><img alt="Mastercard" loading="lazy" src="/assets/img/payments/mastercard.svg"/></span>
+      <span aria-label="Troy" class="payment-logo payment-logo--troy"><img alt="Troy" loading="lazy" src="/assets/img/payments/troy.svg"/></span>
+      <span aria-label="Havale/EFT" class="payment-logo payment-logo--bank-transfer">Havale/EFT</span>
+    </div>
+    <p class="footer-meta-copy">Kart ödemeleri güvenli ödeme altyapısı üzerinden yürütülür. COSMOSKIN kart bilgilerini doğrudan saklamaz.</p>
+  </div>
+  <div class="footer-security-block">
+    <span class="footer-meta-label">Güvenlik &amp; Sipariş</span>
+    <div class="footer-badges">
+      <span class="footer-badge-item footer-badge-item--secure"><svg aria-hidden="true" class="footer-badge-svg" viewBox="0 0 24 24"><path d="M12 21s7-3.4 7-10V5.6L12 3 5 5.6V11c0 6.6 7 10 7 10Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55"/><path d="m8.7 12.2 2.1 2.1 4.7-5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55"/></svg><b>Güvenli Ödeme</b></span>
+      <span class="footer-badge-item footer-badge-item--original"><svg aria-hidden="true" class="footer-badge-svg" viewBox="0 0 24 24"><path d="M12 3.5 14.2 8l4.8.7-3.5 3.4.8 4.8L12 14.6l-4.3 2.3.8-4.8L5 8.7 9.8 8 12 3.5Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.45"/><path d="m9.5 12.1 1.6 1.6 3.5-3.8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.45"/></svg><b>Orijinal Ürün</b></span>
+      <span class="footer-badge-item footer-badge-item--delivery"><svg aria-hidden="true" class="footer-badge-svg" viewBox="0 0 24 24"><path d="M3.5 7h10.2v8.4H3.5V7Zm10.2 3h3.4l3.4 3.4v2h-6.8V10Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M6.8 18.2a1.8 1.8 0 1 0 0-3.6 1.8 1.8 0 0 0 0 3.6Zm10.8 0a1.8 1.8 0 1 0 0-3.6 1.8 1.8 0 0 0 0 3.6Z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><b>DHL Teslimat</b></span>
+      <a class="footer-etbis-badge footer-badge-item footer-badge-item--etbis" href="https://etbis.ticaret.gov.tr/tr/SiteSorgulamaSonuc?siteId=42e611d4-51da-453d-a68a-90cb532f89dd" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="footer-badge-svg" viewBox="0 0 24 24"><path d="M7 3.8h10a1.5 1.5 0 0 1 1.5 1.5v15l-2.2-1.2-2.1 1.2-2.2-1.2-2.2 1.2-2.1-1.2-2.2 1.2v-15A1.5 1.5 0 0 1 7 3.8Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.45"/><path d="M8.5 8h7M8.5 11.2h7M8.5 14.4h4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.45"/></svg><b>ETBİS’e Kayıtlıdır</b></a>
+    </div>
+  </div>
+</div>
+<div class="footer-bottom">
+  <span>© 2026 COSMOSKIN</span>
+  <span>Seçilmiş K-Beauty</span>
+</div>
+</footer>
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="cartDrawer"><div class="drawer-head"><div class="drawer-title">Sepet</div><button class="icon-close close-any">×</button></div><div class="cart-items" id="cartItems"></div><div class="cart-summary"><div class="sum-row"><span>Ürün Toplamı (KDV dahil)</span><strong id="cartSubtotal">₺0</strong></div><div class="sum-row"><span>Dahil olan KDV</span><strong id="cartVat">₺0</strong></div><div class="sum-row"><span>Kargo</span><strong id="cartShipping">₺0</strong></div><div class="sum-row total"><span>Ödenecek Toplam</span><strong id="cartTotal">₺0</strong></div><div class="shipping-progress" id="shippingProgress"><div class="shipping-progress-bar"><span id="shippingProgressFill"></span></div><div class="shipping-progress-text" id="shippingProgressText">Kargo avantajı hesaplanıyor...</div></div><a class="btn btn-primary" href="/checkout.html">Ödemeye Geç</a><div class="account-mini">2.500 TL ve üzeri siparişlerde kargo ücretsizdir. Tüm fiyatlara KDV dahildir.</div></div></aside>
+<aside class="drawer" id="accountDrawer"><div class="drawer-head"><div class="drawer-title">Hesap</div><button class="icon-close close-any">×</button></div><div class="account-state" id="accountState"></div><div class="account-actions" id="accountActions"><button class="btn btn-primary" data-auth-tab="loginPanel" data-open-auth="">Giriş Yap</button><button class="btn btn-secondary" data-auth-tab="registerPanel" data-open-auth="">Kayıt Ol</button></div><div class="account-mini">Sipariş geçmişinizi, kayıtlı adreslerinizi ve üyelik tercihlerinizi tek ekranda yönetin.</div></aside>
+<div class="modal" id="accountModal"><div class="modal-card"><div class="modal-head"><div><h2>COSMOSKIN hesabı</h2><div class="account-mini">Daha hızlı ödeme ve sipariş takibi için hesabınızı oluşturun.</div></div><button class="icon-close close-any">×</button></div><div class="tab-row"><button class="tab-btn active" data-tab="loginPanel">Giriş Yap</button><button class="tab-btn" data-tab="registerPanel">Hesap Oluştur</button></div><div class="tab-panel active" id="loginPanel"><form class="form-grid compact" id="loginForm"><div class="field full"><label>E-posta</label><input id="loginEmail" placeholder="ornek@eposta.com" required="" type="email"/></div><div class="field full"><label>Şifre</label><div class="password-wrap"><input id="loginPassword" placeholder="Şifreniz" required="" type="password"/><button aria-label="Şifreyi göster" class="password-toggle" data-toggle-password="loginPassword" type="button">Göster</button></div></div><div class="field full form-inline"><label class="checkline"><input type="checkbox"/> Beni hatırla</label><a data-forgot-password="" href="/auth/reset.html">Şifremi unuttum</a></div><div class="field full"><button class="btn btn-primary" type="submit">Giriş Yap</button><div class="form-status" id="loginStatus"></div></div></form></div><div class="tab-panel" id="registerPanel"><form class="form-grid compact" id="registerForm"><div class="field"><label>Ad</label><input id="registerFirstName" required="" type="text"/></div><div class="field"><label>Soyad</label><input id="registerLastName" required="" type="text"/></div><div class="field full"><label>E-posta</label><input id="registerEmail" placeholder="ornek@eposta.com" required="" type="email"/></div><div class="field full"><label>Şifre</label><div class="password-wrap"><input id="registerPassword" minlength="8" placeholder="En az 8 karakter" required="" type="password"/><button aria-label="Şifreyi göster" class="password-toggle" data-toggle-password="registerPassword" type="button">Göster</button></div><div aria-hidden="true" class="password-meter" id="passwordMeter"><div class="password-meter-bar"><span id="passwordMeterFill"></span></div><div class="password-meter-meta"><span id="passwordStrengthText">Şifre güvenliği</span></div></div><ul class="password-rules" id="passwordRules"><li data-rule="length">En az 8 karakter</li><li data-rule="upper">En az 1 büyük harf</li><li data-rule="lower">En az 1 küçük harf</li><li data-rule="number">En az 1 rakam</li></ul></div><div class="field full"><label class="checkline"><input name="membership_terms" required="" type="checkbox"/> <a href="/legal/uyelik-sozlesmesi.html" data-legal-document="uyelik-sozlesmesi" data-legal-version="legal-20260702">Üyelik Sözleşmesi</a>’ni ve <a href="/legal/kvkk-aydinlatma-metni.html" data-legal-document="kvkk-aydinlatma-metni" data-legal-version="legal-20260702">KVKK Aydınlatma Metni</a>’ni okudum.</label></div><div class="field full"><label class="checkline"><input name="marketing_email_opt_in" type="checkbox"/> Kampanya, indirim, ürün önerileri ve bilgilendirme amaçlı ticari elektronik ileti almak istiyorum.</label></div><div class="field full"><button class="btn btn-primary" type="submit">Hesap Oluştur</button><div class="form-status" id="registerStatus"></div></div></form></div></div></div>
+<div class="modal" id="cookiePreferences"><div class="modal-card"><div class="modal-head"><div><h2>Çerez tercihleri</h2><div class="account-mini">Zorunlu çerezler sepet, güvenlik ve oturum işlevleri için her zaman aktiftir. Analitik, işlevsel ve pazarlama çerezleri yalnızca tercihinize göre etkinleşir.</div></div><button class="icon-close close-any" aria-label="Çerez tercihlerini kapat">×</button></div><div class="account-state stack"><strong>Zorunlu çerezler</strong><div class="account-mini">Sepet, oturum, güvenlik, ödeme ve temel site fonksiyonları için kullanılır; kapatılamaz.</div></div><div class="account-state stack"><div class="switch-row"><div><strong>Analitik çerezler</strong><div class="account-mini">Anonim kullanım verileriyle site performansını ve alışveriş deneyimini ölçmemize yardımcı olur.</div></div><label class="checkline"><input id="prefAnalytics" type="checkbox"/> Etkinleştir</label></div></div><div class="account-state stack"><div class="switch-row"><div><strong>İşlevsel çerezler</strong><div class="account-mini">Tercihlerinizi hatırlamak ve COSMOSKIN deneyimini daha tutarlı sunmak için kullanılabilir.</div></div><label class="checkline"><input id="prefFunctional" type="checkbox"/> Etkinleştir</label></div></div><div class="account-state stack"><div class="switch-row"><div><strong>Pazarlama çerezleri</strong><div class="account-mini">Kampanya performansı, reklam ölçümü ve ilgi alanına dayalı içerikler için kullanılabilir.</div></div><label class="checkline"><input id="prefMarketing" type="checkbox"/> Etkinleştir</label></div></div><div class="modal-actions"><button class="btn btn-primary" id="cookieSavePrefs" type="button">Tercihleri Kaydet</button><button class="btn btn-secondary close-any" type="button">Kapat</button></div><p class="account-mini"><a href="/legal/cerez-politikasi.html">Çerez Politikası</a> üzerinden detayları inceleyebilir, tercihlerinizi daha sonra bu panelden değiştirebilirsiniz.</p></div></div>
+<div class="modal" id="legalModal"><div class="modal-card"><div class="modal-head"><div><h2>KVKK Aydınlatma Metni</h2><div class="account-mini">Kişisel verileriniz 6698 sayılı KVKK kapsamında işlenir.</div></div><button class="icon-close close-any">×</button></div><div class="legal-copy"><p><strong>Veri sorumlusu:</strong> Enes Can Kölsün / COSMOSKIN, üyelik, sipariş, iletişim ve destek süreçleri kapsamında veri sorumlusu olarak hareket eder.</p><p><strong>İşlenen veriler:</strong> İletişim bilgileri, sipariş içeriği, teslimat verileri, destek formu kayıtları ve teknik kullanım verileri.</p><p><strong>İşleme amaçları:</strong> Sipariş yönetimi, üyelik işlemleri, kargo süreçleri, müşteri desteği, mevzuat uyumu ve hizmet geliştirme.</p><p><strong>Başvuru:</strong> Tüm veri talepleriniz için <a href="mailto:destek@cosmoskin.com.tr">destek@cosmoskin.com.tr</a> adresine ulaşabilirsiniz.</p></div></div></div>
+<div class="cookie" id="cookieBanner"><div class="cookie-card"><p>Bu site, temel alışveriş işlevleri için zorunlu çerezleri kullanır. Analitik, işlevsel ve pazarlama çerezleri yalnızca tercihlerinize göre etkinleştirilir.</p><div class="cookie-actions"><button class="btn btn-secondary" id="cookieCustomize" type="button">Tercihleri Yönet</button><button class="btn btn-secondary" id="cookieAcceptEssential" type="button">Sadece Zorunlu</button><button class="btn btn-primary" id="cookieAcceptAll" type="button">Tümünü Kabul Et</button></div></div></div>
+<script src="/assets/products-data.js?v=20260718-inspect-full1"></script>
+<script src="/api/public-config?v=20260627-auth-config"></script>
+<script src="/assets/site-config.js?v=20260719-auth2"></script>
+<script src="/assets/auth.js?v=20260627-auth-hotfix" type="module"></script><script src="/assets/auth-ui-hotfix.js?v=20260717-auth-overlay-hoist"></script>
+<script src="/assets/app.js?v=20260616-stockfix"></script><script defer="True" src="/assets/phase6-commerce.js?v=20260616-stockfix"></script><script src="/assets/commerce.js?v=20260418d"></script>
+<script>
+(function () {
+  const hero = document.getElementById('heroSection');
+  const heroProducts = document.querySelectorAll('[data-hero-product]');
+  const stage = hero ? hero.querySelector('[data-hero-parallax]') : null;
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!hero || !stage || reduceMotion) return;
+
+  let ticking = false;
+  let rafId = null;
+
+  function updateHeroScrollMotion() {
+    const rect = hero.getBoundingClientRect();
+    const viewportH = window.innerHeight || document.documentElement.clientHeight;
+    const progress = Math.max(-1, Math.min(1, (viewportH * 0.5 - rect.top) / (viewportH + rect.height)));
+    hero.style.setProperty('--hero-parallax', `${(progress * 18).toFixed(2)}px`);
+    hero.style.setProperty('--hero-tilt', `${(progress * -2.2).toFixed(2)}deg`);
+    ticking = false;
+  }
+
+  function onScroll() {
+    if (!ticking) {
+      window.requestAnimationFrame(updateHeroScrollMotion);
+      ticking = true;
+    }
+  }
+
+  function setPointerMotion(clientX, clientY) {
+    const rect = stage.getBoundingClientRect();
+    const px = ((clientX - rect.left) / rect.width) - 0.5;
+    const py = ((clientY - rect.top) / rect.height) - 0.5;
+    hero.style.setProperty('--hero-pointer-x', `${(px * 20).toFixed(2)}px`);
+    hero.style.setProperty('--hero-pointer-y', `${(py * 16).toFixed(2)}px`);
+    hero.style.setProperty('--hero-pointer-tilt', `${(px * 1.4).toFixed(2)}deg`);
+    heroProducts.forEach((item, index) => {
+      const depth = Number(item.dataset.depth || index + 1);
+      const moveX = px * depth * 10;
+      const moveY = py * depth * 7;
+      item.style.setProperty('--hero-item-x', `${moveX.toFixed(2)}px`);
+      item.style.setProperty('--hero-item-y', `${moveY.toFixed(2)}px`);
+      item.style.setProperty('--hero-item-rotate', `${(px * depth * 0.6).toFixed(2)}deg`);
+    });
+  }
+
+  function resetPointerMotion() {
+    hero.style.setProperty('--hero-pointer-x', '0px');
+    hero.style.setProperty('--hero-pointer-y', '0px');
+    hero.style.setProperty('--hero-pointer-tilt', '0deg');
+    heroProducts.forEach((item) => {
+      item.style.setProperty('--hero-item-x', '0px');
+      item.style.setProperty('--hero-item-y', '0px');
+      item.style.setProperty('--hero-item-rotate', '0deg');
+    });
+  }
+
+  stage.addEventListener('pointermove', (event) => {
+    if (rafId) cancelAnimationFrame(rafId);
+    rafId = requestAnimationFrame(() => setPointerMotion(event.clientX, event.clientY));
+  });
+
+  stage.addEventListener('pointerleave', resetPointerMotion);
+  updateHeroScrollMotion();
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+})();
+</script>
+<script src="/assets/bestsellers.js?v=20260715-bs-featured7"></script>
+<script src="/assets/review-summary-badges.js?v=20260503-ratings"></script>
+<script src="/assets/skin-profile-store.js?v=20260702-routine-sync"></script><script src="/assets/routine-data-model.js?v=20260702-premium-ux"></script><script src="/assets/product-routine.js?v=20260415a"></script><script src="/assets/home-routine.js?v=20260427routinefix"></script><script src="/assets/js/smart-routine.js?v=20260720-desktop-premium"></script>
+<script src="/js/search.js?v=20260424"></script>
+<script src="/assets/mobile.js?v=20260425f"></script>
+<script defer="" src="/assets/cosmoskin-newsletter.js?v=20260510-newsletter"></script>
+<script defer="" src="/assets/mobile-redesign.js?v=20260715-bestsellers-final"></script>
+<script defer="" src="/assets/inventory-client.js?v=20260616-stockfix"></script>
+<script defer="" src="/assets/cosmoskin-phase3.js?v=20260511-phase3"></script>
+<script defer="" src="/assets/master-upgrade.js?v=20260513-master"></script>
+<script defer="" src="/assets/routine-route-bridge.js?v=20260516-routefix"></script>
+<script src="/assets/site-config.js"></script><script src="/assets/site-chrome.js"></script><script src="/assets/bottom-nav.js"></script><script defer src="/assets/legal-modal.js?v=20260626-launch"></script>
+  <script defer src="/assets/cosmoskin-final-uat-fix.js?v=20260629-uat-final"></script>
+<script defer src="/assets/cosmoskin-mobile-redesign-v1.js?v=20260719-spot-edit1"></script>
+</body></html>

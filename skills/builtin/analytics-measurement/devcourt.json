@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "analytics-measurement",
+  "displayName": "Analytics & Measurement Architect",
+  "version": "1.0.0",
+  "category": "growth",
+  "modes": [
+    "audit",
+    "advisory",
+    "fix"
+  ],
+  "risk": "medium",
+  "domains": [
+    "analytics"
+  ],
+  "capabilities": [],
+  "compatibleWithClaudeCode": true,
+  "agent": {
+    "role": "specialist",
+    "auditTools": [
+      "Read",
+      "Glob",
+      "Grep"
+    ],
+    "fixTools": [
+      "Read",
+      "Edit",
+      "Write",
+      "Glob",
+      "Grep"
+    ],
+    "maxTurns": 10,
+    "effort": "high"
+  },
+  "outputs": [
+    "findings",
+    "opportunities",
+    "recommendations",
+    "fix_plan"
+  ],
+  "tags": [
+    "analytics",
+    "growth"
+  ]
+}

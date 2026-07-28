@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "technical-seo",
+  "displayName": "Technical SEO Strategist",
+  "version": "1.0.0",
+  "category": "growth",
+  "modes": [
+    "audit",
+    "advisory",
+    "fix"
+  ],
+  "risk": "medium",
+  "domains": [
+    "seo"
+  ],
+  "capabilities": [],
+  "compatibleWithClaudeCode": true,
+  "agent": {
+    "role": "specialist",
+    "auditTools": [
+      "Read",
+      "Glob",
+      "Grep"
+    ],
+    "fixTools": [
+      "Read",
+      "Edit",
+      "Write",
+      "Glob",
+      "Grep"
+    ],
+    "maxTurns": 10,
+    "effort": "high"
+  },
+  "outputs": [
+    "findings",
+    "opportunities",
+    "recommendations",
+    "fix_plan"
+  ],
+  "tags": [
+    "growth",
+    "seo"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "application-security",
+  "displayName": "Application Security Reviewer",
+  "version": "1.0.0",
+  "category": "engineering",
+  "modes": [
+    "audit",
+    "advisory",
+    "fix"
+  ],
+  "risk": "high",
+  "domains": [
+    "security"
+  ],
+  "capabilities": [
+    "auth"
+  ],
+  "compatibleWithClaudeCode": true,
+  "agent": {
+    "role": "specialist",
+    "auditTools": [
+      "Read",
+      "Glob",
+      "Grep"
+    ],
+    "fixTools": [
+      "Read",
+      "Edit",
+      "Write",
+      "Glob",
+      "Grep"
+    ],
+    "maxTurns": 10,
+    "effort": "high"
+  },
+  "outputs": [
+    "findings",
+    "opportunities",
+    "recommendations",
+    "fix_plan"
+  ],
+  "tags": [
+    "auth",
+    "engineering",
+    "security"
+  ]
+}

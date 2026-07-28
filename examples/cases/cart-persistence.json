@@ -1,0 +1,27 @@
+{
+  "id": "COS-184",
+  "title": "Guest cart persists after refresh",
+  "changeRequest": {
+    "risk": "medium",
+    "files": [
+      "assets/cart-store.js",
+      "tests/cart-persistence.test.js"
+    ],
+    "commands": [
+      "npm test",
+      "git diff --check"
+    ]
+  },
+  "evidence": [
+    { "type": "unit_tests", "status": "passed", "artifact": "24/24 passed" },
+    { "type": "integration_tests", "status": "passed", "artifact": "6/6 passed" },
+    { "type": "visual_diff", "status": "passed", "artifact": "0 unexpected diffs" },
+    { "type": "diff_review", "status": "passed", "artifact": "2 files reviewed" }
+  ],
+  "findings": [],
+  "prosecutorReviews": [
+    { "role": "correctness", "decision": "approve", "summary": "Persistence logic and fallback behavior are correct." },
+    { "role": "design", "decision": "approve", "summary": "No visual behavior changed." },
+    { "role": "regression", "decision": "approve", "summary": "Cart merge and quantity tests pass." }
+  ]
+}

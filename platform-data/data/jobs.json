@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "jobs": [
+    {
+      "id": "JOB-fb320970-2de0-488a-ac10-b9dca114f245",
+      "type": "audit",
+      "label": "COSMOSKIN repository denetimi",
+      "projectId": "PRJ-8bd389a1-dc4d-4090-a9cf-f1444b107e5c",
+      "projectName": "COSMOSKIN",
+      "branch": "main",
+      "caseId": null,
+      "providerPreference": "auto",
+      "provider": null,
+      "model": null,
+      "routingDecision": null,
+      "status": "completed",
+      "stage": "completed",
+      "progress": 100,
+      "startedAt": "2026-07-28T10:57:46.311Z",
+      "completedAt": "2026-07-28T10:57:48.108Z",
+      "createdAt": "2026-07-28T10:57:46.308Z",
+      "updatedAt": "2026-07-28T10:57:48.108Z",
+      "elapsedMs": 1797,
+      "cancellable": false,
+      "cancelRequested": false,
+      "events": [
+        {
+          "id": "a309bccb-bd1e-4c0d-ba66-ae45838468e0",
+          "at": "2026-07-28T10:57:46.308Z",
+          "actor": "system",
+          "stage": "queued",
+          "message": "İş kuyruğa alındı.",
+          "progress": 0,
+          "data": null
+        },
+        {
+          "id": "e62b3f07-796e-48ee-a707-ce6ad268ffdb",
+          "at": "2026-07-28T10:57:46.311Z",
+          "actor": "orchestrator",
+          "stage": "starting",
+          "message": "İş başlatıldı.",
+          "progress": 1,
+          "data": null
+        },
+        {
+          "id": "3e6e5991-245a-407e-a35e-c17c28ec6198",
+          "at": "2026-07-28T10:57:46.315Z",
+          "actor": "orchestrator",
+          "stage": "snapshot",
+          "message": "Seçilen branch snapshot’ı hazırlanıyor.",
+          "progress": 8,
+          "data": {
+            "branch": "main",
+            "snapshotMode": "committed_ref"
+          }
+        },
+        {
+          "id": "205bdd7b-5e25-4430-9711-3296125f68ae",
+          "at": "2026-07-28T10:57:46.317Z",
+          "actor": "orchestrator",
+          "stage": "inventory",
+          "message": "Repository envanteri ve route haritası çıkarılıyor.",
+          "progress": 20,
+          "data": null
+        },
+        {
+          "id": "55da4ef4-214a-4ddd-b1b8-02ead90a4db6",
+          "at": "2026-07-28T10:57:48.097Z",
+          "actor": "orchestrator",
+          "stage": "case_sync",
+          "message": "Bulgular branch’e özel vakalara dönüştürülüyor.",
+          "progress": 82,
+          "data": {
+            "findings": 784,
+            "backlog": 24
+          }
+        },
+        {
+          "id": "2487f1b7-8029-4699-990d-a0980f25b26b",
+          "at": "2026-07-28T10:57:48.108Z",
+          "actor": "orchestrator",
+          "stage": "evidence",
+          "message": "Karar ve kanıt zinciri doğrulanıyor.",
+          "progress": 94,
+          "data": {}
+        },
+        {
+          "id": "04532bc6-b49a-4e6e-889c-d919d7d4bdcc",
+          "at": "2026-07-28T10:57:48.108Z",
+          "actor": "orchestrator",
+          "stage": "completed",
+          "message": "İş başarıyla tamamlandı.",
+          "progress": 100,
+          "data": null
+        }
+      ],
+      "metrics": {
+        "score": 46,
+        "findings": 784,
+        "cases": 24
+      },
+      "result": {
+        "runId": "AUD-9859cbb8-7b16-45af-9b8c-8db04bedf38c",
+        "score": 46,
+        "resultRef": {
+          "type": "run",
+          "id": "AUD-9859cbb8-7b16-45af-9b8c-8db04bedf38c"
+        }
+      },
+      "resultRef": {
+        "type": "run",
+        "id": "AUD-9859cbb8-7b16-45af-9b8c-8db04bedf38c"
+      },
+      "error": null,
+      "metadata": {
+        "scope": null
+      }
+    },
+    {
+      "id": "JOB-d90681e8-b18b-4ab1-8d6d-88816d8f7053",
+      "type": "fix",
+      "label": "P1 · Kritik müşteri yolculuğunu uçtan uca kanıtla (3 bulgu)",
+      "projectId": "PRJ-8bd389a1-dc4d-4090-a9cf-f1444b107e5c",
+      "projectName": "COSMOSKIN",
+      "branch": "main",
+      "caseId": "DC-5BBF7359@main",
+      "providerPreference": "auto",
+      "provider": null,
+      "model": null,
+      "routingDecision": null,
+      "status": "failed",
+      "stage": "failed",
+      "progress": 40,
+      "startedAt": "2026-07-28T10:59:02.398Z",
+      "completedAt": "2026-07-28T11:05:36.875Z",
+      "createdAt": "2026-07-28T10:59:02.396Z",
+      "updatedAt": "2026-07-28T11:05:36.900Z",
+      "elapsedMs": 394477,
+      "cancellable": false,
+      "cancelRequested": false,
+      "events": [
+        {
+          "id": "1e080718-60a3-433a-bf69-e12a3339224c",
+          "at": "2026-07-28T10:59:02.396Z",
+          "actor": "system",
+          "stage": "queued",
+          "message": "İş kuyruğa alındı.",
+          "progress": 0,
+          "data": null
+        },
+        {
+          "id": "ef555518-e146-4511-a387-fd3f4d1f1b80",
+          "at": "2026-07-28T10:59:02.398Z",
+          "actor": "orchestrator",
+          "stage": "starting",
+          "message": "İş başlatıldı.",
+          "progress": 1,
+          "data": null
+        },
+        {
+          "id": "979c0402-8b63-489b-9b96-38f97628a6ca",
+          "at": "2026-07-28T10:59:02.401Z",
+          "actor": "orchestrator",
+          "stage": "case_validation",
+          "message": "Vaka, branch ve politika bağlamı doğrulanıyor.",
+          "progress": 5,
+          "data": {
+            "caseId": "DC-5BBF7359@main",
+            "branch": "main"
+          }
+        },
+        {
+          "id": "d2bd01d0-559f-4798-bc05-9151d6685304",
+          "at": "2026-07-28T10:59:03.260Z",
+          "actor": "orchestrator",
+          "stage": "provider_routing",
+          "message": "Vakanın risk ve karmaşıklığına göre AI sağlayıcısı seçiliyor.",
+          "progress": 18,
+          "data": null
+        },
+        {
+          "id": "fc8ffd29-f37d-4225-9787-5c987b0df166",
+          "at": "2026-07-28T10:59:03.504Z",
+          "actor": "orchestrator",
+          "stage": "workspace_snapshot",
+          "message": "Kaynak branch salt okunur snapshot olarak izole workspace’e kopyalanıyor.",
+          "progress": 28,
+          "data": null
+        },
+        {
+          "id": "fbaaf7dd-1741-4dde-a096-1b9802bb7ec6",
+          "at": "2026-07-28T10:59:04.019Z",
+          "actor": "orchestrator",
+          "stage": "skills_loaded",
+          "message": "4 uzman skill paketi göreve yüklendi.",
+          "progress": 36,
+          "data": {
+            "skills": [
+              "commerce-architect",
+              "test-regression",
+              "conversion-cro",
+              "product-strategy"
+            ]
+          }
+        },
+        {
+          "id": "c682d818-c7c4-40cf-8423-aa533ba07ba1",
+          "at": "2026-07-28T10:59:04.020Z",
+          "actor": "orchestrator",
+          "stage": "ai_inference",
+          "message": "Ollama Local batch 1/1 üzerinde kontrollü kod üretimine başladı.",
+          "progress": 40,
+          "data": {
+            "batch": 1,
+            "totalBatches": 1,
+            "files": 0,
+            "contextMode": "single"
+          }
+        },
+        {
+          "id": "cebd7cac-dc7c-4e44-bca2-e8fc19804766",
+          "at": "2026-07-28T11:00:32.085Z",
+          "actor": "agent",
+          "stage": "log",
+          "message": "AI araç çağrısı: list_files",
+          "progress": 40,
+          "data": {
+            "turn": 1,
+            "batch": 1,
+            "args": {
+              "directory": ".",
+              "limit": 100,
+              "maxDepth": 1
+            }
+          }
+        },
+        {
+          "id": "4fb2281e-1c25-41c8-85db-80b18120bc0b",
+          "at": "2026-07-28T11:00:32.118Z",
+          "actor": "agent",
+          "stage": "log",
+          "message": "AI araç sonucu: list_files",
+          "progress": 40,
+          "data": {
+            "ok": true,
+            "durationMs": 46,
+            "error": null,
+            "batch": 1
+          }
+        },
+        {
+          "id": "95a720e1-b6e6-44be-93a2-fb8a63f4a8da",
+          "at": "2026-07-28T11:05:36.876Z",
+          "actor": "error",
+          "stage": "failed",
+          "message": "İş başarısız: fetch failed",
+          "progress": 40,
+          "data": null
+        }
+      ],
+      "metrics": {},
+      "result": null,
+      "resultRef": null,
+      "error": "fetch failed",
+      "metadata": {
+        "risk": "high",
+        "domain": "commerce",
+        "sourceRunId": "AUD-9859cbb8-7b16-45af-9b8c-8db04bedf38c"
+      }
+    }
+  ]
+}

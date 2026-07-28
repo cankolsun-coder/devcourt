@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "commerce-architect",
+  "displayName": "Commerce Architecture",
+  "version": "1.0.0",
+  "category": "engineering",
+  "modes": [
+    "audit",
+    "advisory",
+    "fix"
+  ],
+  "risk": "high",
+  "domains": [
+    "commerce"
+  ],
+  "capabilities": [
+    "catalog",
+    "search",
+    "cart",
+    "checkout",
+    "orders",
+    "inventory",
+    "shipping",
+    "returns",
+    "campaigns"
+  ],
+  "compatibleWithClaudeCode": true,
+  "agent": {
+    "role": "specialist",
+    "auditTools": [
+      "Read",
+      "Glob",
+      "Grep"
+    ],
+    "fixTools": [
+      "Read",
+      "Edit",
+      "Write",
+      "Glob",
+      "Grep"
+    ],
+    "maxTurns": 10,
+    "effort": "high"
+  },
+  "outputs": [
+    "findings",
+    "opportunities",
+    "recommendations",
+    "fix_plan"
+  ],
+  "tags": [
+    "campaigns",
+    "cart",
+    "catalog",
+    "checkout",
+    "commerce",
+    "engineering",
+    "inventory",
+    "orders",
+    "returns",
+    "search",
+    "shipping"
+  ]
+}

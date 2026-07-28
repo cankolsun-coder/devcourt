@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "crm-lifecycle",
+  "displayName": "CRM & Lifecycle Strategist",
+  "version": "1.0.0",
+  "category": "growth",
+  "modes": [
+    "audit",
+    "advisory",
+    "fix"
+  ],
+  "risk": "medium",
+  "domains": [
+    "crm"
+  ],
+  "capabilities": [
+    "crm",
+    "email",
+    "analytics"
+  ],
+  "compatibleWithClaudeCode": true,
+  "agent": {
+    "role": "specialist",
+    "auditTools": [
+      "Read",
+      "Glob",
+      "Grep"
+    ],
+    "fixTools": [
+      "Read",
+      "Edit",
+      "Write",
+      "Glob",
+      "Grep"
+    ],
+    "maxTurns": 10,
+    "effort": "high"
+  },
+  "outputs": [
+    "findings",
+    "opportunities",
+    "recommendations",
+    "fix_plan"
+  ],
+  "tags": [
+    "analytics",
+    "crm",
+    "email",
+    "growth"
+  ]
+}

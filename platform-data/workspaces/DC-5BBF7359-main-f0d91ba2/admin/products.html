@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="noindex, nofollow, noarchive" name="robots"/>
+<title>Ürünler · COSMOSKIN Admin</title>
+<link href="/favicon.png" rel="icon" type="image/png"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="/assets/admin-inventory.css?v=20260511-admin-unified" rel="stylesheet"/>
+<link href="/assets/master-upgrade.css?v=20260718-inspect-stretch1" rel="stylesheet"/>
+<link href="/assets/admin-runtime.css?v=20260616-security" rel="stylesheet"/>
+<script defer="" src="/assets/admin-runtime.js?v=20260616-security"></script>
+<meta content="Ürünler · COSMOSKIN Admin sayfasında COSMOSKIN ürün, sipariş ve müşteri işlemlerine güvenli biçimde erişin." name="description"/>
+<link href="https://www.cosmoskin.com.tr/admin/products.html" rel="canonical"/>
+<link href="/assets/legal-modal.css?v=20260626-launch" rel="stylesheet"/>
+  <link rel="stylesheet" href="/assets/cosmoskin-final-uat-fix.css?v=20260629-uat-v3-searchicon">
+</head>
+<body>
+<div class="cs-admin-shell">
+<aside aria-label="Admin menüsü" class="cs-admin-sidebar">
+<a class="cs-brand" href="/admin/index.html"><span>C</span><strong>COSMOSKIN</strong></a>
+<nav aria-label="Admin menüsü" class="cs-sidebar-nav"><a href="/admin/index.html">Panel</a>
+<a href="/admin/inventory.html">Stok</a>
+<a href="/admin/orders/">Siparişler</a>
+<a href="/admin/shipments.html">Kargo</a>
+<a href="/admin/returns.html">İade</a>
+<a class="is-active" href="/admin/products.html">Ürünler</a>
+<a href="/admin/customers.html">Müşteriler</a>
+<a href="/admin/reviews/">Yorumlar</a>
+<a href="/admin/email-logs.html">E-posta Logları</a>
+<a href="/admin/invoices.html">Faturalar</a>
+<a href="/admin/suppliers.html">Tedarikçiler</a>
+<a href="/admin/compliance.html">Uyumluluk</a>
+<a href="/admin/legal-settings.html">Yasal Ayarlar</a>
+<a href="/admin/admin-users.html">Admin Rolleri</a></nav>
+<section aria-label="Güvenlik notu" class="cs-session-card">
+<strong>Güvenli admin oturumu</strong>
+<p>Admin token kısa ömürlü, imzalı bir oturuma dönüştürülür; kaynak kodda veya kalıcı tarayıcı depolamasında tutulmaz.</p>
+</section>
+</aside>
+<main class="cs-admin-main">
+<header class="cs-admin-topbar">
+<div>
+<p class="cs-kicker">Katalog Operasyonu</p>
+<h1>Ürünler</h1>
+<p>Ürün, SKU ve satış durumu yönetimini COSMOSKIN admin tasarım sistemi içinde izleyin.</p>
+</div>
+</header>
+<section aria-label="Ürün yönetimi erişimi" class="cs-toolbar">
+<label class="cs-search" for="adminToken">Admin Token<input autocomplete="off" id="adminToken" placeholder="ADMIN_TOKEN" type="password"/></label>
+<label class="cs-search" for="adminProductSearch">Ara<input id="adminProductSearch" placeholder="Ürün, marka veya slug" type="search"/></label>
+<div class="cs-filter-row"><button class="cs-btn cs-btn-dark" id="adminProductLoad" type="button">Ürünleri Yükle</button><a class="cs-btn" href="/admin/inventory.html">Gelişmiş Stok Yönetimi</a></div>
+<p aria-live="polite" class="cs-auth-note">Bu ekran ürün API entegrasyonu için korunur; kapsamlı stok/lot işlemleri Stok modülünde yapılır.</p>
+</section>
+<section aria-label="Ürün özeti" class="cs-summary-grid">
+<article class="cs-summary-card"><span>Toplam stok</span><strong id="adminStockCount">—</strong></article>
+<article class="cs-summary-card"><span>Az stok</span><strong id="adminLowStockCount">—</strong></article>
+<article class="cs-summary-card"><span>Satışa kapalı</span><strong id="adminInactiveCount">—</strong></article>
+<article class="cs-summary-card"><span>Operasyon</span><strong>API</strong><small>Gerçek veriden okunur.</small></article>
+</section>
+<section class="cs-table-card">
+<div class="cs-section-head"><div><h2>Ürün Kayıtları</h2><p>SKU, durum ve basit stok alanlarını hızlı düzenleyin. Katalog fiyatı salt okunur gösterilir.</p></div></div>
+<div class="cs-table-wrap"><table class="cs-inventory-table"><thead><tr><th>Ürün</th><th>Marka</th><th>Katalog Fiyatı</th><th>Stok</th><th>Durum</th><th>SKU</th><th>Aksiyon</th></tr></thead><tbody id="adminProductsBody"><tr><td colspan="7">Ürünler yüklenmedi.</td></tr></tbody></table></div>
+</section>
+<script src="/assets/products-data.js?v=20260718-inspect-full1"></script>
+<script src="/api/public-config?v=20260627-auth-config"></script>
+<script src="/assets/site-config.js?v=20260719-auth2"></script>
+<script defer="" src="/assets/admin-products.js?v=20260709-p1e2"></script>
+<style>
+.cs-catalog-price{display:grid;gap:8px;min-width:220px}
+.cs-price-readout{display:grid;gap:2px}
+.cs-price-edit-grid{display:grid;gap:8px;margin-top:8px;padding-top:8px;border-top:1px solid rgba(26,21,16,.08)}
+.cs-price-help{display:block;color:rgba(26,21,16,.62);font-size:12px;line-height:1.35;margin-top:4px}
+.cs-price-edit-actions{display:grid;gap:6px}
+.cs-price-error{color:#7f2f23;font-size:12px;min-height:16px}
+.cs-price-history-row{display:grid;gap:4px;padding:8px 0;border-bottom:1px solid rgba(26,21,16,.06)}
+.cs-price-history-reason,.cs-price-history-meta{color:rgba(26,21,16,.62)}
+</style>
+</main>
+</div>
+<div aria-live="polite" class="cs-toast-stack" id="inventoryToasts"></div>
+<script defer="" src="/assets/master-upgrade.js?v=20260513-master"></script>
+<script defer="" src="/assets/routine-route-bridge.js?v=20260516-routefix"></script>
+<script src="/assets/site-config.js"></script><script src="/assets/site-chrome.js"></script><script src="/assets/bottom-nav.js"></script><script defer src="/assets/legal-modal.js?v=20260626-launch"></script>
+  <script defer src="/assets/cosmoskin-final-uat-fix.js?v=20260629-uat-final"></script>
+</body>
+</html>

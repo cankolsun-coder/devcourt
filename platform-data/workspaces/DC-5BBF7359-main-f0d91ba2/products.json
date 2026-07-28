@@ -1,0 +1,1456 @@
+{
+  "version": "1.0",
+  "updated": "2026-05-11-phase3",
+  "products": [
+    {
+      "slug": "anua-heartleaf-77-soothing-toner",
+      "name": "Heartleaf 77% Soothing Toner",
+      "brand": "Anua",
+      "category": "Tonik & Essence",
+      "price": 849,
+      "volume": "250 ml",
+      "image": "/assets/img/products/anua/anua-heartleaf-77-soothing-toner-card.webp",
+      "url": "/products/anua-heartleaf-77-soothing-toner.html",
+      "keywords": [
+        "anua",
+        "heartleaf",
+        "soothing toner",
+        "tonik",
+        "hassas",
+        "yatıştırıcı",
+        "centella",
+        "nem",
+        "doğal",
+        "kore"
+      ],
+      "aliases": [
+        "anua-heartleaf-toner"
+      ],
+      "sku": "CS-ANUA_HEARTLEAF_77_SOOTHING_TONER",
+      "search_terms": [
+        "Anua",
+        "Heartleaf 77% Soothing Toner",
+        "Tonik & Essence",
+        "anua",
+        "anua-heartleaf-77-soothing-toner",
+        "centella",
+        "doğal",
+        "hassas",
+        "heartleaf",
+        "kore",
+        "nem",
+        "soothing toner",
+        "tonik",
+        "yatıştırıcı"
+      ],
+      "concern": [
+        "Nem",
+        "Hassasiyet"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "anua-heartleaf-pore-control-cleansing-oil",
+      "name": "Heartleaf Pore Control Cleansing Oil",
+      "brand": "Anua",
+      "category": "Temizleyiciler",
+      "price": 849,
+      "volume": "200 ml",
+      "image": "/assets/img/products/anua/anua-heartleaf-pore-control-cleansing-oil-card.webp",
+      "url": "/products/anua-heartleaf-pore-control-cleansing-oil.html",
+      "keywords": [
+        "anua",
+        "heartleaf",
+        "cleansing oil",
+        "temizleyici",
+        "gözenek",
+        "yağ bazlı",
+        "makyaj",
+        "temizleme"
+      ],
+      "aliases": [
+        "anua-cleansing-oil"
+      ],
+      "sku": "CS-ANUA_HEARTLEAF_PORE_CONTROL_CLEANSING_OIL",
+      "search_terms": [
+        "Anua",
+        "Heartleaf Pore Control Cleansing Oil",
+        "Temizleyiciler",
+        "anua",
+        "anua-heartleaf-pore-control-cleansing-oil",
+        "cleansing oil",
+        "gözenek",
+        "heartleaf",
+        "makyaj",
+        "temizleme",
+        "temizleyici",
+        "yağ bazlı"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "beauty-of-joseon-relief-sun-spf50",
+      "name": "Relief Sun: Rice + Probiotics SPF 50+ PA++++",
+      "brand": "Beauty of Joseon",
+      "category": "Güneş Koruyucular",
+      "price": 899,
+      "volume": "50 ml",
+      "image": "/assets/img/products/beauty-of-joseon/relief-sun-spf50-card.png",
+      "url": "/products/beauty-of-joseon-relief-sun-spf50.html",
+      "keywords": [
+        "beauty of joseon",
+        "relief sun",
+        "spf50",
+        "güneş koruyucu",
+        "pirinç",
+        "probiyotik",
+        "spf",
+        "pa++++",
+        "günlük",
+        "kore spf"
+      ],
+      "aliases": [
+        "boj-relief",
+        "beauty-of-joseon-relief-sun-spf50-pa"
+      ],
+      "sku": "CS-BEAUTY_OF_JOSEON_RELIEF_SUN_SPF50",
+      "search_terms": [
+        "Beauty of Joseon",
+        "Güneş Koruyucular",
+        "Relief Sun: Rice + Probiotics SPF 50+ PA++++",
+        "beauty of joseon",
+        "beauty-of-joseon-relief-sun-spf50",
+        "güneş koruyucu",
+        "günlük",
+        "kore spf",
+        "pa++++",
+        "pirinç",
+        "probiyotik",
+        "relief sun",
+        "spf",
+        "spf50"
+      ],
+      "concern": [
+        "Güneş Koruma"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "beauty-of-joseon-glow-serum-propolis-niacinamide",
+      "name": "Glow Serum: Propolis + Niacinamide",
+      "brand": "Beauty of Joseon",
+      "category": "Serum & Ampul",
+      "price": 879,
+      "volume": "30 ml",
+      "image": "/assets/img/products/beauty-of-joseon/beauty-of-joseon-glow-serum-propolis-niacinamide-card.webp",
+      "url": "/products/beauty-of-joseon-glow-serum-propolis-niacinamide.html",
+      "keywords": [
+        "beauty of joseon",
+        "glow serum",
+        "propolis",
+        "niacinamide",
+        "ışıltı",
+        "ton eşitsizliği",
+        "serum",
+        "niasinamid",
+        "boj"
+      ],
+      "aliases": [
+        "boj-glow",
+        "beauty-of-joseon-glow-serum"
+      ],
+      "sku": "CS-BEAUTY_OF_JOSEON_GLOW_SERUM_PROPOLIS_NIACINAMIDE",
+      "search_terms": [
+        "Beauty of Joseon",
+        "Glow Serum: Propolis + Niacinamide",
+        "Serum & Ampul",
+        "beauty of joseon",
+        "beauty-of-joseon-glow-serum-propolis-niacinamide",
+        "boj",
+        "glow serum",
+        "niacinamide",
+        "niasinamid",
+        "propolis",
+        "serum",
+        "ton eşitsizliği",
+        "ışıltı"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "beauty-of-joseon-glow-deep-serum",
+      "name": "Glow Deep Serum: Rice + Arbutin",
+      "brand": "Beauty of Joseon",
+      "category": "Serum & Ampul",
+      "price": 949,
+      "volume": "30 ml",
+      "image": "/assets/img/products/beauty-of-joseon/beauty-of-joseon-glow-deep-serum-card.webp",
+      "url": "/products/beauty-of-joseon-glow-deep-serum.html",
+      "keywords": [
+        "beauty of joseon",
+        "glow deep serum",
+        "arbutin",
+        "pirinç",
+        "leke",
+        "ışıltı",
+        "serum",
+        "boj",
+        "aydınlatıcı"
+      ],
+      "aliases": [
+        "boj-glow-deep"
+      ],
+      "sku": "CS-BEAUTY_OF_JOSEON_GLOW_DEEP_SERUM",
+      "search_terms": [
+        "Beauty of Joseon",
+        "Glow Deep Serum: Rice + Arbutin",
+        "Serum & Ampul",
+        "arbutin",
+        "aydınlatıcı",
+        "beauty of joseon",
+        "beauty-of-joseon-glow-deep-serum",
+        "boj",
+        "glow deep serum",
+        "leke",
+        "pirinç",
+        "serum",
+        "ışıltı"
+      ],
+      "concern": [
+        "Leke Görünümü"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "beauty-of-joseon-dynasty-cream",
+      "name": "Dynasty Cream",
+      "brand": "Beauty of Joseon",
+      "category": "Nemlendiriciler",
+      "price": 999,
+      "volume": "50 ml",
+      "image": "/assets/img/products/beauty-of-joseon/beauty-of-joseon-dynasty-cream-card.webp",
+      "url": "/products/beauty-of-joseon-dynasty-cream.html",
+      "keywords": [
+        "beauty of joseon",
+        "dynasty cream",
+        "nem",
+        "krem",
+        "bariyer",
+        "boj",
+        "gece kremi"
+      ],
+      "aliases": [
+        "boj-dynasty"
+      ],
+      "sku": "CS-BEAUTY_OF_JOSEON_DYNASTY_CREAM",
+      "search_terms": [
+        "Beauty of Joseon",
+        "Dynasty Cream",
+        "Nemlendiriciler",
+        "bariyer",
+        "beauty of joseon",
+        "beauty-of-joseon-dynasty-cream",
+        "boj",
+        "dynasty cream",
+        "gece kremi",
+        "krem",
+        "nem"
+      ],
+      "concern": [
+        "Nem",
+        "Bariyer"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "beauty-of-joseon-green-plum-refreshing-cleanser",
+      "name": "Green Plum Refreshing Cleanser",
+      "brand": "Beauty of Joseon",
+      "category": "Temizleyiciler",
+      "price": 729,
+      "volume": "170 ml",
+      "image": "/assets/img/products/beauty-of-joseon/beauty-of-joseon-green-plum-refreshing-cleanser-card.webp",
+      "url": "/products/beauty-of-joseon-green-plum-refreshing-cleanser.html",
+      "keywords": [
+        "beauty of joseon",
+        "green plum",
+        "cleanser",
+        "yeşil erik",
+        "temizleyici",
+        "köpük",
+        "günlük",
+        "boj"
+      ],
+      "aliases": [
+        "boj-green-plum"
+      ],
+      "sku": "CS-BEAUTY_OF_JOSEON_GREEN_PLUM_REFRESHING_CLEANSER",
+      "search_terms": [
+        "Beauty of Joseon",
+        "Green Plum Refreshing Cleanser",
+        "Temizleyiciler",
+        "beauty of joseon",
+        "beauty-of-joseon-green-plum-refreshing-cleanser",
+        "boj",
+        "cleanser",
+        "green plum",
+        "günlük",
+        "köpük",
+        "temizleyici",
+        "yeşil erik"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "by-wishtrend-pure-vitamin-c-21-5-serum",
+      "name": "Pure Vitamin C 21.5% Advanced Serum",
+      "brand": "By Wishtrend",
+      "category": "Serum & Ampul",
+      "price": 1149,
+      "volume": "30 ml",
+      "image": "/assets/img/products/by-wishtrend/by-wishtrend-pure-vitamin-c-21-5-serum-card.webp",
+      "url": "/products/by-wishtrend-pure-vitamin-c-21-5-serum.html",
+      "keywords": [
+        "by wishtrend",
+        "vitamin c",
+        "serum",
+        "c vitamini",
+        "aydınlatıcı",
+        "leke",
+        "antioksidan"
+      ],
+      "aliases": [
+        "bywishtrend-vitc"
+      ],
+      "sku": "CS-BY_WISHTREND_PURE_VITAMIN_C_21_5_SERUM",
+      "search_terms": [
+        "By Wishtrend",
+        "Pure Vitamin C 21.5% Advanced Serum",
+        "Serum & Ampul",
+        "antioksidan",
+        "aydınlatıcı",
+        "by wishtrend",
+        "by-wishtrend-pure-vitamin-c-21-5-serum",
+        "c vitamini",
+        "leke",
+        "serum",
+        "vitamin c"
+      ],
+      "concern": [
+        "Leke Görünümü"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "cosrx-advanced-snail-96-mucin-essence",
+      "name": "Advanced Snail 96 Mucin Power Essence",
+      "brand": "COSRX",
+      "category": "Tonik & Essence",
+      "price": 979,
+      "volume": "100 ml",
+      "image": "/assets/img/products/cosrx/cosrx-advanced-snail-96-mucin-essence-card.webp",
+      "url": "/products/cosrx-advanced-snail-96-mucin-essence.html",
+      "keywords": [
+        "cosrx",
+        "snail",
+        "mucin",
+        "essence",
+        "salyangoz",
+        "bariyer",
+        "nem",
+        "essans"
+      ],
+      "aliases": [
+        "cosrx-snail",
+        "cosrx-advanced-snail-96-mucin-power-essence"
+      ],
+      "sku": "CS-COSRX_ADVANCED_SNAIL_96_MUCIN_ESSENCE",
+      "search_terms": [
+        "Advanced Snail 96 Mucin Power Essence",
+        "COSRX",
+        "Tonik & Essence",
+        "bariyer",
+        "cosrx",
+        "cosrx-advanced-snail-96-mucin-essence",
+        "essans",
+        "essence",
+        "mucin",
+        "nem",
+        "salyangoz",
+        "snail"
+      ],
+      "concern": [
+        "Nem",
+        "Bariyer"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "cosrx-the-vitamin-c-23-serum",
+      "name": "The Vitamin C 23 Serum",
+      "brand": "COSRX",
+      "category": "Serum & Ampul",
+      "price": 999,
+      "volume": "20 g",
+      "image": "/assets/img/products/cosrx/vitamin-c-23-serum-card.png",
+      "url": "/products/cosrx-the-vitamin-c-23-serum.html",
+      "keywords": [
+        "cosrx",
+        "vitamin c 23",
+        "serum",
+        "c vitamini",
+        "leke",
+        "ton",
+        "aydınlatıcı",
+        "antioksidan"
+      ],
+      "aliases": [
+        "cosrx-vitc"
+      ],
+      "sku": "CS-COSRX_THE_VITAMIN_C_23_SERUM",
+      "search_terms": [
+        "COSRX",
+        "Serum & Ampul",
+        "The Vitamin C 23 Serum",
+        "antioksidan",
+        "aydınlatıcı",
+        "c vitamini",
+        "cosrx",
+        "cosrx-the-vitamin-c-23-serum",
+        "leke",
+        "serum",
+        "ton",
+        "vitamin c 23"
+      ],
+      "concern": [
+        "Leke Görünümü"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "cosrx-acne-pimple-master-patch",
+      "name": "Acne Pimple Master Patch",
+      "brand": "COSRX",
+      "category": "Maskeler",
+      "price": 449,
+      "volume": "24 adet",
+      "image": "/assets/img/products/cosrx/cosrx-acne-pimple-master-patch-card.webp",
+      "url": "/products/cosrx-acne-pimple-master-patch.html",
+      "keywords": [
+        "cosrx",
+        "acne patch",
+        "pimple",
+        "sivilce bandı",
+        "akne",
+        "gözenek",
+        "nokta tedavi"
+      ],
+      "aliases": [
+        "cosrx-patch"
+      ],
+      "concernSlugs": [
+        "blemish"
+      ],
+      "sku": "CS-COSRX_ACNE_PIMPLE_MASTER_PATCH",
+      "search_terms": [
+        "Acne Pimple Master Patch",
+        "COSRX",
+        "Maskeler",
+        "acne patch",
+        "akne",
+        "cosrx",
+        "cosrx-acne-pimple-master-patch",
+        "gözenek",
+        "nokta tedavi",
+        "pimple",
+        "sivilce bandı"
+      ],
+      "concern": [
+        "Akne Eğilimi"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "cosrx-aha-bha-clarifying-treatment-toner",
+      "name": "AHA/BHA Clarifying Treatment Toner",
+      "brand": "COSRX",
+      "category": "Tonik & Essence",
+      "price": 879,
+      "volume": "150 ml",
+      "image": "/assets/img/products/cosrx/cosrx-aha-bha-clarifying-treatment-toner-card.webp",
+      "url": "/products/cosrx-aha-bha-clarifying-treatment-toner.html",
+      "keywords": [
+        "cosrx",
+        "aha",
+        "bha",
+        "toner",
+        "tonik",
+        "asit",
+        "gözenek",
+        "akne",
+        "arındırıcı"
+      ],
+      "aliases": [
+        "cosrx-aha-bha"
+      ],
+      "concernSlugs": [
+        "blemish"
+      ],
+      "sku": "CS-COSRX_AHA_BHA_CLARIFYING_TREATMENT_TONER",
+      "search_terms": [
+        "AHA/BHA Clarifying Treatment Toner",
+        "COSRX",
+        "Tonik & Essence",
+        "aha",
+        "akne",
+        "arındırıcı",
+        "asit",
+        "bha",
+        "cosrx",
+        "cosrx-aha-bha-clarifying-treatment-toner",
+        "gözenek",
+        "toner",
+        "tonik"
+      ],
+      "concern": [
+        "Akne Eğilimi"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "cosrx-low-ph-good-morning-gel-cleanser",
+      "name": "Low pH Good Morning Gel Cleanser",
+      "brand": "COSRX",
+      "category": "Temizleyiciler",
+      "price": 749,
+      "volume": "150 ml",
+      "image": "/assets/img/products/cosrx/cosrx-low-ph-good-morning-gel-cleanser-card.webp",
+      "url": "/products/cosrx-low-ph-good-morning-gel-cleanser.html",
+      "keywords": [
+        "cosrx",
+        "low ph",
+        "gel cleanser",
+        "jel temizleyici",
+        "düşük ph",
+        "sabah",
+        "günlük"
+      ],
+      "aliases": [
+        "cosrx-morning"
+      ],
+      "sku": "CS-COSRX_LOW_PH_GOOD_MORNING_GEL_CLEANSER",
+      "search_terms": [
+        "COSRX",
+        "Low pH Good Morning Gel Cleanser",
+        "Temizleyiciler",
+        "cosrx",
+        "cosrx-low-ph-good-morning-gel-cleanser",
+        "düşük ph",
+        "gel cleanser",
+        "günlük",
+        "jel temizleyici",
+        "low ph",
+        "sabah"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "cosrx-salicylic-acid-daily-gentle-cleanser",
+      "name": "Salicylic Acid Daily Gentle Cleanser",
+      "brand": "COSRX",
+      "category": "Temizleyiciler",
+      "price": 769,
+      "volume": "150 ml",
+      "image": "/assets/img/products/cosrx/cosrx-salicylic-acid-daily-gentle-cleanser-card.webp",
+      "url": "/products/cosrx-salicylic-acid-daily-gentle-cleanser.html",
+      "keywords": [
+        "cosrx",
+        "salicylic acid",
+        "cleanser",
+        "salisilik asit",
+        "temizleyici",
+        "akne",
+        "günlük"
+      ],
+      "aliases": [
+        "cosrx-salicylic"
+      ],
+      "concernSlugs": [
+        "blemish"
+      ],
+      "sku": "CS-COSRX_SALICYLIC_ACID_DAILY_GENTLE_CLEANSER",
+      "search_terms": [
+        "COSRX",
+        "Salicylic Acid Daily Gentle Cleanser",
+        "Temizleyiciler",
+        "akne",
+        "cleanser",
+        "cosrx",
+        "cosrx-salicylic-acid-daily-gentle-cleanser",
+        "günlük",
+        "salicylic acid",
+        "salisilik asit",
+        "temizleyici"
+      ],
+      "concern": [
+        "Akne Eğilimi"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "cosrx-oil-free-ultra-moisturizing-lotion",
+      "name": "Oil-Free Ultra Moisturizing Lotion",
+      "brand": "COSRX",
+      "category": "Nemlendiriciler",
+      "price": 849,
+      "volume": "100 ml",
+      "image": "/assets/img/products/cosrx/cosrx-oil-free-ultra-moisturizing-lotion-card.webp",
+      "url": "/products/cosrx-oil-free-ultra-moisturizing-lotion.html",
+      "keywords": [
+        "cosrx",
+        "oil free",
+        "moisturizing",
+        "nemlendirici",
+        "yağsız",
+        "lotion",
+        "hafif"
+      ],
+      "aliases": [
+        "cosrx-lotion"
+      ],
+      "sku": "CS-COSRX_OIL_FREE_ULTRA_MOISTURIZING_LOTION",
+      "search_terms": [
+        "COSRX",
+        "Nemlendiriciler",
+        "Oil-Free Ultra Moisturizing Lotion",
+        "cosrx",
+        "cosrx-oil-free-ultra-moisturizing-lotion",
+        "hafif",
+        "lotion",
+        "moisturizing",
+        "nemlendirici",
+        "oil free",
+        "yağsız"
+      ],
+      "concern": [
+        "Nem"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "dr-jart-ceramidin-cream",
+      "name": "Ceramidin Cream",
+      "brand": "Dr. Jart+",
+      "category": "Nemlendiriciler",
+      "price": 1249,
+      "volume": "50 ml",
+      "image": "/assets/img/products/dr-jart/dr-jart-ceramidin-cream-card.webp",
+      "url": "/products/dr-jart-ceramidin-cream.html",
+      "keywords": [
+        "dr jart",
+        "ceramidin",
+        "cream",
+        "seramid",
+        "krem",
+        "bariyer",
+        "nem",
+        "onarıcı"
+      ],
+      "aliases": [
+        "drjart-ceramidin"
+      ],
+      "sku": "CS-DR_JART_CERAMIDIN_CREAM",
+      "search_terms": [
+        "Ceramidin Cream",
+        "Dr. Jart+",
+        "Nemlendiriciler",
+        "bariyer",
+        "ceramidin",
+        "cream",
+        "dr jart",
+        "dr-jart-ceramidin-cream",
+        "krem",
+        "nem",
+        "onarıcı",
+        "seramid"
+      ],
+      "concern": [
+        "Nem",
+        "Bariyer"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "goodal-green-tangerine-vitamin-c-serum",
+      "name": "Green Tangerine Vita C Dark Spot Serum",
+      "brand": "Goodal",
+      "category": "Serum & Ampul",
+      "price": 1099,
+      "volume": "30 ml",
+      "image": "/assets/img/products/goodal/goodal-green-tangerine-vitamin-c-serum-card.webp",
+      "url": "/products/goodal-green-tangerine-vitamin-c-serum.html",
+      "keywords": [
+        "goodal",
+        "green tangerine",
+        "vitamin c",
+        "yeşil mandalin",
+        "c vitamini",
+        "serum",
+        "aydınlatıcı",
+        "leke"
+      ],
+      "aliases": [
+        "goodal-vitc"
+      ],
+      "sku": "CS-GOODAL_GREEN_TANGERINE_VITAMIN_C_SERUM",
+      "search_terms": [
+        "Goodal",
+        "Green Tangerine Vita C Dark Spot Serum",
+        "Serum & Ampul",
+        "aydınlatıcı",
+        "c vitamini",
+        "goodal",
+        "goodal-green-tangerine-vitamin-c-serum",
+        "green tangerine",
+        "leke",
+        "serum",
+        "vitamin c",
+        "yeşil mandalin"
+      ],
+      "concern": [
+        "Leke Görünümü"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "im-from-rice-toner",
+      "name": "Rice Toner",
+      "brand": "I'm From",
+      "category": "Tonik & Essence",
+      "price": 899,
+      "volume": "150 ml",
+      "image": "/assets/img/products/im-from/im-from-rice-toner-card.webp",
+      "url": "/products/im-from-rice-toner.html",
+      "keywords": [
+        "im from",
+        "rice toner",
+        "pirinç tonik",
+        "nem",
+        "parlak",
+        "tonik",
+        "kore"
+      ],
+      "aliases": [
+        "imfrom-rice"
+      ],
+      "brandSlug": "im-from",
+      "sku": "CS-IM_FROM_RICE_TONER",
+      "search_terms": [
+        "I'm From",
+        "Rice Toner",
+        "Tonik & Essence",
+        "im from",
+        "im-from-rice-toner",
+        "kore",
+        "nem",
+        "parlak",
+        "pirinç tonik",
+        "rice toner",
+        "tonik"
+      ],
+      "concern": [
+        "Nem"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "innisfree-super-volcanic-clay-mask",
+      "name": "Super Volcanic Clay Mask 2X",
+      "brand": "Innisfree",
+      "category": "Maskeler",
+      "price": 649,
+      "volume": "100 ml",
+      "image": "/assets/img/products/innisfree/innisfree-super-volcanic-clay-mask-card.webp",
+      "url": "/products/innisfree-super-volcanic-clay-mask.html",
+      "keywords": [
+        "innisfree",
+        "volcanic clay",
+        "kil maskesi",
+        "gözenek",
+        "arındırıcı",
+        "maske",
+        "volkanik kil"
+      ],
+      "aliases": [
+        "innisfree-clay"
+      ],
+      "concernSlugs": [
+        "blemish"
+      ],
+      "sku": "CS-INNISFREE_SUPER_VOLCANIC_CLAY_MASK",
+      "search_terms": [
+        "Innisfree",
+        "Maskeler",
+        "Super Volcanic Clay Mask 2X",
+        "arındırıcı",
+        "gözenek",
+        "innisfree",
+        "innisfree-super-volcanic-clay-mask",
+        "kil maskesi",
+        "maske",
+        "volcanic clay",
+        "volkanik kil"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "isntree-hyaluronic-acid-watery-sun-gel",
+      "name": "Hyaluronic Acid Watery Sun Gel SPF 50+ PA++++",
+      "brand": "Isntree",
+      "category": "Güneş Koruyucular",
+      "price": 879,
+      "volume": "50 ml",
+      "image": "/assets/img/products/isntree/isntree-hyaluronic-acid-watery-sun-gel-card.webp",
+      "url": "/products/isntree-hyaluronic-acid-watery-sun-gel.html",
+      "keywords": [
+        "isntree",
+        "hyaluronic acid",
+        "sun gel",
+        "hyalüronik asit",
+        "güneş",
+        "spf",
+        "jel",
+        "hafif"
+      ],
+      "aliases": [
+        "isntree-sun"
+      ],
+      "sku": "CS-ISNTREE_HYALURONIC_ACID_WATERY_SUN_GEL",
+      "search_terms": [
+        "Güneş Koruyucular",
+        "Hyaluronic Acid Watery Sun Gel SPF 50+ PA++++",
+        "Isntree",
+        "güneş",
+        "hafif",
+        "hyaluronic acid",
+        "hyalüronik asit",
+        "isntree",
+        "isntree-hyaluronic-acid-watery-sun-gel",
+        "jel",
+        "spf",
+        "sun gel"
+      ],
+      "concern": [
+        "Güneş Koruma"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "laneige-water-sleeping-mask",
+      "name": "Water Sleeping Mask",
+      "brand": "Laneige",
+      "category": "Maskeler",
+      "price": 1199,
+      "volume": "70 ml",
+      "image": "/assets/img/products/laneige/laneige-water-sleeping-mask-card.webp",
+      "url": "/products/laneige-water-sleeping-mask.html",
+      "keywords": [
+        "laneige",
+        "water sleeping mask",
+        "uyku maskesi",
+        "gece",
+        "nem",
+        "maske",
+        "hydration"
+      ],
+      "aliases": [
+        "laneige-sleeping"
+      ],
+      "sku": "CS-LANEIGE_WATER_SLEEPING_MASK",
+      "search_terms": [
+        "Laneige",
+        "Maskeler",
+        "Water Sleeping Mask",
+        "gece",
+        "hydration",
+        "laneige",
+        "laneige-water-sleeping-mask",
+        "maske",
+        "nem",
+        "uyku maskesi",
+        "water sleeping mask"
+      ],
+      "concern": [
+        "Nem"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "medicube-zero-pore-pad",
+      "name": "Zero Pore Pad",
+      "brand": "Medicube",
+      "category": "Tonik & Essence",
+      "price": 849,
+      "volume": "70 adet",
+      "image": "/assets/img/products/medicube/medicube-zero-pore-pad-card.webp",
+      "url": "/products/medicube-zero-pore-pad.html",
+      "keywords": [
+        "medicube",
+        "zero pore pad",
+        "gözenek pedi",
+        "aha",
+        "bha",
+        "toner pad",
+        "gözenek"
+      ],
+      "aliases": [
+        "medicube-pad"
+      ],
+      "concernSlugs": [
+        "blemish"
+      ],
+      "sku": "CS-MEDICUBE_ZERO_PORE_PAD",
+      "search_terms": [
+        "Medicube",
+        "Tonik & Essence",
+        "Zero Pore Pad",
+        "aha",
+        "bha",
+        "gözenek",
+        "gözenek pedi",
+        "medicube",
+        "medicube-zero-pore-pad",
+        "toner pad",
+        "zero pore pad"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "medicube-collagen-night-wrapping-mask",
+      "name": "Collagen Night Wrapping Mask",
+      "brand": "Medicube",
+      "category": "Maskeler",
+      "price": 849,
+      "volume": "100 ml",
+      "image": "/assets/img/products/medicube/medicube-collagen-night-wrapping-mask-card.webp",
+      "url": "/products/medicube-collagen-night-wrapping-mask.html",
+      "keywords": [
+        "medicube",
+        "collagen",
+        "night mask",
+        "kolajen",
+        "gece maskesi",
+        "sarma",
+        "sıkılaştırıcı"
+      ],
+      "aliases": [
+        "medicube-mask"
+      ],
+      "concernSlugs": [
+        "blemish"
+      ],
+      "sku": "CS-MEDICUBE_COLLAGEN_NIGHT_WRAPPING_MASK",
+      "search_terms": [
+        "Collagen Night Wrapping Mask",
+        "Maskeler",
+        "Medicube",
+        "collagen",
+        "gece maskesi",
+        "kolajen",
+        "medicube",
+        "medicube-collagen-night-wrapping-mask",
+        "night mask",
+        "sarma",
+        "sıkılaştırıcı"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "mediheal-nmf-aquaring-sheet-mask",
+      "name": "NMF Aquaring Ampoule Mask",
+      "brand": "Mediheal",
+      "category": "Maskeler",
+      "price": 549,
+      "volume": "1 adet",
+      "image": "/assets/img/products/mediheal/mediheal-nmf-aquaring-sheet-mask-card.webp",
+      "url": "/products/mediheal-nmf-aquaring-sheet-mask.html",
+      "keywords": [
+        "mediheal",
+        "nmf",
+        "aquaring",
+        "sheet mask",
+        "yaprak maske",
+        "nem",
+        "hydration"
+      ],
+      "aliases": [
+        "mediheal-nmf"
+      ],
+      "sku": "CS-MEDIHEAL_NMF_AQUARING_SHEET_MASK",
+      "search_terms": [
+        "Maskeler",
+        "Mediheal",
+        "NMF Aquaring Ampoule Mask",
+        "aquaring",
+        "hydration",
+        "mediheal",
+        "mediheal-nmf-aquaring-sheet-mask",
+        "nem",
+        "nmf",
+        "sheet mask",
+        "yaprak maske"
+      ],
+      "concern": [
+        "Nem"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "round-lab-1025-dokdo-cleanser",
+      "name": "1025 Dokdo Cleanser",
+      "brand": "Round Lab",
+      "category": "Temizleyiciler",
+      "price": 729,
+      "volume": "150 ml",
+      "image": "/assets/img/products/round-lab/round-lab-1025-dokdo-cleanser-card.webp",
+      "url": "/products/round-lab-1025-dokdo-cleanser.html",
+      "keywords": [
+        "round lab",
+        "dokdo cleanser",
+        "deniz suyu",
+        "temizleyici",
+        "nazik",
+        "köpük",
+        "günlük"
+      ],
+      "aliases": [
+        "roundlab-cleanser"
+      ],
+      "sku": "CS-ROUND_LAB_1025_DOKDO_CLEANSER",
+      "search_terms": [
+        "1025 Dokdo Cleanser",
+        "Round Lab",
+        "Temizleyiciler",
+        "deniz suyu",
+        "dokdo cleanser",
+        "günlük",
+        "köpük",
+        "nazik",
+        "round lab",
+        "round-lab-1025-dokdo-cleanser",
+        "temizleyici"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "round-lab-dokdo-toner",
+      "name": "Dokdo Toner",
+      "brand": "Round Lab",
+      "category": "Tonik & Essence",
+      "price": 799,
+      "volume": "200 ml",
+      "image": "/assets/img/products/round-lab/round-lab-dokdo-toner-card.webp",
+      "url": "/products/round-lab-dokdo-toner.html",
+      "keywords": [
+        "round lab",
+        "dokdo toner",
+        "deniz suyu",
+        "tonik",
+        "nem",
+        "mineral",
+        "hassas"
+      ],
+      "aliases": [
+        "roundlab-toner"
+      ],
+      "sku": "CS-ROUND_LAB_DOKDO_TONER",
+      "search_terms": [
+        "Dokdo Toner",
+        "Round Lab",
+        "Tonik & Essence",
+        "deniz suyu",
+        "dokdo toner",
+        "hassas",
+        "mineral",
+        "nem",
+        "round lab",
+        "round-lab-dokdo-toner",
+        "tonik"
+      ],
+      "concern": [
+        "Nem",
+        "Hassasiyet"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "round-lab-birch-juice-sunscreen",
+      "name": "Birch Juice Moisturizing Sunscreen SPF 50+ PA++++",
+      "brand": "Round Lab",
+      "category": "Güneş Koruyucular",
+      "price": 849,
+      "volume": "50 ml",
+      "image": "/assets/img/products/round-lab/round-lab-birch-juice-sunscreen-card.webp",
+      "url": "/products/round-lab-birch-juice-sunscreen.html",
+      "keywords": [
+        "round lab",
+        "birch juice",
+        "sunscreen",
+        "huş suyu",
+        "güneş",
+        "spf",
+        "hafif"
+      ],
+      "aliases": [
+        "roundlab-birch"
+      ],
+      "sku": "CS-ROUND_LAB_BIRCH_JUICE_SUNSCREEN",
+      "search_terms": [
+        "Birch Juice Moisturizing Sunscreen SPF 50+ PA++++",
+        "Güneş Koruyucular",
+        "Round Lab",
+        "birch juice",
+        "güneş",
+        "hafif",
+        "huş suyu",
+        "round lab",
+        "round-lab-birch-juice-sunscreen",
+        "spf",
+        "sunscreen"
+      ],
+      "concern": [
+        "Güneş Koruma"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "round-lab-soybean-nourishing-cream",
+      "name": "Soybean Nourishing Cream",
+      "brand": "Round Lab",
+      "category": "Nemlendiriciler",
+      "price": 1049,
+      "volume": "80 ml",
+      "image": "/assets/img/products/round-lab/soybean-nourishing-cream-card.png",
+      "url": "/products/round-lab-soybean-nourishing-cream.html",
+      "keywords": [
+        "round lab",
+        "soybean",
+        "nourishing cream",
+        "soya",
+        "besleyici krem",
+        "seramid",
+        "nem"
+      ],
+      "aliases": [
+        "roundlab-soy"
+      ],
+      "sku": "CS-ROUND_LAB_SOYBEAN_NOURISHING_CREAM",
+      "search_terms": [
+        "Nemlendiriciler",
+        "Round Lab",
+        "Soybean Nourishing Cream",
+        "besleyici krem",
+        "nem",
+        "nourishing cream",
+        "round lab",
+        "round-lab-soybean-nourishing-cream",
+        "seramid",
+        "soya",
+        "soybean"
+      ],
+      "concern": [
+        "Nem"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "skin1004-madagascar-centella-ampoule",
+      "name": "Madagascar Centella Ampoule",
+      "brand": "SKIN1004",
+      "category": "Serum & Ampul",
+      "price": 869,
+      "volume": "55 ml",
+      "image": "/assets/img/products/skin1004/skin1004-madagascar-centella-ampoule-card.webp",
+      "url": "/products/skin1004-madagascar-centella-ampoule.html",
+      "keywords": [
+        "skin1004",
+        "centella",
+        "ampoule",
+        "amfül",
+        "ampul",
+        "yatıştırıcı",
+        "hassas",
+        "centella asiatica"
+      ],
+      "aliases": [
+        "skin1004-ampoule"
+      ],
+      "sku": "CS-SKIN1004_MADAGASCAR_CENTELLA_AMPOULE",
+      "search_terms": [
+        "Madagascar Centella Ampoule",
+        "SKIN1004",
+        "Serum & Ampul",
+        "amfül",
+        "ampoule",
+        "ampul",
+        "centella",
+        "centella asiatica",
+        "hassas",
+        "skin1004",
+        "skin1004-madagascar-centella-ampoule",
+        "yatıştırıcı"
+      ],
+      "concern": [
+        "Hassasiyet"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "skin1004-centella-toning-toner",
+      "name": "Madagascar Centella Tone Brightening Toner",
+      "brand": "SKIN1004",
+      "category": "Tonik & Essence",
+      "price": 829,
+      "volume": "210 ml",
+      "image": "/assets/img/products/skin1004/skin1004-centella-toning-toner-card.webp",
+      "url": "/products/skin1004-centella-toning-toner.html",
+      "keywords": [
+        "skin1004",
+        "centella toner",
+        "tonik",
+        "centella asiatica",
+        "yatıştırıcı",
+        "nem"
+      ],
+      "aliases": [
+        "skin1004-toner"
+      ],
+      "sku": "CS-SKIN1004_CENTELLA_TONING_TONER",
+      "search_terms": [
+        "Madagascar Centella Tone Brightening Toner",
+        "SKIN1004",
+        "Tonik & Essence",
+        "centella asiatica",
+        "centella toner",
+        "nem",
+        "skin1004",
+        "skin1004-centella-toning-toner",
+        "tonik",
+        "yatıştırıcı"
+      ],
+      "concern": [
+        "Nem"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "skin1004-hyalu-cica-water-fit-sun-serum",
+      "name": "Hyalu-Cica Water-Fit Sun Serum SPF 50+ PA++++",
+      "brand": "SKIN1004",
+      "category": "Güneş Koruyucular",
+      "price": 899,
+      "volume": "50 ml",
+      "image": "/assets/img/products/skin1004/skin1004-hyalu-cica-water-fit-sun-serum-card.webp",
+      "url": "/products/skin1004-hyalu-cica-water-fit-sun-serum.html",
+      "keywords": [
+        "skin1004",
+        "hyalu cica",
+        "sun serum",
+        "güneş serumu",
+        "spf",
+        "centella",
+        "hyalüronik"
+      ],
+      "aliases": [
+        "skin1004-sun"
+      ],
+      "sku": "CS-SKIN1004_HYALU_CICA_WATER_FIT_SUN_SERUM",
+      "search_terms": [
+        "Güneş Koruyucular",
+        "Hyalu-Cica Water-Fit Sun Serum SPF 50+ PA++++",
+        "SKIN1004",
+        "centella",
+        "güneş serumu",
+        "hyalu cica",
+        "hyalüronik",
+        "skin1004",
+        "skin1004-hyalu-cica-water-fit-sun-serum",
+        "spf",
+        "sun serum"
+      ],
+      "concern": [
+        "Güneş Koruma"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "some-by-mi-aha-bha-miracle-toner",
+      "name": "AHA BHA PHA 30 Days Miracle Toner",
+      "brand": "Some By Mi",
+      "category": "Tonik & Essence",
+      "price": 799,
+      "volume": "150 ml",
+      "image": "/assets/img/products/some-by-mi/some-by-mi-aha-bha-miracle-toner-card.webp",
+      "url": "/products/some-by-mi-aha-bha-miracle-toner.html",
+      "keywords": [
+        "some by mi",
+        "aha bha",
+        "miracle toner",
+        "asit tonik",
+        "gözenek",
+        "akne",
+        "arındırıcı"
+      ],
+      "aliases": [
+        "some-by-mi-toner"
+      ],
+      "concernSlugs": [
+        "blemish"
+      ],
+      "sku": "CS-SOME_BY_MI_AHA_BHA_MIRACLE_TONER",
+      "search_terms": [
+        "AHA BHA PHA 30 Days Miracle Toner",
+        "Some By Mi",
+        "Tonik & Essence",
+        "aha bha",
+        "akne",
+        "arındırıcı",
+        "asit tonik",
+        "gözenek",
+        "miracle toner",
+        "some by mi",
+        "some-by-mi-aha-bha-miracle-toner"
+      ],
+      "concern": [
+        "Akne Eğilimi"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "torriden-dive-in-hyaluronic-acid-serum",
+      "name": "DIVE-IN Low Molecular Hyaluronic Acid Serum",
+      "brand": "Torriden",
+      "category": "Serum & Ampul",
+      "price": 949,
+      "volume": "50 ml",
+      "image": "/assets/img/products/torriden/torriden-dive-in-hyaluronic-acid-serum-card.webp",
+      "url": "/products/torriden-dive-in-hyaluronic-acid-serum.html",
+      "keywords": [
+        "torriden",
+        "dive-in",
+        "hyaluronic acid",
+        "serum",
+        "hyalüronik asit",
+        "nem",
+        "katmanlı"
+      ],
+      "aliases": [
+        "torriden-divein-serum",
+        "torriden-dive-in-serum"
+      ],
+      "sku": "CS-TORRIDEN_DIVE_IN_HYALURONIC_ACID_SERUM",
+      "search_terms": [
+        "DIVE-IN Low Molecular Hyaluronic Acid Serum",
+        "Serum & Ampul",
+        "Torriden",
+        "dive-in",
+        "hyaluronic acid",
+        "hyalüronik asit",
+        "katmanlı",
+        "nem",
+        "serum",
+        "torriden",
+        "torriden-dive-in-hyaluronic-acid-serum"
+      ],
+      "concern": [
+        "Nem"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "torriden-solid-in-ceramide-cream",
+      "name": "SOLID-IN Ceramide Cream",
+      "brand": "Torriden",
+      "category": "Nemlendiriciler",
+      "price": 1099,
+      "volume": "70 ml",
+      "image": "/assets/img/products/torriden/torriden-solid-in-ceramide-cream-card.webp",
+      "url": "/products/torriden-solid-in-ceramide-cream.html",
+      "keywords": [
+        "torriden",
+        "solid-in",
+        "ceramide cream",
+        "seramid",
+        "krem",
+        "bariyer",
+        "nem"
+      ],
+      "aliases": [
+        "torriden-ceramide"
+      ],
+      "sku": "CS-TORRIDEN_SOLID_IN_CERAMIDE_CREAM",
+      "search_terms": [
+        "Nemlendiriciler",
+        "SOLID-IN Ceramide Cream",
+        "Torriden",
+        "bariyer",
+        "ceramide cream",
+        "krem",
+        "nem",
+        "seramid",
+        "solid-in",
+        "torriden",
+        "torriden-solid-in-ceramide-cream"
+      ],
+      "concern": [
+        "Nem",
+        "Bariyer"
+      ],
+      "stock_status_source": "product_inventory"
+    },
+    {
+      "slug": "torriden-dive-in-watery-moisture-sun-cream",
+      "name": "DIVE-IN Watery Moisture Sun Cream SPF 50+ PA++++",
+      "brand": "Torriden",
+      "category": "Güneş Koruyucular",
+      "price": 939,
+      "volume": "60 ml",
+      "image": "/assets/img/products/torriden/watery-moisture-sun-cream-card.png",
+      "url": "/products/torriden-dive-in-watery-moisture-sun-cream.html",
+      "keywords": [
+        "torriden",
+        "watery moisture sun",
+        "spf50",
+        "güneş",
+        "hafif",
+        "hyalüronik",
+        "spf",
+        "kore spf"
+      ],
+      "aliases": [
+        "torriden-sun",
+        "torriden-watery-sun",
+        "torriden-dive-in-watery-sun-serum"
+      ],
+      "sku": "CS-TORRIDEN_DIVE_IN_WATERY_MOISTURE_SUN_CREAM",
+      "search_terms": [
+        "DIVE-IN Watery Moisture Sun Cream SPF 50+ PA++++",
+        "Güneş Koruyucular",
+        "Torriden",
+        "güneş",
+        "hafif",
+        "hyalüronik",
+        "kore spf",
+        "spf",
+        "spf50",
+        "torriden",
+        "torriden-dive-in-watery-moisture-sun-cream",
+        "watery moisture sun"
+      ],
+      "concern": [
+        "Güneş Koruma"
+      ],
+      "stock_status_source": "product_inventory"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "devcourt",
+  "version": "0.9.1",
+  "private": true,
+  "type": "module",
+  "description": "DevCourt 0.9.1: Evidence-First AI Operations OS with native commerce/CRM/marketing connectors, Playwright Browser Agent and transparent Git delivery.",
+  "bin": {
+    "devcourt": "./bin/devcourt.mjs"
+  },
+  "scripts": {
+    "doctor": "node ./bin/devcourt.mjs doctor",
+    "demo": "node ./bin/devcourt.mjs demo",
+    "test": "node --test ./tests/*.test.mjs",
+    "audit:self": "node ./bin/devcourt.mjs audit . --policy ./config/default-policy.json --out ./reports/self-audit.json",
+    "judge:demo": "node ./bin/devcourt.mjs judge ./examples/cases/cart-persistence.json --policy ./config/cosmoskin-policy.json",
+    "dashboard": "node ./scripts/serve-dashboard.mjs",
+    "audit:fixture": "node ./bin/devcourt.mjs audit ./fixtures/commerce-site --out ./reports/fixture-audit.json",
+    "serve": "node ./bin/devcourt.mjs serve .",
+    "ledger:verify": "node ./bin/devcourt.mjs ledger:verify ./.devcourt/data/evidence-ledger.jsonl",
+    "agent-runtime:doctor": "node ./scripts/agent-runtime-doctor.mjs",
+    "platform": "node ./scripts/serve-platform.mjs",
+    "start": "node ./scripts/serve-platform.mjs",
+    "migrate:v0.2": "node ./scripts/migrate-v02.mjs",
+    "skills:list": "node ./bin/devcourt.mjs skills:list",
+    "ai:status": "node ./bin/devcourt.mjs ai:status",
+    "ollama:test": "node ./bin/devcourt.mjs ollama:test",
+    "n8n:test": "node ./bin/devcourt.mjs n8n:test",
+    "migrate:v0.5.2": "node ./scripts/migrate-v052.mjs",
+    "migrate:v0.6": "node ./scripts/migrate-v060.mjs",
+    "browser:install": "playwright install chromium",
+    "browser:doctor": "node ./scripts/browser-doctor.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "playwright": "1.62.0"
+  }
+}

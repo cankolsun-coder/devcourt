@@ -1,0 +1,73 @@
+# Auto-generated. 301 redirects for 17 orphan root pages whose
+# canonical link points at the subdirectory copy.
+
+/anua.html                   /collections/anua.html                   301
+/beauty-of-joseon.html       /collections/beauty-of-joseon.html       301
+/cosrx.html                  /collections/cosrx.html                  301
+/round-lab.html              /collections/round-lab.html              301
+/skin1004.html               /collections/skin1004.html               301
+/thank-you-farmer.html       /collections/thank-you-farmer.html       301
+/torriden.html               /collections/torriden.html               301
+/blemish.html                /collections/blemish.html                301
+/care.html                   /collections/care.html                   301
+/cleanse.html                /collections/cleanse.html                301
+/hydrate.html                /collections/hydrate.html                301
+/masks.html                  /collections/masks.html                  301
+/protect.html                /collections/protect.html                301
+/treat.html                  /collections/treat.html                  301
+/hydration.html              /collections/hydration.html              301
+/sensitivity.html            /collections/sensitivity.html            301
+/pore-sebum.html             /collections/pore-sebum.html             301
+/barrier.html                /collections/barrier.html                301
+/acne-balance.html           /collections/acne-balance.html           301
+/glow.html                   /collections/glow.html                   301
+/bestsellers.html            /collections/bestsellers.html            301
+/kuru-cilt.html              /collections/kuru-cilt.html              301
+/yagli-cilt.html             /collections/yagli-cilt.html             301
+/karma-cilt.html             /collections/karma-cilt.html             301
+/hassas-cilt.html            /collections/hassas-cilt.html            301
+/normal-cilt.html            /collections/normal-cilt.html            301
+/akneye-egilimli-cilt.html   /collections/akneye-egilimli-cilt.html   301
+/profile.html                /account/profile.html                    301
+/orders.html                 /account/orders.html                     301
+/products/cosrx-advanced-snail-96-mucin-power-essence.html /products/cosrx-advanced-snail-96-mucin-essence.html 301
+/products/torriden-dive-in-serum.html /products/torriden-dive-in-hyaluronic-acid-serum.html 301
+
+# Phase 3 legal readiness canonical paths
+/kvkk-aydinlatma.html /legal/kvkk-aydinlatma-metni.html 301
+/mesafeli-satis.html /legal/mesafeli-satis-sozlesmesi.html 301
+/on-bilgilendirme.html /legal/on-bilgilendirme-formu.html 301
+/iade-degisim.html /legal/iade-ve-cayma-politikasi.html 301
+/teslimat-kargo.html /legal/teslimat-ve-kargo.html 301
+
+
+# Routine routes: canonical slash directories. Legacy paths redirect once.
+/account/routines               /account/routines/          302
+/account/routine-compare        /account/routine-compare/   302
+/account/routine-favorites      /account/routine-favorites/ 302
+/account/routine-history        /account/routine-history/   302
+/account/routine-profile        /account/routine-profile/   302
+/account/routines.html          /account/routines/          302
+/account/routine-compare.html   /account/routine-compare/   302
+/account/routine-favorites.html /account/routine-favorites/ 302
+/account/routine-history.html   /account/routine-history/   302
+/account/routine-profile.html   /account/routine-profile/   302
+/collections/routine       /routine.html              302
+/collections/routine/      /routine.html              302
+/collections/routine.html  /routine.html              302
+/rutinler                  /routine.html              302
+/rutinler.html             /routine.html              302
+/akilli-rutin              /routine.html              302
+/akilli-rutin.html         /routine.html              302
+
+# Production launch final QA: common legacy legal route aliases.
+/kvkk.html /legal/kvkk-aydinlatma-metni.html 301
+/kvkk-aydinlatma-metni.html /legal/kvkk-aydinlatma-metni.html 301
+/cerez-politikasi.html /legal/cerez-politikasi.html 301
+/gizlilik-politikasi.html /legal/gizlilik-ve-guvenlik-politikasi.html 301
+/gizlilik-ve-guvenlik.html /legal/gizlilik-ve-guvenlik-politikasi.html 301
+/uyelik-sozlesmesi.html /legal/uyelik-sozlesmesi.html 301
+/ticari-elektronik-ileti.html /legal/ticari-elektronik-ileti-izni.html 301
+/ticari-elektronik-ileti-izni.html /legal/ticari-elektronik-ileti-izni.html 301
+/acik-riza.html /legal/acik-riza-metni.html 301
+/acik-riza-metni.html /legal/acik-riza-metni.html 301

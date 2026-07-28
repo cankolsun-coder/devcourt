@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "projectId": "fixture-shop",
+  "displayName": "Fixture Shop",
+  "vertical": "commerce",
+  "operatingMode": "read_only_audit",
+  "requiredCapabilities": ["catalog", "cart", "checkout", "orders", "inventory", "crm", "campaigns"],
+  "criticalJourneys": [
+    {
+      "id": "browse-to-order",
+      "name": "Ürün keşfinden siparişe",
+      "requiredCapabilities": ["catalog", "cart", "checkout", "orders"],
+      "requiredRoutes": ["/", "/cart.html", "/checkout.html"],
+      "requiredEvidence": []
+    }
+  ]
+}
